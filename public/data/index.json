@@ -1,8 +1,108 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T07:35:54.116108+00:00",
+  "updatedAt": "2026-11-30T08:33:49.149130+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-11-30",
+      "date": "2026-11-30",
+      "createdAt": "2026-11-30T08:34:16.106734+00:00",
+      "collectedAt": "2026-11-30T08:33:47.425780+00:00",
+      "mode": "ai",
+      "itemCount": 14,
+      "sourceCount": 2,
+      "references": [
+        {
+          "id": "S1",
+          "title": "You can just find planets now",
+          "url": "https://x.com/garrytan/status/2127035767616876652"
+        },
+        {
+          "id": "S2",
+          "title": "Curious: how many people want to make talking videos but have procrastinated forever because",
+          "url": "https://x.com/zarazhangrui/status/2127090614806393265"
+        },
+        {
+          "id": "S3",
+          "title": "Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot mo",
+          "url": "https://x.com/petergyang/status/2127103998767579172"
+        },
+        {
+          "id": "S4",
+          "title": "The emergent creativity resulting from @uisdk has greatly surpassed my expectations. Great work by @kostyniuk0",
+          "url": "https://x.com/rauchg/status/2127116788391616847"
+        },
+        {
+          "id": "S5",
+          "title": "videos like this but for explaining a legacy codebase https://t.co/vVXq5nWbBb",
+          "url": "https://x.com/trq212/status/2127117052590891357"
+        },
+        {
+          "id": "S6",
+          "title": "This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of is",
+          "url": "https://x.com/levie/status/2127123010494865813"
+        },
+        {
+          "id": "S7",
+          "title": "The Paradox of AI-Accelerated Science",
+          "url": "https://x.com/amasad/status/2127126504438214988"
+        },
+        {
+          "id": "S8",
+          "title": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the sup",
+          "url": "https://x.com/rauchg/status/2127185069630713936"
+        },
+        {
+          "id": "S9",
+          "title": "This is the one issue that censorship, cancellation, and AI/algorithmic manipulation remains acceptable.",
+          "url": "https://x.com/amasad/status/2127190298052968806"
+        },
+        {
+          "id": "S10",
+          "title": "tweeting this chart on thanksgiving week is wild. https://t.co/FNMlFX0EHm https://t.co/YXKLUHp5bG",
+          "url": "https://x.com/swyx/status/2127227032551792874"
+        },
+        {
+          "id": "S11",
+          "title": "Switched my agent swarm to Neon but hitting rate limits even on our enterprise key *sigh* https://t.co/8SrygnV",
+          "url": "https://x.com/garrytan/status/2127257333114036375"
+        },
+        {
+          "id": "S12",
+          "title": "Hats off to the Gemini model training team to be sure",
+          "url": "https://x.com/garrytan/status/2127259402340389114"
+        },
+        {
+          "id": "S13",
+          "title": "sqlite-utils 4.2.2",
+          "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+        },
+        {
+          "id": "S14",
+          "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+          "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+        }
+      ],
+      "itemIds": [
+        "47e153f222bacebc",
+        "d1301edb0b998161",
+        "7af1fddf308bc798",
+        "ad609181ab762203",
+        "6a3af24a1bbbbc08",
+        "886b830551d264bd",
+        "3824eb7544236e81",
+        "ac1f4c68f62fa6af",
+        "f3f2cf2c61f2d94b",
+        "53b92efe6fc3acb0",
+        "ca824316f7e7ca0b",
+        "3f1ddc349303b03c",
+        "e4cec6c9ac7277f2",
+        "e079ec726cf17149"
+      ],
+      "title": "AI 日报｜长期 Agent 的落地难题与工程师的新重心",
+      "summary": "本次新增内容聚焦 Agent 的集成、评估与人工介入成本；Simon Willison 强调工程判断仍重要，另有 Neon 限流反馈、sqlite-utils 修复版本及 AI 科学发现能力的讨论。",
+      "content": "## 今日重点\n\n### 长期 Agent 的机会，可能更多在实施层\n\nAaron Levie 认为，编码之外的长期运行 Agent 很难做到通用的“配置后放手运行”：集成、升级、评估、上下文退化以及人工介入决策，都需要按具体用例处理。他以贷款流程和保险理赔为例，强调必须划清 Agent 与确定性流程的边界，连接数据平台，并在模型升级时保持系统可靠。[S6]\n\n他的判断是，各行业将出现面向 Agent 集群与后台 Agent 的平台，但架构共性并不能消除领域深度和定制实施需求，因此前线部署工程（FDE）与变革管理仍有大量工作。这是作者的产业判断，而非已被数据验证的市场结论。[S6]\n\n**编辑观察：**这条材料提示，评估 Agent 产品不宜只看单次任务演示，还应看持续运行中的评估机制、升级路径和人工接管设计；这些正是从聊天工具走向业务流程时新增的负担。[S6]\n\n## Builder 动态\n\n- **Agent 集群的限流反馈：**Garry Tan 表示，将自己的 Agent 集群切换到“Neon”后，即使使用企业密钥仍遇到速率限制；另一条帖文称赞了 Gemini 模型训练团队，并称 Neon 很特别。现有材料没有给出具体版本、限额或可复现测试，不能据此判断普遍容量或性能表现。[S11][S12]\n- **sqlite-utils 4.2.2：**Simon Willison 于 11 月 29 日介绍该版本，称其为规模较大的错误修复版本，并列出多位贡献者。所给摘要未展开具体修复项目，不宜进一步声称其改善了哪些功能或性能。[S13]\n\n## 值得阅读\n\n### 编码代理普及后，资深工程师还负责什么？\n\nSimon Willison 在 11 月 29 日的文章中介绍了自己再次参加 Lenny’s Podcast 的内容；该期访谈录制于 11 月 16 日。他强调，判断什么值得构建、理解取舍、保证性能与安全，仍是工程师的职责，正在弱化的是亲手输入代码这一环节。[S14]\n\n值得注意的是，他并未把编码代理等同于“不再需要技术专长”：相反，他认为自己的工程技能正是高效使用这些工具的原因。对于需要交付给他人使用的软件，他仍强调技术理解与专业能力的重要性。以上依据所给文章摘录，而非对整期节目的完整审阅。[S14]\n\n## 观察\n\n### AI 加速科学，是否也可能限制探索方向？\n\nAmjad Masad 提出一个需要区分能力层次的问题：模型擅长搜索、重组既有人类知识，可能挖掘跨学科文献中的潜在价值；但他表示，尚未看到太多证据证明大语言模型同样擅长扩展概念空间或质疑基本前提。[S7]\n\n他进一步担忧，如果机器迅速摘走容易获得的成果，人类开展根本性发现的能力可能逐渐退化，科学产出加速也可能伴随“局部最优”的风险。这是思想性假说，不是材料已经证实的科学影响；其阅读价值在于提醒读者区分知识重组效率与原创突破能力。[S7]"
+    },
     {
       "id": "daily-2026-11-29",
       "date": "2026-11-29",
@@ -895,6 +995,198 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "47e153f222bacebc",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "You can just find planets now",
+      "url": "https://x.com/garrytan/status/2127035767616876652",
+      "excerpt": "You can just find planets now\n\nThe era of the gentleman scientist is here\n\nhttps://t.co/4IH34YuEqV https://t.co/5iYYA9N8RP",
+      "author": "Garry Tan",
+      "publishedAt": "2026-11-29T13:43:40.000Z",
+      "collectedAt": "2026-11-30T08:33:47.466488+00:00",
+      "likes": 374,
+      "handle": "garrytan"
+    },
+    {
+      "id": "d1301edb0b998161",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Curious: how many people want to make talking videos but have procrastinated forever because",
+      "url": "https://x.com/zarazhangrui/status/2127090614806393265",
+      "excerpt": "Curious: how many people want to make talking videos but have procrastinated forever because \n\n- you’re self-conscious about how you look on camera \n- you’re worried about not having a great environment/lighting to film in\n- you think it requires professional equipment that you don’t have",
+      "author": "Zara Zhang",
+      "publishedAt": "2026-11-29T17:21:36.000Z",
+      "collectedAt": "2026-11-30T08:33:47.466503+00:00",
+      "likes": 274,
+      "handle": "zarazhangrui"
+    },
+    {
+      "id": "7af1fddf308bc798",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot mo",
+      "url": "https://x.com/petergyang/status/2127103998767579172",
+      "excerpt": "Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot more popular if they weren't called Trump accounts",
+      "author": "Peter Yang",
+      "publishedAt": "2026-11-29T18:14:47.000Z",
+      "collectedAt": "2026-11-30T08:33:47.466321+00:00",
+      "likes": 375,
+      "handle": "petergyang"
+    },
+    {
+      "id": "ad609181ab762203",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "The emergent creativity resulting from @uisdk has greatly surpassed my expectations. Great work by @kostyniuk0",
+      "url": "https://x.com/rauchg/status/2127116788391616847",
+      "excerpt": "The emergent creativity resulting from @uisdk has greatly surpassed my expectations. Great work by @kostyniuk00: https://t.co/SbppgWDg8y  https://t.co/HWL45yx8WB",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-11-29T19:05:36.000Z",
+      "collectedAt": "2026-11-30T08:33:47.466427+00:00",
+      "likes": 972,
+      "handle": "rauchg"
+    },
+    {
+      "id": "6a3af24a1bbbbc08",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "videos like this but for explaining a legacy codebase https://t.co/vVXq5nWbBb",
+      "url": "https://x.com/trq212/status/2127117052590891357",
+      "excerpt": "videos like this but for explaining a legacy codebase https://t.co/vVXq5nWbBb",
+      "author": "Thariq",
+      "publishedAt": "2026-11-29T19:06:39.000Z",
+      "collectedAt": "2026-11-30T08:33:47.466355+00:00",
+      "likes": 5851,
+      "handle": "trq212"
+    },
+    {
+      "id": "886b830551d264bd",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of is",
+      "url": "https://x.com/levie/status/2127123010494865813",
+      "excerpt": "This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general purpose way.\n\nIntegrations, upgrades, evals, context rot, human in the loop decisions, and so on all become challenges that need to be thoughtfully figured out almost every time for each use-case you have with AI. Some degree of this will be solved by the bitter lesson as AI models get better, but other parts are just endemic to non-deterministic systems.\n\nPlatforms will emerge for solving agent swarms and background agents in almost every domain of work. There will certainly be overlap architecturally between these systems, but there is a ton of domain depth and custom implementation required for each vertical. \n\nWhen it was just a basic chat system getting implemented, the change management was trivial. When it comes to reengineering a loan process or insurance claims, you have to figure out what should be agentic vs. deterministic, wiring up a variety of data platforms, evaling the models for each use-case, upgrading the system reliably as model improvements arrive, deciding the human-in-the-loop moments, and so on.\n\nThis is also why we’re going to see a ton of FDE work in the years ahead. The more complex the work is that agents can solve, the more implementation work and change management is required. Lots and lots of opportunity here even as the models get better.",
+      "author": "Aaron Levie",
+      "publishedAt": "2026-11-29T19:30:20.000Z",
+      "collectedAt": "2026-11-30T08:33:47.466445+00:00",
+      "likes": 435,
+      "handle": "levie"
+    },
+    {
+      "id": "3824eb7544236e81",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "The Paradox of AI-Accelerated Science",
+      "url": "https://x.com/amasad/status/2127126504438214988",
+      "excerpt": "The Paradox of AI-Accelerated Science\n\nMy current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge. They can combine ideas across seemingly unrelated fields to arrive at solutions that would be exceedingly hard for humans to discover (especially given how siloed academia is today).\n\nThere’s likely tons of valuable, undiscovered knowledge latent in our collective literature. AI could be a massive accelerant for science.\n\nBut searching a conceptual space is qualitatively different from expanding it—or questioning its basic premises.\n\nI haven’t seen much evidence that LLMs are particularly good at the latter. This is the kind of discovery that often looks like divine inspiration.\n\nThere’s a potentially deleterious effect on science, however. If machines get so good at combining existing ideas that they pick all the low-hanging fruit, it might become increasingly difficult for human scientists to compete. And in the process, our capacity for fundamental discovery might slowly atrophy.\n\nIt would be ironic if an unprecedented acceleration in scientific output ends up trapping civilization in a local optimum.",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-11-29T19:44:13.000Z",
+      "collectedAt": "2026-11-30T08:33:47.466388+00:00",
+      "likes": 846,
+      "handle": "amasad"
+    },
+    {
+      "id": "ac1f4c68f62fa6af",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the sup",
+      "url": "https://x.com/rauchg/status/2127185069630713936",
+      "excerpt": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence.\n\nNot that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical computer” on their shoulders.\n\nIt’s clear now that the puzzle-solving, logic-labyrinth-navigating part of the human brain which once conferred a significant premium in science & engineering skill is now commoditizing.\n\nThe leverage is elsewhere now, it hasn’t ceased to exist. If I had to summarize the metric I’d be optimizing for now, it’s one’s ability to correctly allocate tokens (capital) and to successfully distribute the value they create. To scale intelligence.",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-11-29T23:36:56.000Z",
+      "collectedAt": "2026-11-30T08:33:47.466410+00:00",
+      "likes": 1372,
+      "handle": "rauchg"
+    },
+    {
+      "id": "f3f2cf2c61f2d94b",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "This is the one issue that censorship, cancellation, and AI/algorithmic manipulation remains acceptable.",
+      "url": "https://x.com/amasad/status/2127190298052968806",
+      "excerpt": "This is the one issue that censorship, cancellation, and AI/algorithmic manipulation remains acceptable. \n\nWoke 2.0: https://t.co/gmK7LacAbp",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-11-29T23:57:42.000Z",
+      "collectedAt": "2026-11-30T08:33:47.466370+00:00",
+      "likes": 449,
+      "handle": "amasad"
+    },
+    {
+      "id": "53b92efe6fc3acb0",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "tweeting this chart on thanksgiving week is wild. https://t.co/FNMlFX0EHm https://t.co/YXKLUHp5bG",
+      "url": "https://x.com/swyx/status/2127227032551792874",
+      "excerpt": "tweeting this chart on thanksgiving week is wild. https://t.co/FNMlFX0EHm https://t.co/YXKLUHp5bG",
+      "author": "Swyx",
+      "publishedAt": "2026-11-30T02:23:41.000Z",
+      "collectedAt": "2026-11-30T08:33:47.466265+00:00",
+      "likes": 87,
+      "handle": "swyx"
+    },
+    {
+      "id": "ca824316f7e7ca0b",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Switched my agent swarm to Neon but hitting rate limits even on our enterprise key *sigh* https://t.co/8SrygnV",
+      "url": "https://x.com/garrytan/status/2127257333114036375",
+      "excerpt": "Switched my agent swarm to Neon but hitting rate limits even on our enterprise key *sigh* https://t.co/8SrygnVCuY",
+      "author": "Garry Tan",
+      "publishedAt": "2026-11-30T04:24:05.000Z",
+      "collectedAt": "2026-11-30T08:33:47.466474+00:00",
+      "likes": 422,
+      "handle": "garrytan"
+    },
+    {
+      "id": "3f1ddc349303b03c",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Hats off to the Gemini model training team to be sure",
+      "url": "https://x.com/garrytan/status/2127259402340389114",
+      "excerpt": "Hats off to the Gemini model training team to be sure\n\nNeon is special",
+      "author": "Garry Tan",
+      "publishedAt": "2026-11-30T04:32:18.000Z",
+      "collectedAt": "2026-11-30T08:33:47.466459+00:00",
+      "likes": 62,
+      "handle": "garrytan"
+    },
+    {
+      "id": "e4cec6c9ac7277f2",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "excerpt": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+      "author": "Simon Willison",
+      "publishedAt": "2026-11-29T22:28:22+00:00",
+      "collectedAt": "2026-11-30T08:33:47.589644+00:00"
+    },
+    {
+      "id": "e079ec726cf17149",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "excerpt": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...] But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well. We covered a whole lot of ground in the episode. Here's the YouTube version : Here's a Claude-assisted index of other interesting topics we covered: 7:17 AI mania 11:00 The game that got fun overnight 14:33 Maybe robots don't need world models 17:15 Finding the beep in the box 22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love 28:14 The default moat is gone 34:18 Deep Blue: it doesn't get easier, you just get faster 37:10 The j",
+      "author": "Simon Willison",
+      "publishedAt": "2026-11-29T23:58:09+00:00",
+      "collectedAt": "2026-11-30T08:33:47.589089+00:00"
+    },
     {
       "id": "0d3e5eddc0612d05",
       "sourceId": "builders",
@@ -2629,7 +2921,7 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-11-29T07:35:52.649598+00:00",
+      "lastCheckedAt": "2026-11-30T08:33:47.466596+00:00",
       "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
       "fetchedCount": 20,
       "duplicateCount": 0,
@@ -2643,7 +2935,7 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-11-29T07:35:54.115442+00:00",
+      "lastCheckedAt": "2026-11-30T08:33:49.148299+00:00",
       "message": "新增 0 条；跳过历史重复 16 条、上期前旧内容 0 条",
       "fetchedCount": 16,
       "duplicateCount": 16,
@@ -2656,10 +2948,10 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 1,
-      "lastCheckedAt": "2026-11-29T07:35:52.788978+00:00",
-      "message": "新增 1 条；跳过历史重复 2 条、上期前旧内容 2 条",
-      "fetchedCount": 5,
+      "count": 2,
+      "lastCheckedAt": "2026-11-30T08:33:47.671677+00:00",
+      "message": "新增 2 条；跳过历史重复 2 条、上期前旧内容 2 条",
+      "fetchedCount": 6,
       "duplicateCount": 2,
       "olderItemCount": 2
     },
@@ -2671,21 +2963,21 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-11-29T07:35:52.912214+00:00",
-      "message": "新增 0 条；跳过历史重复 1 条、上期前旧内容 1 条",
-      "fetchedCount": 2,
-      "duplicateCount": 1,
-      "olderItemCount": 1
+      "lastCheckedAt": "2026-11-30T08:33:47.858708+00:00",
+      "message": "时间窗口内暂无新内容",
+      "fetchedCount": 0,
+      "duplicateCount": 0,
+      "olderItemCount": 0
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 13 条，跳过历史重复 19 条、上期前旧内容 3 条",
+    "message": "4/4 个来源完成采集；新增 14 条，跳过历史重复 18 条、上期前旧内容 2 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-11-29T07:35:54.116124+00:00",
-    "date": "2026-11-29",
-    "newItemCount": 13,
-    "duplicateCount": 19,
-    "olderItemCount": 3
+    "lastAttemptAt": "2026-11-30T08:33:49.149148+00:00",
+    "date": "2026-11-30",
+    "newItemCount": 14,
+    "duplicateCount": 18,
+    "olderItemCount": 2
   }
 }
