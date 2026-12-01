@@ -1,8 +1,138 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T08:33:49.149130+00:00",
+  "updatedAt": "2026-12-01T16:11:51.594906+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-02",
+      "date": "2026-12-02",
+      "createdAt": "2026-12-01T16:12:22.372655+00:00",
+      "collectedAt": "2026-12-01T16:11:50.788229+00:00",
+      "mode": "ai",
+      "itemCount": 19,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time",
+          "url": "https://x.com/sama/status/2127475421830852976"
+        },
+        {
+          "id": "S2",
+          "title": "frontier AI writing output has passed a critical point recently: it's actually good enough to use as a profess",
+          "url": "https://x.com/danshipper/status/2127477880775164332"
+        },
+        {
+          "id": "S3",
+          "title": "ChatGPT launched 4 years ago today.",
+          "url": "https://x.com/sama/status/2127481816756216165"
+        },
+        {
+          "id": "S4",
+          "title": "(For example, I don't really know how to make a prediction like this for the next 4 years.) https://t.co/Ud9pv",
+          "url": "https://x.com/sama/status/2127482054468386835"
+        },
+        {
+          "id": "S5",
+          "title": "Projects are now in beta on Team and Enterprise plans.",
+          "url": "https://x.com/claudeai/status/2127510153205608636"
+        },
+        {
+          "id": "S6",
+          "title": "Admins decide whether it's on for their organization.",
+          "url": "https://x.com/claudeai/status/2127510156435169708"
+        },
+        {
+          "id": "S7",
+          "title": "Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Anni",
+          "url": "https://x.com/steipete/status/2127518604203864384"
+        },
+        {
+          "id": "S8",
+          "title": "“For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tes",
+          "url": "https://x.com/levie/status/2127539948891050155"
+        },
+        {
+          "id": "S9",
+          "title": "I did this for 18 months.",
+          "url": "https://x.com/steipete/status/2127601591977164996"
+        },
+        {
+          "id": "S10",
+          "title": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more prod",
+          "url": "https://x.com/thsottiaux/status/2127630384460668973"
+        },
+        {
+          "id": "S11",
+          "title": "Should we rebrand Codex to Cursor",
+          "url": "https://x.com/thsottiaux/status/2127632122823549130"
+        },
+        {
+          "id": "S12",
+          "title": "Global reset tomorrow around 4pm PST. We're so back",
+          "url": "https://x.com/thsottiaux/status/2127647342405054646"
+        },
+        {
+          "id": "S13",
+          "title": "Week Progress",
+          "url": "https://simonwillison.net/2026/Nov/30/week-progress/"
+        },
+        {
+          "id": "S14",
+          "title": "Edge AI in wonderland",
+          "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+        },
+        {
+          "id": "S15",
+          "title": "AutoFA: Towards Targeted AI Improvement",
+          "url": "https://huggingface.co/blog/nvidia/autofa"
+        },
+        {
+          "id": "S16",
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+        },
+        {
+          "id": "S17",
+          "title": "State of Open Source on Hugging Face: Fall 2026",
+          "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+        },
+        {
+          "id": "S18",
+          "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+        },
+        {
+          "id": "S19",
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+        }
+      ],
+      "itemIds": [
+        "062f1e675ac458b8",
+        "ab5a15fcf77394cb",
+        "03086656f0462fbd",
+        "4b52275fba2085dc",
+        "a16ff8bb8e32df64",
+        "3a8bc6d1b226b64c",
+        "312ea85186443f4e",
+        "9be31f31d809fd0f",
+        "f73acfa740dc609f",
+        "544d2693465e9441",
+        "f5741a7a080065da",
+        "b6209997c8fed916",
+        "dd91bbeb33a53508",
+        "6852b0c2f6764cdd",
+        "08fba4038b5b168c",
+        "d8ce1ccdf4ac4fcb",
+        "10d2162787d225eb",
+        "167cc122864d48b1",
+        "4429878c784dc5cc"
+      ],
+      "title": "AI 日报｜Claude 并行任务测试，超级智能能力边界引讨论",
+      "summary": "Claude Projects 面向团队与企业套餐开启测试，可拆分并行处理大型任务；Sam Altman 主张限制超级智能相对人类的能力差距。[S1][S5][S6]",
+      "content": "## 今日重点\n\n### Claude Projects 开启团队与企业测试\nClaude 官方于 11 月 30 日宣布，Projects 已在 Team 和 Enterprise 套餐进入 beta。按官方描述，用户可以交付回答 RFP（征求建议书）、代码迁移等大型任务，由 Claude 将工作拆分为多个线程并行执行；是否为组织启用，由管理员决定。[S5][S6]\n\n**观察：**这项更新值得关注的是大型任务的拆分与并行执行，以及组织级启用控制。现有条目未提供性能评测、额度、价格或更详细的权限说明，尚不能判断实际提效幅度。[S5][S6]\n\n### Sam Altman 提出限制超级智能与人类的能力差距\nAltman 于 11 月 30 日提出，应限制超级智能相对人类可以达到的智能水平；随着安全措施可信度提升、人类能力增长，限制可以逐步放宽。他将保持人类对未来的控制权作为理由，并认为近期约束主要涉及可监测性与对齐，随后社会需要决定能接受多大的能力差距。[S1]\n\n在纪念 ChatGPT 推出四周年的另一则帖子中，他再次强调，应在确保人类保持控制的限制下推进。这是个人提出的高层次主张，并非已公布的具体政策或技术方案；其本人也表示，细节十分重要。[S1][S3]\n\n## Builder 动态\n\n- **Codex Cloud 的生产力主张仍待验证。**Thomas Sottiaux 预测，2027 年将是 Codex Cloud 的一年，并称完成配置的团队似乎比本地开发团队更高效。原帖没有提供样本、测量方法或量化结果，应视为个人观察与预测，而非已验证结论或产品发布公告。[S10]\n- **用时间进度辅助判断订阅额度消耗。**Simon Willison 介绍了小工具 Week Progress：将一周已过去的时间可视化为百分比，方便与 Claude Code 显示的额度消耗比例比较。其个人订阅每周三上午 11 点重置；这一时间不应被理解为所有用户的统一重置规则。[S13]\n\n## 值得阅读\n\n以下新增条目仅提供标题与链接，没有正文；这里只整理标题明确透露的主题，不据此评价效果、许可证或实际可用性。\n\n- **DR Tulu 2：开放式深度研究智能体。**标题称其在多样化模拟环境中训练；训练方法、评测表现与开放范围仍需查阅正文确认。[S19]\n- **Granite Docling V2：面向端到端文档转换的紧凑视觉语言模型。**可关注文档转换方向，但现有材料没有模型规模、支持格式或准确率信息。[S16]\n- **Hugging Face《2026 年秋季开源现状》。**可作为开源生态观察的候选读物；当前条目未提供报告数据，不能据此概括生态增长或项目排名。[S17]"
+    },
     {
       "id": "daily-2026-11-30",
       "date": "2026-11-30",
@@ -995,6 +1125,258 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "062f1e675ac458b8",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time",
+      "url": "https://x.com/sama/status/2127475421830852976",
+      "excerpt": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.\n\nWe need this because we must ensure that people remain in control of the future.\n\nAI systems vastly beyond our understanding may also be beyond our control. In the immediate term, the limiters on progress will be around monitorability and alignment, but soon society will have to decide how much smarter than people we are comfortable with AI becoming, and this is a very deep question.\n\nThis is a high-level idea, and the details will matter a lot, but it seems quite important.  It is not a natural position for me to be excited about, but I am. I love technology, and I love technological acceleration, but I love people more.\n\nhttps://t.co/DrJH4BF1jE",
+      "author": "Sam Altman",
+      "publishedAt": "2026-11-30T18:50:41.000Z",
+      "collectedAt": "2026-12-01T16:11:50.867411+00:00",
+      "likes": 10254,
+      "handle": "sama"
+    },
+    {
+      "id": "ab5a15fcf77394cb",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "frontier AI writing output has passed a critical point recently: it's actually good enough to use as a profess",
+      "url": "https://x.com/danshipper/status/2127477880775164332",
+      "excerpt": "frontier AI writing output has passed a critical point recently: it's actually good enough to use as a professional writer\n\n@lauraentis compiled all of the best practices from top internet writers @every and elsewhere to help you get started:\nhttps://t.co/sVyHieKkkM https://t.co/lczylfgkdG",
+      "author": "Dan Shipper",
+      "publishedAt": "2026-11-30T19:00:28.000Z",
+      "collectedAt": "2026-12-01T16:11:50.867293+00:00",
+      "likes": 367,
+      "handle": "danshipper"
+    },
+    {
+      "id": "03086656f0462fbd",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "ChatGPT launched 4 years ago today.",
+      "url": "https://x.com/sama/status/2127481816756216165",
+      "excerpt": "ChatGPT launched 4 years ago today.\n\nAI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.\n\nI'm excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control. https://t.co/F0uWRIdNmi",
+      "author": "Sam Altman",
+      "publishedAt": "2026-11-30T19:16:06.000Z",
+      "collectedAt": "2026-12-01T16:11:50.867356+00:00",
+      "likes": 20103,
+      "handle": "sama"
+    },
+    {
+      "id": "4b52275fba2085dc",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "(For example, I don't really know how to make a prediction like this for the next 4 years.) https://t.co/Ud9pv",
+      "url": "https://x.com/sama/status/2127482054468386835",
+      "excerpt": "(For example, I don't really know how to make a prediction like this for the next 4 years.) https://t.co/Ud9pvTR4tZ",
+      "author": "Sam Altman",
+      "publishedAt": "2026-11-30T19:17:03.000Z",
+      "collectedAt": "2026-12-01T16:11:50.867326+00:00",
+      "likes": 15523,
+      "handle": "sama"
+    },
+    {
+      "id": "a16ff8bb8e32df64",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Projects are now in beta on Team and Enterprise plans.",
+      "url": "https://x.com/claudeai/status/2127510153205608636",
+      "excerpt": "Projects are now in beta on Team and Enterprise plans.\n\nGive Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. https://t.co/KrYDjPeH9Z",
+      "author": "Claude",
+      "publishedAt": "2026-11-30T21:08:42.000Z",
+      "collectedAt": "2026-12-01T16:11:50.867468+00:00",
+      "likes": 6725,
+      "handle": "claudeai"
+    },
+    {
+      "id": "3a8bc6d1b226b64c",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Admins decide whether it's on for their organization.",
+      "url": "https://x.com/claudeai/status/2127510156435169708",
+      "excerpt": "Admins decide whether it's on for their organization.\n\nRead more: https://t.co/m4s3KQ2Oiw",
+      "author": "Claude",
+      "publishedAt": "2026-11-30T21:08:43.000Z",
+      "collectedAt": "2026-12-01T16:11:50.867444+00:00",
+      "likes": 184,
+      "handle": "claudeai"
+    },
+    {
+      "id": "312ea85186443f4e",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Anni",
+      "url": "https://x.com/steipete/status/2127518604203864384",
+      "excerpt": "Cursor-> Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.",
+      "author": "Peter Steinberger",
+      "publishedAt": "2026-11-30T21:42:17.000Z",
+      "collectedAt": "2026-12-01T16:11:50.867200+00:00",
+      "likes": 5631,
+      "handle": "steipete"
+    },
+    {
+      "id": "9be31f31d809fd0f",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "“For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tes",
+      "url": "https://x.com/levie/status/2127539948891050155",
+      "excerpt": "“For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not.”\n\nThe Internet survives another day. https://t.co/NglagGun0i",
+      "author": "Aaron Levie",
+      "publishedAt": "2026-11-30T23:07:06.000Z",
+      "collectedAt": "2026-12-01T16:11:50.867034+00:00",
+      "likes": 315,
+      "handle": "levie"
+    },
+    {
+      "id": "f73acfa740dc609f",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I did this for 18 months.",
+      "url": "https://x.com/steipete/status/2127601591977164996",
+      "excerpt": "I did this for 18 months.\n\nEventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time.\n\nBeen fun tho. https://t.co/wHWWmXuw57",
+      "author": "Peter Steinberger",
+      "publishedAt": "2026-12-01T03:12:03.000Z",
+      "collectedAt": "2026-12-01T16:11:50.867169+00:00",
+      "likes": 2371,
+      "handle": "steipete"
+    },
+    {
+      "id": "544d2693465e9441",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more prod",
+      "url": "https://x.com/thsottiaux/status/2127630384460668973",
+      "excerpt": "2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally. https://t.co/KF8x3YcLoc",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-01T05:06:27.000Z",
+      "collectedAt": "2026-12-01T16:11:50.866922+00:00",
+      "likes": 1763,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "f5741a7a080065da",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Should we rebrand Codex to Cursor",
+      "url": "https://x.com/thsottiaux/status/2127632122823549130",
+      "excerpt": "Should we rebrand Codex to Cursor",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-01T05:13:22.000Z",
+      "collectedAt": "2026-12-01T16:11:50.866897+00:00",
+      "likes": 4939,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "b6209997c8fed916",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Global reset tomorrow around 4pm PST. We're so back",
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "excerpt": "Global reset tomorrow around 4pm PST. We're so back",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-01T06:13:50.000Z",
+      "collectedAt": "2026-12-01T16:11:50.866867+00:00",
+      "likes": 2622,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "dd91bbeb33a53508",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "excerpt": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools",
+      "author": "Simon Willison",
+      "publishedAt": "2026-11-30T19:57:27+00:00",
+      "collectedAt": "2026-12-01T16:11:51.398420+00:00"
+    },
+    {
+      "id": "6852b0c2f6764cdd",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-11-30T11:16:32+00:00",
+      "collectedAt": "2026-12-01T16:11:51.250301+00:00"
+    },
+    {
+      "id": "08fba4038b5b168c",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-11-30T13:56:10+00:00",
+      "collectedAt": "2026-12-01T16:11:51.250275+00:00"
+    },
+    {
+      "id": "d8ce1ccdf4ac4fcb",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-11-30T15:10:01+00:00",
+      "collectedAt": "2026-12-01T16:11:51.250246+00:00"
+    },
+    {
+      "id": "10d2162787d225eb",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-11-30T22:15:02+00:00",
+      "collectedAt": "2026-12-01T16:11:51.250213+00:00"
+    },
+    {
+      "id": "167cc122864d48b1",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-01T15:50:26+00:00",
+      "collectedAt": "2026-12-01T16:11:51.250184+00:00"
+    },
+    {
+      "id": "4429878c784dc5cc",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-01T15:56:55+00:00",
+      "collectedAt": "2026-12-01T16:11:51.250146+00:00"
+    },
     {
       "id": "47e153f222bacebc",
       "sourceId": "builders",
@@ -2921,9 +3303,9 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-11-30T08:33:47.466596+00:00",
+      "lastCheckedAt": "2026-12-01T16:11:50.867525+00:00",
       "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
-      "fetchedCount": 20,
+      "fetchedCount": 22,
       "duplicateCount": 0,
       "olderItemCount": 0
     },
@@ -2935,7 +3317,7 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-11-30T08:33:49.148299+00:00",
+      "lastCheckedAt": "2026-12-01T16:11:51.594141+00:00",
       "message": "新增 0 条；跳过历史重复 16 条、上期前旧内容 0 条",
       "fetchedCount": 16,
       "duplicateCount": 16,
@@ -2948,12 +3330,12 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 2,
-      "lastCheckedAt": "2026-11-30T08:33:47.671677+00:00",
-      "message": "新增 2 条；跳过历史重复 2 条、上期前旧内容 2 条",
-      "fetchedCount": 6,
-      "duplicateCount": 2,
-      "olderItemCount": 2
+      "count": 1,
+      "lastCheckedAt": "2026-12-01T16:11:51.486186+00:00",
+      "message": "新增 1 条；跳过历史重复 3 条、上期前旧内容 0 条",
+      "fetchedCount": 4,
+      "duplicateCount": 3,
+      "olderItemCount": 0
     },
     {
       "id": "huggingface",
@@ -2961,23 +3343,23 @@
       "kind": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "enabled": true,
-      "status": "empty",
-      "count": 0,
-      "lastCheckedAt": "2026-11-30T08:33:47.858708+00:00",
-      "message": "时间窗口内暂无新内容",
-      "fetchedCount": 0,
+      "status": "ok",
+      "count": 6,
+      "lastCheckedAt": "2026-12-01T16:11:51.298697+00:00",
+      "message": "新增 6 条；跳过历史重复 0 条、上期前旧内容 0 条",
+      "fetchedCount": 6,
       "duplicateCount": 0,
       "olderItemCount": 0
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 14 条，跳过历史重复 18 条、上期前旧内容 2 条",
+    "message": "4/4 个来源完成采集；新增 19 条，跳过历史重复 19 条、上期前旧内容 0 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-11-30T08:33:49.149148+00:00",
-    "date": "2026-11-30",
-    "newItemCount": 14,
-    "duplicateCount": 18,
-    "olderItemCount": 2
+    "lastAttemptAt": "2026-12-01T16:11:51.594923+00:00",
+    "date": "2026-12-02",
+    "newItemCount": 19,
+    "duplicateCount": 19,
+    "olderItemCount": 0
   }
 }
