@@ -1,8 +1,132 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T21:40:12.567217+00:00",
+  "updatedAt": "2026-12-04T01:10:09.762561+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-04",
+      "date": "2026-12-04",
+      "createdAt": "2026-12-04T01:10:35.123005+00:00",
+      "collectedAt": "2026-12-04T01:10:09.271158+00:00",
+      "mode": "ai",
+      "itemCount": 18,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "Dots come to Plus today! And the EU.",
+          "url": "https://x.com/sama/status/2128248766792618217"
+        },
+        {
+          "id": "S2",
+          "title": "This woman is a visionary https://t.co/ppSy0GB1ST",
+          "url": "https://x.com/petergyang/status/2128277775169814739"
+        },
+        {
+          "id": "S3",
+          "title": "The best AI safety proposals are ones that harness the competitive dynamics of the industry rather than fight",
+          "url": "https://x.com/amasad/status/2128279527873028432"
+        },
+        {
+          "id": "S4",
+          "title": "Claude is now available on premises through AWS AI Factories in approved geographies.",
+          "url": "https://x.com/claudeai/status/2128280613883162826"
+        },
+        {
+          "id": "S5",
+          "title": "New Claude models will be available as they launch in AWS Regions, with availability varying by geography.",
+          "url": "https://x.com/claudeai/status/2128280617129275698"
+        },
+        {
+          "id": "S6",
+          "title": "After years of following the 🐐, it was so fun to have @jeff_weinstein sharing his candid thoughts on all thing",
+          "url": "https://x.com/nikunj/status/2128287792371503303"
+        },
+        {
+          "id": "S7",
+          "title": "this seems like a good idea. beyond the RSI pacing benefits, having internal models that are more powerful tha",
+          "url": "https://x.com/trq212/status/2128294166715380114"
+        },
+        {
+          "id": "S8",
+          "title": "Asian Americans of NYC need to organize because the same thing that happened to Asian Americans in San Francis",
+          "url": "https://x.com/garrytan/status/2128295066825625763"
+        },
+        {
+          "id": "S9",
+          "title": "Yes, Codex or whatever code harness... but with frontier models unavailable to the public that are several gen",
+          "url": "https://x.com/garrytan/status/2128295393352200618"
+        },
+        {
+          "id": "S10",
+          "title": "How many people who were on the Forbes Midas List top 10 could also be on the GitHub top 10 open source contri",
+          "url": "https://x.com/garrytan/status/2128313838764544295"
+        },
+        {
+          "id": "S11",
+          "title": "nature is healing https://t.co/NEeBuiy5ni",
+          "url": "https://x.com/steipete/status/2128313928493195622"
+        },
+        {
+          "id": "S12",
+          "title": "e/acc has cooked ecc 🙈 https://t.co/5k6ZkVkLlD",
+          "url": "https://x.com/nikunj/status/2128367939468587512"
+        },
+        {
+          "id": "S13",
+          "title": "Datasette Charts: Datasette Advent Day 2",
+          "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/"
+        },
+        {
+          "id": "S14",
+          "title": "Quoting Matthew Prince",
+          "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/"
+        },
+        {
+          "id": "S15",
+          "title": "datasette-graphql 3.1a0",
+          "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
+        },
+        {
+          "id": "S16",
+          "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+          "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
+        },
+        {
+          "id": "S17",
+          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+        },
+        {
+          "id": "S18",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "url": "https://huggingface.co/blog/allenai/molmo3"
+        }
+      ],
+      "itemIds": [
+        "90763fe7d86e9ecf",
+        "9613b92bca64c440",
+        "392fa32d4d39fef2",
+        "ea7ba40d941bc3d4",
+        "ce7a74a1e6f8fcb9",
+        "92d4794a9ed2ab23",
+        "3c4007e7151b73d5",
+        "36af960f45002351",
+        "bbc788b89645f578",
+        "b3107d97895bc971",
+        "d5e7604ffe7c4c07",
+        "f246869aabfffde7",
+        "675c26ded30521bf",
+        "2f13771013b3b2cb",
+        "656acef1de1c10b2",
+        "46277a20dae0ff0a",
+        "cbe7fe7c43bf2c42",
+        "c86dc9c84cf7f490"
+      ],
+      "title": "AI 日报｜Claude 进入企业自有数据中心，端侧与 3D 视觉模型出现新线索",
+      "summary": "Claude 宣布通过 AWS AI Factories 支持企业自有数据中心部署；Dots 扩展至 Plus 与欧盟。另关注 Datasette 工具更新、两篇视觉语言模型文章及后量子密码迁移讨论。",
+      "content": "## 本期重点\n\n### Claude 支持企业自有数据中心部署\nClaude 官方于 12 月 3 日宣布，可在获准地区通过 AWS AI Factories 在企业自有数据中心运行 Claude，提示词和输出留在企业数据中心内，基础设施由 AWS 建设和运营。**这是企业自有场地部署，但不等于企业自行运维基础设施。**[S4]\n\n官方同时表示，新 Claude 模型将在 AWS 区域上线时提供，具体可用性因地理区域而异。现有材料未列出获准地区、价格或详细部署条件，不能据此认定所有地区均可使用。[S5]\n\n### Dots 扩展至 Plus 与欧盟\nSam Altman 在 12 月 2 日的帖子中称，Dots 当日进入 Plus 和欧盟，并提及 ChatGPT 应用重新设计。材料没有解释 Dots 的具体功能，也未交代完整开放范围与节奏。[S1]\n\n## Builder 动态\n\n### Datasette：可视化、鉴权与数据录入工具更新\n- **自动推荐图表**：12 月 2 日介绍的新插件 Datasette Charts，会根据数据形态建议图表；演示涵盖地图、折线图、柱状图、日历热力图和箱线图。[S13]\n- **GraphQL 继承登录身份**：12 月 3 日的 datasette-graphql 3.1a0 更新让查询以当前登录用户身份执行，支持通过 Cookie 或 API Token 访问受鉴权保护的实例和表；同时升级 GraphiQL 至 4.1.2，修复配置 `base_url` 时的查询端点问题，要求 Datasette 1.0a47 或更高版本。[S15]\n- **建表与数据编辑教程**：新视频覆盖建表、插入和更新数据、修改表结构、外键及多对多关系，并介绍 1.0a47 新增的“标签列”设置，用于在关联关系中展示记录摘要。[S16]\n\n## 开放模型线索\n\n两篇新增文章值得后续核查，但本次均未提供正文，**不能据标题推断性能、许可证或权重开放情况**：\n\n- **VisionPsy2**：标题聚焦十亿参数以下的端侧视觉语言模型；具体模型规格、端侧资源需求和评测结果未知。[S17]\n- **Molmo 3**：标题称为开放视觉语言模型引入 3D 理解与定位能力；具体任务范围、实现方式和开放内容未知。[S18]\n\n## 值得关注\n\n### 后量子密码迁移：有紧迫性表态，尚无技术细节\nSimon Willison 的摘录引用 Cloudflare CEO Matthew Prince 的表态，强调加密系统向后量子标准迁移的紧迫性，并关联一份涉及 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 的联合声明。**现有材料没有提供声明全文或技术证据，不能据此判断现有密码体系已被攻破，也不能给出风险时间表。**[S14]\n\n### 将 RSI 与公开部署挂钩的讨论\nAmjad Masad 支持利用行业竞争机制推动安全，并将“把 RSI 与公开部署挂钩”视为例子；另一则帖子从公平性角度赞同，同时指出定价和分类器仍有难题。这里呈现的是个人观点，材料不足以还原完整方案，更不代表已形成行业规则。[S3][S7]"
+    },
     {
       "id": "daily-2026-12-03",
       "date": "2026-12-03",
@@ -1249,6 +1373,246 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "90763fe7d86e9ecf",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Dots come to Plus today! And the EU.",
+      "url": "https://x.com/sama/status/2128248766792618217",
+      "excerpt": "Dots come to Plus today! And the EU.\n\nAlso a redesign of the ChatGPT app I like much better. https://t.co/OvL062Dp7C",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-02T22:03:41.000Z",
+      "collectedAt": "2026-12-04T01:10:09.353918+00:00",
+      "likes": 3869,
+      "handle": "sama"
+    },
+    {
+      "id": "9613b92bca64c440",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "This woman is a visionary https://t.co/ppSy0GB1ST",
+      "url": "https://x.com/petergyang/status/2128277775169814739",
+      "excerpt": "This woman is a visionary https://t.co/ppSy0GB1ST",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-02T23:58:57.000Z",
+      "collectedAt": "2026-12-04T01:10:09.353786+00:00",
+      "likes": 747,
+      "handle": "petergyang"
+    },
+    {
+      "id": "392fa32d4d39fef2",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "The best AI safety proposals are ones that harness the competitive dynamics of the industry rather than fight",
+      "url": "https://x.com/amasad/status/2128279527873028432",
+      "excerpt": "The best AI safety proposals are ones that harness the competitive dynamics of the industry rather than fight them. Tying RSI to public deployment is an elegant example of this. https://t.co/eN3gk6Ie5o",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-03T00:05:55.000Z",
+      "collectedAt": "2026-12-04T01:10:09.353800+00:00",
+      "likes": 209,
+      "handle": "amasad"
+    },
+    {
+      "id": "ea7ba40d941bc3d4",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Claude is now available on premises through AWS AI Factories in approved geographies.",
+      "url": "https://x.com/claudeai/status/2128280613883162826",
+      "excerpt": "Claude is now available on premises through AWS AI Factories in approved geographies.\n\nOrganizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure. https://t.co/kIU2FmeAFt",
+      "author": "Claude",
+      "publishedAt": "2026-12-03T00:10:14.000Z",
+      "collectedAt": "2026-12-04T01:10:09.353933+00:00",
+      "likes": 5000,
+      "handle": "claudeai"
+    },
+    {
+      "id": "ce7a74a1e6f8fcb9",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "New Claude models will be available as they launch in AWS Regions, with availability varying by geography.",
+      "url": "https://x.com/claudeai/status/2128280617129275698",
+      "excerpt": "New Claude models will be available as they launch in AWS Regions, with availability varying by geography.\n\nRead more: https://t.co/HA1UdeTXOa",
+      "author": "Claude",
+      "publishedAt": "2026-12-03T00:10:15.000Z",
+      "collectedAt": "2026-12-04T01:10:09.353926+00:00",
+      "likes": 217,
+      "handle": "claudeai"
+    },
+    {
+      "id": "92d4794a9ed2ab23",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "After years of following the 🐐, it was so fun to have @jeff_weinstein sharing his candid thoughts on all thing",
+      "url": "https://x.com/nikunj/status/2128287792371503303",
+      "excerpt": "After years of following the 🐐, it was so fun to have @jeff_weinstein sharing his candid thoughts on all things infra. Thank you for coming! \n\nPS: he’s even funnier IRL 😅 https://t.co/GjU2h9xW7x https://t.co/IxVJ8d8ELK",
+      "author": "Nikunj Kothari",
+      "publishedAt": "2026-12-03T00:38:46.000Z",
+      "collectedAt": "2026-12-04T01:10:09.353880+00:00",
+      "likes": 62,
+      "handle": "nikunj"
+    },
+    {
+      "id": "3c4007e7151b73d5",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "this seems like a good idea. beyond the RSI pacing benefits, having internal models that are more powerful tha",
+      "url": "https://x.com/trq212/status/2128294166715380114",
+      "excerpt": "this seems like a good idea. beyond the RSI pacing benefits, having internal models that are more powerful than public ones has always felt against the spirit of fairness and abundance\n\nthough there are still tricky questions to work out with pricing and classifiers https://t.co/S6vJDApjbW",
+      "author": "Thariq",
+      "publishedAt": "2026-12-03T01:04:05.000Z",
+      "collectedAt": "2026-12-04T01:10:09.353793+00:00",
+      "likes": 785,
+      "handle": "trq212"
+    },
+    {
+      "id": "36af960f45002351",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Asian Americans of NYC need to organize because the same thing that happened to Asian Americans in San Francis",
+      "url": "https://x.com/garrytan/status/2128295066825625763",
+      "excerpt": "Asian Americans of NYC need to organize because the same thing that happened to Asian Americans in San Francisco under Chesa Boudin is coming for NYC.\n\nWe organized, and you need to also. https://t.co/FDGgBnPhnk",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-03T01:07:40.000Z",
+      "collectedAt": "2026-12-04T01:10:09.353844+00:00",
+      "likes": 1505,
+      "handle": "garrytan"
+    },
+    {
+      "id": "bbc788b89645f578",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Yes, Codex or whatever code harness... but with frontier models unavailable to the public that are several gen",
+      "url": "https://x.com/garrytan/status/2128295393352200618",
+      "excerpt": "Yes, Codex or whatever code harness... but with frontier models unavailable to the public that are several generations farther along https://t.co/CX1jXim4jE",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-03T01:08:58.000Z",
+      "collectedAt": "2026-12-04T01:10:09.353836+00:00",
+      "likes": 50,
+      "handle": "garrytan"
+    },
+    {
+      "id": "b3107d97895bc971",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "How many people who were on the Forbes Midas List top 10 could also be on the GitHub top 10 open source contri",
+      "url": "https://x.com/garrytan/status/2128313838764544295",
+      "excerpt": "How many people who were on the Forbes Midas List top 10 could also be on the GitHub top 10 open source contributors of the month?\n\nThanks for using gstack :-) https://t.co/KF6qm1CjXd",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-03T02:22:15.000Z",
+      "collectedAt": "2026-12-04T01:10:09.353828+00:00",
+      "likes": 142,
+      "handle": "garrytan"
+    },
+    {
+      "id": "d5e7604ffe7c4c07",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "nature is healing https://t.co/NEeBuiy5ni",
+      "url": "https://x.com/steipete/status/2128313928493195622",
+      "excerpt": "nature is healing https://t.co/NEeBuiy5ni",
+      "author": "Peter Steinberger",
+      "publishedAt": "2026-12-03T02:22:37.000Z",
+      "collectedAt": "2026-12-04T01:10:09.353887+00:00",
+      "likes": 677,
+      "handle": "steipete"
+    },
+    {
+      "id": "f246869aabfffde7",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "e/acc has cooked ecc 🙈 https://t.co/5k6ZkVkLlD",
+      "url": "https://x.com/nikunj/status/2128367939468587512",
+      "excerpt": "e/acc has cooked ecc 🙈 https://t.co/5k6ZkVkLlD",
+      "author": "Nikunj Kothari",
+      "publishedAt": "2026-12-03T05:57:14.000Z",
+      "collectedAt": "2026-12-04T01:10:09.353860+00:00",
+      "likes": 34,
+      "handle": "nikunj"
+    },
+    {
+      "id": "675c26ded30521bf",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "excerpt": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualization , youtube , datasette , datasette-charts",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-02T23:59:03+00:00",
+      "collectedAt": "2026-12-04T01:10:09.625667+00:00"
+    },
+    {
+      "id": "2f13771013b3b2cb",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "excerpt": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-03T05:06:41+00:00",
+      "collectedAt": "2026-12-04T01:10:09.625405+00:00"
+    },
+    {
+      "id": "656acef1de1c10b2",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "excerpt": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106 GraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url , including in Datasette Lite . #106 Now requires Datasette 1.0a47 or later. Getting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one . I had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone. Tags: datasette , graphql",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-03T19:04:57+00:00",
+      "collectedAt": "2026-12-04T01:10:09.624974+00:00"
+    },
+    {
+      "id": "46277a20dae0ff0a",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "excerpt": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table is included in a relationship Datasette knows which columns to use to summarize it. In this video I used this uvx command to launch Datasette without needing to first install it: uvx --pre datasette sightings.db --create --root The --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet exist, and the --root option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data. Tags: youtube , datasette",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-03T23:59:21+00:00",
+      "collectedAt": "2026-12-04T01:10:09.624440+00:00"
+    },
+    {
+      "id": "cbe7fe7c43bf2c42",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-03T05:01:31+00:00",
+      "collectedAt": "2026-12-04T01:10:09.524826+00:00"
+    },
+    {
+      "id": "c86dc9c84cf7f490",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-03T15:55:32+00:00",
+      "collectedAt": "2026-12-04T01:10:09.524803+00:00"
+    },
     {
       "id": "ec71d53da6521900",
       "sourceId": "builders",
@@ -3667,11 +4031,11 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-02T21:40:10.643964+00:00",
-      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
-      "fetchedCount": 32,
+      "lastCheckedAt": "2026-12-04T01:10:09.353974+00:00",
+      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 9 条",
+      "fetchedCount": 26,
       "duplicateCount": 0,
-      "olderItemCount": 0
+      "olderItemCount": 9
     },
     {
       "id": "github",
@@ -3681,7 +4045,7 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-12-02T21:40:12.566558+00:00",
+      "lastCheckedAt": "2026-12-04T01:10:09.761962+00:00",
       "message": "新增 0 条；跳过历史重复 16 条、上期前旧内容 0 条",
       "fetchedCount": 16,
       "duplicateCount": 16,
@@ -3695,10 +4059,10 @@
       "enabled": true,
       "status": "ok",
       "count": 4,
-      "lastCheckedAt": "2026-12-02T21:40:10.888010+00:00",
-      "message": "新增 4 条；跳过历史重复 3 条、上期前旧内容 2 条",
-      "fetchedCount": 9,
-      "duplicateCount": 3,
+      "lastCheckedAt": "2026-12-04T01:10:09.654908+00:00",
+      "message": "新增 4 条；跳过历史重复 4 条、上期前旧内容 2 条",
+      "fetchedCount": 10,
+      "duplicateCount": 4,
       "olderItemCount": 2
     },
     {
@@ -3709,21 +4073,21 @@
       "enabled": true,
       "status": "ok",
       "count": 2,
-      "lastCheckedAt": "2026-12-02T21:40:10.811999+00:00",
-      "message": "新增 2 条；跳过历史重复 5 条、上期前旧内容 0 条",
-      "fetchedCount": 7,
-      "duplicateCount": 5,
-      "olderItemCount": 0
+      "lastCheckedAt": "2026-12-04T01:10:09.535654+00:00",
+      "message": "新增 2 条；跳过历史重复 2 条、上期前旧内容 1 条",
+      "fetchedCount": 5,
+      "duplicateCount": 2,
+      "olderItemCount": 1
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 18 条，跳过历史重复 24 条、上期前旧内容 2 条",
+    "message": "4/4 个来源完成采集；新增 18 条，跳过历史重复 22 条、上期前旧内容 12 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-02T21:40:12.567233+00:00",
-    "date": "2026-12-03",
+    "lastAttemptAt": "2026-12-04T01:10:09.762574+00:00",
+    "date": "2026-12-04",
     "newItemCount": 18,
-    "duplicateCount": 24,
-    "olderItemCount": 2
+    "duplicateCount": 22,
+    "olderItemCount": 12
   }
 }
