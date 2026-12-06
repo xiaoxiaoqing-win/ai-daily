@@ -1,8 +1,162 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T07:55:45.959868+00:00",
+  "updatedAt": "2026-12-06T07:42:02.402919+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-06",
+      "date": "2026-12-06",
+      "createdAt": "2026-12-06T07:42:25.774507+00:00",
+      "collectedAt": "2026-12-06T07:42:00.872988+00:00",
+      "mode": "ai",
+      "itemCount": 23,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines?",
+          "url": "https://x.com/adityaag/status/2129159307354931521"
+        },
+        {
+          "id": "S2",
+          "title": "I've been heads down for a bit, what did I miss?",
+          "url": "https://x.com/AmandaAskell/status/2129255966562722047"
+        },
+        {
+          "id": "S3",
+          "title": "Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
+          "url": "https://x.com/sama/status/2129286759980941733"
+        },
+        {
+          "id": "S4",
+          "title": "This is an interesting phenomenon: https://t.co/yKbrVCZbX3",
+          "url": "https://x.com/sama/status/2129287327281508447"
+        },
+        {
+          "id": "S5",
+          "title": "The little dot that could: https://t.co/7HH3cayq3f",
+          "url": "https://x.com/sama/status/2129317661616337322"
+        },
+        {
+          "id": "S6",
+          "title": "You can share your location to your dot via iMessage.",
+          "url": "https://x.com/steipete/status/2129331569391550546"
+        },
+        {
+          "id": "S7",
+          "title": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without",
+          "url": "https://x.com/steipete/status/2129344796506657146"
+        },
+        {
+          "id": "S8",
+          "title": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+          "url": "https://x.com/rauchg/status/2129347953827668189"
+        },
+        {
+          "id": "S9",
+          "title": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new le",
+          "url": "https://x.com/amasad/status/2129380162903130561"
+        },
+        {
+          "id": "S10",
+          "title": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.",
+          "url": "https://x.com/joshwoodward/status/2129386299610267982"
+        },
+        {
+          "id": "S11",
+          "title": "Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and mer",
+          "url": "https://x.com/garrytan/status/2129401196611793354"
+        },
+        {
+          "id": "S12",
+          "title": "I would consider this a real canary for true ASI https://t.co/cvveAdMSwf",
+          "url": "https://x.com/garrytan/status/2129401771231785389"
+        },
+        {
+          "id": "S13",
+          "title": "jundot / omlx",
+          "url": "https://github.com/jundot/omlx"
+        },
+        {
+          "id": "S14",
+          "title": "unslothai / unsloth",
+          "url": "https://github.com/unslothai/unsloth"
+        },
+        {
+          "id": "S15",
+          "title": "Niko1221 / Strata",
+          "url": "https://github.com/Niko1221/Strata"
+        },
+        {
+          "id": "S16",
+          "title": "ggml-org / llama.cpp",
+          "url": "https://github.com/ggml-org/llama.cpp"
+        },
+        {
+          "id": "S17",
+          "title": "Alishahryar1 / free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code"
+        },
+        {
+          "id": "S18",
+          "title": "figma / mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide"
+        },
+        {
+          "id": "S19",
+          "title": "VoltAgent / awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md"
+        },
+        {
+          "id": "S20",
+          "title": "ArnasDon / wacrm",
+          "url": "https://github.com/ArnasDon/wacrm"
+        },
+        {
+          "id": "S21",
+          "title": "Quoting Joint statement from OpenAI and Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+        },
+        {
+          "id": "S22",
+          "title": "datasette-llm 0.2a0",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
+        },
+        {
+          "id": "S23",
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+        }
+      ],
+      "itemIds": [
+        "90a51a613c7339a4",
+        "5f708c0ef9660896",
+        "1d2e6ee2e4fbed9d",
+        "5c2b1fb82c7392de",
+        "e4d6071d9ee19d41",
+        "68afe496c3bd328e",
+        "5f65541c69da0e4a",
+        "c1959ed7da295269",
+        "02a2bf4f80609684",
+        "666d9cea57a358ed",
+        "3b5b26418327313c",
+        "389ab140f060442c",
+        "0bcb55082c56199e",
+        "1970f2aab6a882fb",
+        "89be4e220d9f6acb",
+        "8f4d2163b5e697a7",
+        "9d67ce648f6a8919",
+        "4a806a43d64a4f84",
+        "f9df08c201fdc4c7",
+        "286776df0b9d8615",
+        "ef9424ed817adb68",
+        "09824f11674c20af",
+        "bca1cbf98923deb0"
+      ],
+      "title": "AI 日报｜12月6日：密码学研究声明、Gemini iOS 重构与本地推理工具",
+      "summary": "联合声明称未发布模型发现部分密码学弱点，但不构成立即公众威胁；Gemini iOS 披露聊天界面重构；Datasette 更新 SQLite 分析助手与命令入口。[S21][S10][S22][S23]",
+      "content": "## 今日重点\n\n### OpenAI 与 Anthropic 联合声明：发现密码学弱点，支持加快后量子迁移\n\nSimon Willison 摘录的联合声明称，两家公司研究人员在测试未发布模型时，分别发现了保护互联网的部分密码学体系中的弱点。声明将其描述为底层数学中原本存在的问题，并强调：**这些发现不影响 NIST 后量子密码标准，也不构成对公众的立即威胁**；它们与 Anthropic 近期关于格密码的论文无关。[S21]\n\n声明支持加快向后量子密码迁移，理由是相关新标准采用不同的数学原理，不具有此次所指的同类弱点。现有摘录未列明受影响算法、攻击条件或复现细节，不能据此认定某种常用加密算法已被实用破解。[S21]\n\n### Gemini iOS 披露聊天界面重构：代码从 6.4 万行降至 6000 行\n\nJosh Woodward 于 12 月 6 日表示，Gemini iOS 的聊天视图控制器由一名工程师重写，代码量从约 6.4 万行降至 6000 行，减少约九成；消息加载、动画流畅度和布局精度均有改善，应用内还有多项类似重构正在进行。[S10]\n\n这是产品方披露的工程案例。帖子同时推荐工程师使用 Gemini 4，但没有交代模型参与重构的具体过程，也未提供性能指标数值，因而不能把全部改进直接归因于模型，或据此判断 Gemini 4 的发布时间。[S10]\n\n## Builder 动态\n\n### Datasette Agent：围绕 SQLite 分析与图表解释展开\n\n12 月 5 日的介绍展示了 Datasette Agent 如何帮助分析、探索 SQLite 数据，并与 Datasette Charts 集成：用户可以要求助手给图表添加注释，解释可视化数据中的缺口。来源还提供了预览实例，使用 GitHub 登录以抑制滥用。[S23]\n\n配套的 **datasette-llm 0.2a0** 新增 `datasette llm` 子命令，将标准 LLM 命令接入 Datasette。例如，可通过 `datasette llm keys set openai` 配置密钥，解决部分安装方式下独立 `llm` 命令不在 `$PATH` 中的问题。[S22]\n\n### Agent 接入位置与实时信息的使用反馈\n\nPeter Steinberger 表示，可以通过 iMessage 向自己的 dot 分享位置，并结合另一项工具，在到达健身房时让 dot 播放音乐；Guillermo Rauch 则称 X MCP 有助于让 agent 获取正在发生的信息。两条资料都是使用反馈，未提供完整配置、权限机制或效果评测。[S6][S8]\n\n## 开源趋势\n\n本次收录的项目集中在本地推理、模型运行训练，以及设计上下文接入。**以下条目均未提供发布时间，收录不代表项目今日创建或发布。**[S13][S14][S15][S16][S18][S19]\n\n| 方向 | 项目 | 来源提供的具体能力 |\n| --- | --- | --- |\n| Apple Silicon 推理 | `jundot/omlx` | 支持连续批处理、SSD 缓存，并通过 macOS 菜单栏管理的 LLM 推理服务。[S13] |\n| 本地运行与训练 | `unslothai/unsloth` | 提供运行、训练 LLM 与扩散模型的本地 UI；简介列出 GGUF、MLX 及多种模型支持。[S14] |\n| 跨硬件部署 | `Niko1221/Strata` | 项目称支持 Windows、Linux、Mac 一键安装，以及 Intel、AMD、Nvidia、Apple 硬件；实际兼容性与性能仍需验证。[S15] |\n| 基础推理 | `ggml-org/llama.cpp` | 使用 C/C++ 实现 LLM 推理。[S16] |\n| 设计工具接入 | `figma/mcp-server-guide` | Figma MCP server 使用指南。[S18] |\n| 设计上下文 | `VoltAgent/awesome-design-md` | 收集基于品牌设计系统分析的 DESIGN.md 文件，供编码 agent 参考生成匹配的 UI。[S19] |\n\n## 观察\n\n**模型直接操作数据的能力，与专用工具的价值并不矛盾。** Steinberger 的个人反馈称，新一代模型已能直接处理 SQLite，不再需要他编写的相关 CLI；Datasette Agent 则展示了另一层价值：把数据库探索、图表与解释整合进工作流。可以据此观察工具价值是否从格式适配转向工作流整合，但单条体验不足以证明专用 CLI 已普遍失去作用。[S7][S23]"
+    },
     {
       "id": "daily-2026-12-05",
       "date": "2026-12-05",
@@ -1551,6 +1705,322 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "90a51a613c7339a4",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines?",
+      "url": "https://x.com/adityaag/status/2129159307354931521",
+      "excerpt": "Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? \n\nIt is fresher, more flavorful and feels like a better fit for in-the-air food.\n\nThe quality difference is huge!",
+      "author": "Aditya Agarwal",
+      "publishedAt": "2026-12-05T10:21:51.000Z",
+      "collectedAt": "2026-12-06T07:42:00.958772+00:00",
+      "likes": 347,
+      "handle": "adityaag"
+    },
+    {
+      "id": "5f708c0ef9660896",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I've been heads down for a bit, what did I miss?",
+      "url": "https://x.com/AmandaAskell/status/2129255966562722047",
+      "excerpt": "I've been heads down for a bit, what did I miss?",
+      "author": "Amanda Askell",
+      "publishedAt": "2026-12-05T16:45:56.000Z",
+      "collectedAt": "2026-12-06T07:42:00.958619+00:00",
+      "likes": 526,
+      "handle": "AmandaAskell"
+    },
+    {
+      "id": "1d2e6ee2e4fbed9d",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
+      "url": "https://x.com/sama/status/2129286759980941733",
+      "excerpt": "Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-05T18:48:18.000Z",
+      "collectedAt": "2026-12-06T07:42:00.958810+00:00",
+      "likes": 11306,
+      "handle": "sama"
+    },
+    {
+      "id": "5c2b1fb82c7392de",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "This is an interesting phenomenon: https://t.co/yKbrVCZbX3",
+      "url": "https://x.com/sama/status/2129287327281508447",
+      "excerpt": "This is an interesting phenomenon: https://t.co/yKbrVCZbX3",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-05T18:50:33.000Z",
+      "collectedAt": "2026-12-06T07:42:00.958792+00:00",
+      "likes": 4609,
+      "handle": "sama"
+    },
+    {
+      "id": "e4d6071d9ee19d41",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "The little dot that could: https://t.co/7HH3cayq3f",
+      "url": "https://x.com/sama/status/2129317661616337322",
+      "excerpt": "The little dot that could: https://t.co/7HH3cayq3f",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-05T20:51:05.000Z",
+      "collectedAt": "2026-12-06T07:42:00.958783+00:00",
+      "likes": 359,
+      "handle": "sama"
+    },
+    {
+      "id": "68afe496c3bd328e",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "You can share your location to your dot via iMessage.",
+      "url": "https://x.com/steipete/status/2129331569391550546",
+      "excerpt": "You can share your location to your dot via iMessage. \n\nCombine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.",
+      "author": "Peter Steinberger",
+      "publishedAt": "2026-12-05T21:46:21.000Z",
+      "collectedAt": "2026-12-06T07:42:00.958760+00:00",
+      "likes": 263,
+      "handle": "steipete"
+    },
+    {
+      "id": "5f65541c69da0e4a",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without",
+      "url": "https://x.com/steipete/status/2129344796506657146",
+      "excerpt": "bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6",
+      "author": "Peter Steinberger",
+      "publishedAt": "2026-12-05T22:38:55.000Z",
+      "collectedAt": "2026-12-06T07:42:00.958737+00:00",
+      "likes": 1593,
+      "handle": "steipete"
+    },
+    {
+      "id": "c1959ed7da295269",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+      "url": "https://x.com/rauchg/status/2129347953827668189",
+      "excerpt": "The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-05T22:51:28.000Z",
+      "collectedAt": "2026-12-06T07:42:00.958665+00:00",
+      "likes": 830,
+      "handle": "rauchg"
+    },
+    {
+      "id": "02a2bf4f80609684",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new le",
+      "url": "https://x.com/amasad/status/2129380162903130561",
+      "excerpt": "These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-06T00:59:27.000Z",
+      "collectedAt": "2026-12-06T07:42:00.958631+00:00",
+      "likes": 189,
+      "handle": "amasad"
+    },
+    {
+      "id": "666d9cea57a358ed",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.",
+      "url": "https://x.com/joshwoodward/status/2129386299610267982",
+      "excerpt": "✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.\n\nOver time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!\n\nWe have multiple rewrites like this happening across the app right now. More soon!",
+      "author": "Josh Woodward",
+      "publishedAt": "2026-12-06T01:23:50.000Z",
+      "collectedAt": "2026-12-06T07:42:00.958548+00:00",
+      "likes": 788,
+      "handle": "joshwoodward"
+    },
+    {
+      "id": "3b5b26418327313c",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and mer",
+      "url": "https://x.com/garrytan/status/2129401196611793354",
+      "excerpt": "Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling https://t.co/wqjZ2cH9ZD",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-06T02:23:02.000Z",
+      "collectedAt": "2026-12-06T07:42:00.958685+00:00",
+      "likes": 486,
+      "handle": "garrytan"
+    },
+    {
+      "id": "389ab140f060442c",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I would consider this a real canary for true ASI https://t.co/cvveAdMSwf",
+      "url": "https://x.com/garrytan/status/2129401771231785389",
+      "excerpt": "I would consider this a real canary for true ASI https://t.co/cvveAdMSwf",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-06T02:25:19.000Z",
+      "collectedAt": "2026-12-06T07:42:00.958675+00:00",
+      "likes": 597,
+      "handle": "garrytan"
+    },
+    {
+      "id": "0bcb55082c56199e",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "jundot / omlx",
+      "url": "https://github.com/jundot/omlx",
+      "excerpt": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-06T07:42:02.398599+00:00",
+      "language": "Python",
+      "stars": "24,558"
+    },
+    {
+      "id": "1970f2aab6a882fb",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "unslothai / unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "excerpt": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-06T07:42:02.398965+00:00",
+      "language": "Python",
+      "stars": "81,347"
+    },
+    {
+      "id": "89be4e220d9f6acb",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "Niko1221 / Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "excerpt": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-06T07:42:02.399916+00:00",
+      "language": "C++",
+      "stars": "52,340"
+    },
+    {
+      "id": "8f4d2163b5e697a7",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "ggml-org / llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "excerpt": "LLM inference in C/C++",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-06T07:42:02.400202+00:00",
+      "language": "C++",
+      "stars": "137,757"
+    },
+    {
+      "id": "9d67ce648f6a8919",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "Alishahryar1 / free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "excerpt": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-06T07:42:02.401016+00:00",
+      "language": "Python",
+      "stars": "77,520"
+    },
+    {
+      "id": "4a806a43d64a4f84",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "figma / mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "excerpt": "A guide on how to use the Figma MCP server",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-06T07:42:02.401288+00:00",
+      "language": "Python",
+      "stars": "2,450"
+    },
+    {
+      "id": "f9df08c201fdc4c7",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "VoltAgent / awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "excerpt": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-06T07:42:02.401951+00:00",
+      "language": "",
+      "stars": "135,169"
+    },
+    {
+      "id": "286776df0b9d8615",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "ArnasDon / wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "excerpt": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-06T07:42:02.402224+00:00",
+      "language": "TypeScript",
+      "stars": "3,350"
+    },
+    {
+      "id": "ef9424ed817adb68",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "excerpt": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠ . — Joint statement from OpenAI and Anthropic , on recent advances in cryptography Tags: anthropic , ai-security-research , openai , cryptography , ai",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-05T18:13:53+00:00",
+      "collectedAt": "2026-12-06T07:42:01.016995+00:00"
+    },
+    {
+      "id": "09824f11674c20af",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "excerpt": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai\n# Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-05T23:12:52+00:00",
+      "collectedAt": "2026-12-06T07:42:01.002179+00:00"
+    },
+    {
+      "id": "bca1cbf98923deb0",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , datasette , generative-ai , llms , datasette-agent , datasette-charts",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-05T23:57:34+00:00",
+      "collectedAt": "2026-12-06T07:42:01.001458+00:00"
+    },
     {
       "id": "cf6576c4d2b03593",
       "sourceId": "builders",
@@ -4577,11 +5047,11 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-05T07:55:44.864152+00:00",
-      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
-      "fetchedCount": 25,
+      "lastCheckedAt": "2026-12-06T07:42:00.958844+00:00",
+      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 1 条",
+      "fetchedCount": 22,
       "duplicateCount": 0,
-      "olderItemCount": 0
+      "olderItemCount": 1
     },
     {
       "id": "github",
@@ -4590,11 +5060,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 10,
-      "lastCheckedAt": "2026-12-05T07:55:45.959271+00:00",
-      "message": "新增 10 条；跳过历史重复 1 条、上期前旧内容 0 条",
-      "fetchedCount": 11,
-      "duplicateCount": 1,
+      "count": 8,
+      "lastCheckedAt": "2026-12-06T07:42:02.402237+00:00",
+      "message": "新增 8 条；跳过历史重复 6 条、上期前旧内容 0 条",
+      "fetchedCount": 14,
+      "duplicateCount": 6,
       "olderItemCount": 0
     },
     {
@@ -4604,12 +5074,12 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 4,
-      "lastCheckedAt": "2026-12-05T07:55:44.972995+00:00",
-      "message": "新增 4 条；跳过历史重复 4 条、上期前旧内容 1 条",
+      "count": 3,
+      "lastCheckedAt": "2026-12-06T07:42:01.030468+00:00",
+      "message": "新增 3 条；跳过历史重复 6 条、上期前旧内容 0 条",
       "fetchedCount": 9,
-      "duplicateCount": 4,
-      "olderItemCount": 1
+      "duplicateCount": 6,
+      "olderItemCount": 0
     },
     {
       "id": "huggingface",
@@ -4617,23 +5087,23 @@
       "kind": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "enabled": true,
-      "status": "ok",
-      "count": 1,
-      "lastCheckedAt": "2026-12-05T07:55:45.081239+00:00",
-      "message": "新增 1 条；跳过历史重复 3 条、上期前旧内容 1 条",
-      "fetchedCount": 5,
-      "duplicateCount": 3,
+      "status": "empty",
+      "count": 0,
+      "lastCheckedAt": "2026-12-06T07:42:01.153560+00:00",
+      "message": "新增 0 条；跳过历史重复 2 条、上期前旧内容 1 条",
+      "fetchedCount": 3,
+      "duplicateCount": 2,
       "olderItemCount": 1
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 27 条，跳过历史重复 8 条、上期前旧内容 2 条",
+    "message": "4/4 个来源完成采集；新增 23 条，跳过历史重复 14 条、上期前旧内容 2 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-05T07:55:45.959886+00:00",
-    "date": "2026-12-05",
-    "newItemCount": 27,
-    "duplicateCount": 8,
+    "lastAttemptAt": "2026-12-06T07:42:02.402935+00:00",
+    "date": "2026-12-06",
+    "newItemCount": 23,
+    "duplicateCount": 14,
     "olderItemCount": 2
   }
 }
