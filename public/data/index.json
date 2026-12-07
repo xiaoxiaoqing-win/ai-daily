@@ -1,8 +1,120 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:42:02.402919+00:00",
+  "updatedAt": "2026-12-07T08:23:52.247219+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-07",
+      "date": "2026-12-07",
+      "createdAt": "2026-12-07T08:24:20.127926+00:00",
+      "collectedAt": "2026-12-07T08:23:51.580722+00:00",
+      "mode": "ai",
+      "itemCount": 16,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "￼",
+          "url": "https://x.com/swyx/status/2129546502762860847"
+        },
+        {
+          "id": "S2",
+          "title": "Non-AI founder at a VC event  https://t.co/5F7mAhWfOf",
+          "url": "https://x.com/mattturck/status/2129641116244775281"
+        },
+        {
+          "id": "S3",
+          "title": "Contrary to what you'd think, the proliferation of superintelligent agents will create overwhelming abundance",
+          "url": "https://x.com/rauchg/status/2129643931940147708"
+        },
+        {
+          "id": "S4",
+          "title": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions,",
+          "url": "https://x.com/sama/status/2129644484980085159"
+        },
+        {
+          "id": "S5",
+          "title": "Take the red pill https://t.co/I7PnIBqmaj",
+          "url": "https://x.com/garrytan/status/2129646148705276412"
+        },
+        {
+          "id": "S6",
+          "title": "Virtue signal and bad outcomes in college admissions looks like this",
+          "url": "https://x.com/garrytan/status/2129650315402289607"
+        },
+        {
+          "id": "S7",
+          "title": "Local vs remote agents is a false dichotomy. Everywhere agents. 𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍 helps agents coordinate work acro",
+          "url": "https://x.com/rauchg/status/2129681590657888542"
+        },
+        {
+          "id": "S8",
+          "title": "🆕 The Case for AI Systems Engineering",
+          "url": "https://x.com/swyx/status/2129719320594812968"
+        },
+        {
+          "id": "S9",
+          "title": "I unfortunately don’t have time to help everyone with their pitches, and heard the fundraising experts charge",
+          "url": "https://x.com/nikunj/status/2129725398141542786"
+        },
+        {
+          "id": "S10",
+          "title": "Such a huge opportunity in the implementation layer of AI right now.",
+          "url": "https://x.com/levie/status/2129770794431746428"
+        },
+        {
+          "id": "S11",
+          "title": "Respect to the Anything team for what they built and thank you for entrusting us with your users.",
+          "url": "https://x.com/amasad/status/2129772254515143085"
+        },
+        {
+          "id": "S12",
+          "title": "I have seen alot of politicians post about Jacky along the lines of \"my heart goes out to...\" and \"my thoughts",
+          "url": "https://x.com/petergyang/status/2129785122526519305"
+        },
+        {
+          "id": "S13",
+          "title": "jesdga95 / basalt",
+          "url": "https://github.com/jesdga95/basalt"
+        },
+        {
+          "id": "S14",
+          "title": "RinDig / icm-architect",
+          "url": "https://github.com/RinDig/icm-architect"
+        },
+        {
+          "id": "S15",
+          "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+          "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+        },
+        {
+          "id": "S16",
+          "title": "LLM UI Smells & How to Avoid Them",
+          "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+        }
+      ],
+      "itemIds": [
+        "8e35ce17f1fa861e",
+        "d8749a20189c5e95",
+        "33f5fa552a0f0a32",
+        "e7d6b316c559d5f1",
+        "4410a12c294f4638",
+        "e1f69c1aeff81e5c",
+        "86cccf9444b37aea",
+        "048f7faad68ff003",
+        "a44af927326767a0",
+        "fdd57d10afa5f5c2",
+        "5874625f48de4eee",
+        "f22f135562e52a9a",
+        "9808a458e52f9d0b",
+        "16afb8cfe07ef24b",
+        "24c259f4c9d09747",
+        "28c43d2154a2bcc2"
+      ],
+      "title": "AI 日报｜智能体协作与企业落地，系统工程成为讨论重点",
+      "summary": "本期关注跨环境智能体协作、企业 AI 实施与系统工程；另有本地融资材料反馈工具、Blackwell 推理项目，以及 LLM 界面设计审查清单。[S7][S8][S9][S10][S13][S16]",
+      "content": "## 今日重点\n\n### 从聊天工具转向工作系统：企业落地需要持续实施\n\nAaron Levie 认为，企业采用 AI 的机会不只在于员工使用聊天工具提高个人效率，更在于引入智能体、重构工作流，并随模型能力变化持续调整。他特别看好能够结合技术与流程改造的前线部署工程师（FDE）及实施服务公司。[S10]\n\n与此呼应，swyx 在《The Case for AI Systems Engineering》演讲介绍中，反对用“软件已被解决”“品味才是瓶颈”等口号概括 AI 工程，主张像机器学习工程一样建立系统化方法。现有材料只有演讲介绍，未提供完整方法论。[S8]\n\n**编辑判断：**这两则观点共同把注意力从单个模型的能力，转向系统设计、业务流程与持续维护；它们是从业者的方向判断，并非企业部署成效或市场规模的验证。[S8][S10]\n\n## Builder 动态\n\n### Vercel Board：强调本地、云端与混合环境协作\n\nGuillermo Rauch 将“本地还是远程智能体”称为伪二分，并介绍 Vercel Board 用于协调本地、云端及混合环境中的智能体工作。据其描述，该工具不绑定特定模型或智能体运行框架，支持用户自带订阅；帖子未提供性能测试或具体集成清单。[S7]\n\n### Nock：为融资材料提供本地反馈\n\nNikunj 再次介绍 Nock：用户提交演示文稿或备忘录，即可获得其所称的“类人反馈”，并称其完全在用户本地环境运行。开发者表示，过去两周评估了大量输出，让模型互相批评，并从六位创始人处获得了积极的早期反馈。这仍是小样本自述，不能据此认定其能改善融资结果或已完成隐私验证。[S9]\n\n### Replit 欢迎 Anything 用户\n\nAmjad Masad 发文感谢 Anything 团队，并欢迎其社区来到 Replit。该帖表明存在用户承接安排，但未交代交易性质、迁移范围及具体条件，不宜直接写成收购公告。[S11]\n\n## GitHub 项目观察\n\n以下两项均未提供发布时间，不能据本次收录判断其今天创建或发布；现有简介也不足以评价成熟度与实际效果。[S13][S14]\n\n- **jesdga95/basalt**：定位为针对 NVIDIA Blackwell 优化的本地推理引擎。条目没有给出支持模型、性能数据或硬件对比结果。[S13]\n- **RinDig/icm-architect**：一种智能体技能，将流程、想法或问题组织为 ICM 工作空间，以文件夹结构表达智能体架构，也可重构已有目录。现有材料未解释 ICM 的完整规范。[S14]\n\n## 值得阅读\n\n### LLM UI Smells：给生成式界面做一次审查\n\nSimon Willison 介绍了 Taylor Finley 整理的界面设计问题清单，包括全大写等宽小标题、反复嵌套的卡片、过度营销化文案，以及模型把实现背景生硬写进界面文案的现象。该清单可交给智能体执行审查；Willison 表示，它在自己的一个项目中发现了尚未清除的问题。这是个人实践反馈，而非普适效果评测。[S16]\n\n### Datasette Apps：在数据旁构建小型应用\n\nDatasette Apps 允许 HTML 与 JavaScript 应用运行在 Datasette 内部，通过沙箱受控查询所连接的数据库。Willison 的演示使用 iNaturalist 鹈鹕观测数据构建自定义仪表盘。它本身不是 AI 产品公告，但为需要围绕数据制作交互界面的开发者提供了具体案例。[S15]"
+    },
     {
       "id": "daily-2026-12-06",
       "date": "2026-12-06",
@@ -1705,6 +1817,226 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "8e35ce17f1fa861e",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "￼",
+      "url": "https://x.com/swyx/status/2129546502762860847",
+      "excerpt": "￼\naussie mcdonalds wifi does not disappoint https://t.co/nxqmnsyTVp",
+      "author": "Swyx",
+      "publishedAt": "2026-12-06T12:00:25.000Z",
+      "collectedAt": "2026-12-07T08:23:51.685966+00:00",
+      "likes": 94,
+      "handle": "swyx"
+    },
+    {
+      "id": "d8749a20189c5e95",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Non-AI founder at a VC event  https://t.co/5F7mAhWfOf",
+      "url": "https://x.com/mattturck/status/2129641116244775281",
+      "excerpt": "Non-AI founder at a VC event  https://t.co/5F7mAhWfOf",
+      "author": "Matt Turck",
+      "publishedAt": "2026-12-06T18:16:23.000Z",
+      "collectedAt": "2026-12-07T08:23:51.686176+00:00",
+      "likes": 755,
+      "handle": "mattturck"
+    },
+    {
+      "id": "33f5fa552a0f0a32",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Contrary to what you'd think, the proliferation of superintelligent agents will create overwhelming abundance",
+      "url": "https://x.com/rauchg/status/2129643931940147708",
+      "excerpt": "Contrary to what you'd think, the proliferation of superintelligent agents will create overwhelming abundance and free up our time. As work becomes more async, we can go back to having large families, being pro-life, and spending time with loved ones, as God willed.",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-06T18:27:34.000Z",
+      "collectedAt": "2026-12-07T08:23:51.686109+00:00",
+      "likes": 4001,
+      "handle": "rauchg"
+    },
+    {
+      "id": "e7d6b316c559d5f1",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions,",
+      "url": "https://x.com/sama/status/2129644484980085159",
+      "excerpt": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-06T18:29:46.000Z",
+      "collectedAt": "2026-12-07T08:23:51.686240+00:00",
+      "likes": 20429,
+      "handle": "sama"
+    },
+    {
+      "id": "4410a12c294f4638",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Take the red pill https://t.co/I7PnIBqmaj",
+      "url": "https://x.com/garrytan/status/2129646148705276412",
+      "excerpt": "Take the red pill https://t.co/I7PnIBqmaj",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-06T18:36:23.000Z",
+      "collectedAt": "2026-12-07T08:23:51.686163+00:00",
+      "likes": 158,
+      "handle": "garrytan"
+    },
+    {
+      "id": "e1f69c1aeff81e5c",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Virtue signal and bad outcomes in college admissions looks like this",
+      "url": "https://x.com/garrytan/status/2129650315402289607",
+      "excerpt": "Virtue signal and bad outcomes in college admissions looks like this\n\nReform the University of California system https://t.co/lxGY5tQG9Y",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-06T18:52:56.000Z",
+      "collectedAt": "2026-12-07T08:23:51.686148+00:00",
+      "likes": 373,
+      "handle": "garrytan"
+    },
+    {
+      "id": "86cccf9444b37aea",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Local vs remote agents is a false dichotomy. Everywhere agents. 𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍 helps agents coordinate work acro",
+      "url": "https://x.com/rauchg/status/2129681590657888542",
+      "excerpt": "Local vs remote agents is a false dichotomy. Everywhere agents. 𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍 helps agents coordinate work across local, cloud and hybrid. Harness & model agnostic, BYO subscriptions, what-have-you. There will never be *one* agent, model, or factory. Ride the wave.",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-06T20:57:13.000Z",
+      "collectedAt": "2026-12-07T08:23:51.686091+00:00",
+      "likes": 439,
+      "handle": "rauchg"
+    },
+    {
+      "id": "048f7faad68ff003",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "🆕 The Case for AI Systems Engineering",
+      "url": "https://x.com/swyx/status/2129719320594812968",
+      "excerpt": "🆕 The Case for AI Systems Engineering\n\nhttps://t.co/aNzQH4acgK\n\n\"Software is solved\"\n\"Taste is the bottleneck\"\n\"Ambition is the bottleneck\"\n\"Try my skill, it changes everything\"\n\"Introducing NewModel, our most powerful model yet\"\n\nCool... but fundamentally unserious!\n\nAI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. \n\nnew talk livestreaming now at @aiDotEngineer Sydney! https://t.co/TrYdeQnB96\n\nthanks for having me!",
+      "author": "Swyx",
+      "publishedAt": "2026-12-06T23:27:08.000Z",
+      "collectedAt": "2026-12-07T08:23:51.685943+00:00",
+      "likes": 170,
+      "handle": "swyx"
+    },
+    {
+      "id": "a44af927326767a0",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I unfortunately don’t have time to help everyone with their pitches, and heard the fundraising experts charge",
+      "url": "https://x.com/nikunj/status/2129725398141542786",
+      "excerpt": "I unfortunately don’t have time to help everyone with their pitches, and heard the fundraising experts charge an arm and leg, so decided to put Neon, Astra and Fable to work..\n\n(Re) introducing Nock. Drop your deck or memo, get human-like feedback, fully local to your setup.\n\nHad so much fun grading a LOT of outputs over the last two weeks and having each model continuously neg each other. \n\nIt’s not perfect by any means but early feedback is positive from the six founders that I sent this to. \n\nTry it and roast / give feedback! \n\nhttps://t.co/MKLOY13b5Q",
+      "author": "Nikunj Kothari",
+      "publishedAt": "2026-12-06T23:51:17.000Z",
+      "collectedAt": "2026-12-07T08:23:51.686209+00:00",
+      "likes": 123,
+      "handle": "nikunj"
+    },
+    {
+      "id": "fdd57d10afa5f5c2",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Such a huge opportunity in the implementation layer of AI right now.",
+      "url": "https://x.com/levie/status/2129770794431746428",
+      "excerpt": "Such a huge opportunity in the implementation layer of AI right now. \n\nAlmost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them, and inevitably keeping up with the constantly progressing updates that keep coming. \n\nMost organizations are still stuck in thinking about AI as a tool you chat with, instead of a system that helps automate work for you. The difference in how you implement these two approaches is massive. One is about end users self adopting the tech to improve their personal productivity, the other is about reimagining the underlying business outcome.\n\nFew companies are filled with talent that can drive the fusion of technology and process. It’s a rare skill, and even if you have it, often your view of the tech is what’s out of date and falls behind. Tons of opportunity for the FDEs and firms that can actually help enterprises rewire their organizations to the full benefit of AI. And it’s not a one time thing. \n\nOne of the challenges with the rate of AI progress is that you have to regularly go back and try the thing that didn’t work before to see if it now works, and you have to constantly re-implement the thing that was working to get far more output from it. \n\nIn every other form of technology the updates are relatively slow and far more linear in most cases making it much easier to keep track of. This is hard enough for individuals to keep up, and often even harder for large enterprises. This is why there’s so much opportunity.",
+      "author": "Aaron Levie",
+      "publishedAt": "2026-12-07T02:51:41.000Z",
+      "collectedAt": "2026-12-07T08:23:51.686132+00:00",
+      "likes": 723,
+      "handle": "levie"
+    },
+    {
+      "id": "5874625f48de4eee",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Respect to the Anything team for what they built and thank you for entrusting us with your users.",
+      "url": "https://x.com/amasad/status/2129772254515143085",
+      "excerpt": "Respect to the Anything team for what they built and thank you for entrusting us with your users.\n\nTo the Anything community: welcome to Replit! We’re excited to have you and look forward to helping you continue building 🚀 https://t.co/QjYE2tYSUa",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-07T02:57:29.000Z",
+      "collectedAt": "2026-12-07T08:23:51.686057+00:00",
+      "likes": 228,
+      "handle": "amasad"
+    },
+    {
+      "id": "f22f135562e52a9a",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I have seen alot of politicians post about Jacky along the lines of \"my heart goes out to...\" and \"my thoughts",
+      "url": "https://x.com/petergyang/status/2129785122526519305",
+      "excerpt": "I have seen alot of politicians post about Jacky along the lines of \"my heart goes out to...\" and \"my thoughts and prayers are with...\" \n\nI have not seen a single one list what specific policies they're actually going to fight for to make sure this doesn't happen again and to make NYC's subways safe.\n\nIt's hard not to be disillusioned by all this.",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-07T03:48:37.000Z",
+      "collectedAt": "2026-12-07T08:23:51.685990+00:00",
+      "likes": 199,
+      "handle": "petergyang"
+    },
+    {
+      "id": "9808a458e52f9d0b",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "jesdga95 / basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "excerpt": "Local inference engine optimized for NVIDIA Blackwell",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-07T08:23:52.025276+00:00",
+      "language": "C++",
+      "stars": "3,646"
+    },
+    {
+      "id": "16afb8cfe07ef24b",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "RinDig / icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "excerpt": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-07T08:23:52.026652+00:00",
+      "language": "Python",
+      "stars": "7,711"
+    },
+    {
+      "id": "24c259f4c9d09747",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "excerpt": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README . Tags: datasette , datasette-apps",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-06T21:40:29+00:00",
+      "collectedAt": "2026-12-07T08:23:52.105733+00:00"
+    },
+    {
+      "id": "28c43d2154a2bcc2",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "excerpt": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments : Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section. Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <input tye=\"file\"> without uploading to a server. \"Fingernail\" Cards & Card Inception - Claude loves those cards with a colored curved border on the top! Performative Marketing Copy , which Taylor describes as \"Every screen reads like an insecure startup landing page\". The Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out. Via Hacker News Tags: ai , generative-ai , llms , claude",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-07T05:33:18+00:00",
+      "collectedAt": "2026-12-07T08:23:52.100070+00:00"
+    },
     {
       "id": "90a51a613c7339a4",
       "sourceId": "builders",
@@ -5047,11 +5379,11 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-06T07:42:00.958844+00:00",
-      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 1 条",
-      "fetchedCount": 22,
+      "lastCheckedAt": "2026-12-07T08:23:51.686280+00:00",
+      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
+      "fetchedCount": 19,
       "duplicateCount": 0,
-      "olderItemCount": 1
+      "olderItemCount": 0
     },
     {
       "id": "github",
@@ -5060,11 +5392,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 8,
-      "lastCheckedAt": "2026-12-06T07:42:02.402237+00:00",
-      "message": "新增 8 条；跳过历史重复 6 条、上期前旧内容 0 条",
-      "fetchedCount": 14,
-      "duplicateCount": 6,
+      "count": 2,
+      "lastCheckedAt": "2026-12-07T08:23:52.033609+00:00",
+      "message": "新增 2 条；跳过历史重复 10 条、上期前旧内容 0 条",
+      "fetchedCount": 12,
+      "duplicateCount": 10,
       "olderItemCount": 0
     },
     {
@@ -5074,11 +5406,11 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 3,
-      "lastCheckedAt": "2026-12-06T07:42:01.030468+00:00",
-      "message": "新增 3 条；跳过历史重复 6 条、上期前旧内容 0 条",
+      "count": 2,
+      "lastCheckedAt": "2026-12-07T08:23:52.150019+00:00",
+      "message": "新增 2 条；跳过历史重复 7 条、上期前旧内容 0 条",
       "fetchedCount": 9,
-      "duplicateCount": 6,
+      "duplicateCount": 7,
       "olderItemCount": 0
     },
     {
@@ -5089,21 +5421,21 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-12-06T07:42:01.153560+00:00",
-      "message": "新增 0 条；跳过历史重复 2 条、上期前旧内容 1 条",
-      "fetchedCount": 3,
-      "duplicateCount": 2,
-      "olderItemCount": 1
+      "lastCheckedAt": "2026-12-07T08:23:52.246605+00:00",
+      "message": "新增 0 条；跳过历史重复 1 条、上期前旧内容 0 条",
+      "fetchedCount": 1,
+      "duplicateCount": 1,
+      "olderItemCount": 0
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 23 条，跳过历史重复 14 条、上期前旧内容 2 条",
+    "message": "4/4 个来源完成采集；新增 16 条，跳过历史重复 18 条、上期前旧内容 0 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-06T07:42:02.402935+00:00",
-    "date": "2026-12-06",
-    "newItemCount": 23,
-    "duplicateCount": 14,
-    "olderItemCount": 2
+    "lastAttemptAt": "2026-12-07T08:23:52.247235+00:00",
+    "date": "2026-12-07",
+    "newItemCount": 16,
+    "duplicateCount": 18,
+    "olderItemCount": 0
   }
 }
