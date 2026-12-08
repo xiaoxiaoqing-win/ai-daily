@@ -1,8 +1,186 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T08:23:52.247219+00:00",
+  "updatedAt": "2026-12-08T10:58:56.825182+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-08",
+      "date": "2026-12-08",
+      "createdAt": "2026-12-08T10:59:23.058012+00:00",
+      "collectedAt": "2026-12-08T10:58:56.101600+00:00",
+      "mode": "ai",
+      "itemCount": 27,
+      "sourceCount": 4,
+      "references": [
+        {
+          "id": "S1",
+          "title": "went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok @bot led me to",
+          "url": "https://x.com/ryolu_/status/2129929845006303729"
+        },
+        {
+          "id": "S2",
+          "title": "AI has real world benefits and we are seeing it in healthcare now",
+          "url": "https://x.com/garrytan/status/2129937329930518559"
+        },
+        {
+          "id": "S3",
+          "title": "In 1956, the year AI was established as a field, the first major application was an automated theorem prover.",
+          "url": "https://x.com/amasad/status/2129955003079250084"
+        },
+        {
+          "id": "S4",
+          "title": "how about high density UI…",
+          "url": "https://x.com/ryolu_/status/2129983077518922230"
+        },
+        {
+          "id": "S5",
+          "title": "Every 3 months, Vercel is adding more deployments than the first 10 years of its existence combined https://t.",
+          "url": "https://x.com/rauchg/status/2129983256737259716"
+        },
+        {
+          "id": "S6",
+          "title": "Neon has unlocked a new era of coding, and Easter eggs. Fun awaits! :)",
+          "url": "https://x.com/joshwoodward/status/2129985085416042684"
+        },
+        {
+          "id": "S7",
+          "title": "Turn your camera roll into promotional videos for your business 🤯",
+          "url": "https://x.com/GoogleLabs/status/2129999575306187070"
+        },
+        {
+          "id": "S8",
+          "title": "Vercel Sandbox can now stream VTA6 at 120fps https://t.co/ynR5fqnFaC",
+          "url": "https://x.com/rauchg/status/2130002505111400901"
+        },
+        {
+          "id": "S9",
+          "title": "I was going to post a “request for startups” for agents that build autonomous companies.",
+          "url": "https://x.com/rauchg/status/2130009338416951585"
+        },
+        {
+          "id": "S10",
+          "title": "Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLa",
+          "url": "https://x.com/joshwoodward/status/2130022205451026576"
+        },
+        {
+          "id": "S11",
+          "title": "AI means if you can talk, you can build",
+          "url": "https://x.com/garrytan/status/2130125584378528197"
+        },
+        {
+          "id": "S12",
+          "title": "Still can't believe a f'ing 12-year-old jumped in the air and stomped on the head and neck of Jacky while he w",
+          "url": "https://x.com/petergyang/status/2130132842059534504"
+        },
+        {
+          "id": "S13",
+          "title": "helm / helm",
+          "url": "https://github.com/helm/helm"
+        },
+        {
+          "id": "S14",
+          "title": "ruvnet / ruflo",
+          "url": "https://github.com/ruvnet/ruflo"
+        },
+        {
+          "id": "S15",
+          "title": "prettier / prettier",
+          "url": "https://github.com/prettier/prettier"
+        },
+        {
+          "id": "S16",
+          "title": "fluxcd / flux2",
+          "url": "https://github.com/fluxcd/flux2"
+        },
+        {
+          "id": "S17",
+          "title": "rohitg00 / ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+        },
+        {
+          "id": "S18",
+          "title": "elastic / elasticsearch",
+          "url": "https://github.com/elastic/elasticsearch"
+        },
+        {
+          "id": "S19",
+          "title": "nodejs / node",
+          "url": "https://github.com/nodejs/node"
+        },
+        {
+          "id": "S20",
+          "title": "magnitudedev / magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "id": "S21",
+          "title": "rancher / rancher",
+          "url": "https://github.com/rancher/rancher"
+        },
+        {
+          "id": "S22",
+          "title": "goharbor / harbor",
+          "url": "https://github.com/goharbor/harbor"
+        },
+        {
+          "id": "S23",
+          "title": "zeux / meshoptimizer",
+          "url": "https://github.com/zeux/meshoptimizer"
+        },
+        {
+          "id": "S24",
+          "title": "prometheus / prometheus",
+          "url": "https://github.com/prometheus/prometheus"
+        },
+        {
+          "id": "S25",
+          "title": "A web app for running live transcription through Cohere Transcribe 2",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+        },
+        {
+          "id": "S26",
+          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "url": "https://simonwillison.net/2026/Dec/7/llm/"
+        },
+        {
+          "id": "S27",
+          "title": "Post-quantum SSH on the Hub",
+          "url": "https://huggingface.co/blog/ssh-post-quantum"
+        }
+      ],
+      "itemIds": [
+        "2c905e7569488e9f",
+        "ea17a8393fccb589",
+        "13d8fb3cf4bc7d61",
+        "bdd0944b3dfb52d8",
+        "fc8f81ec9980cdab",
+        "25d6415e1226df58",
+        "e2189094a05ad15d",
+        "2a9d31e952c033a0",
+        "2b536a66370b5d57",
+        "49bd3bd866d9d750",
+        "469d9d5590379419",
+        "6150ef25890a5da6",
+        "de82663542a7f451",
+        "c60b77ce50fb8910",
+        "e9238e80d3db0d2b",
+        "dd199a68fa584ae4",
+        "7b553354eb544407",
+        "068fdb7f37d07979",
+        "ea794a1f5f672288",
+        "0241e600b90d751e",
+        "f6766eed5d836e01",
+        "c848eb89631bd00c",
+        "1654b63eff725da1",
+        "f95ed07ac3c66e6d",
+        "6a8fb3d375a1a502",
+        "7945d83fb147ec41",
+        "21baa3a3dd6fd4ff"
+      ],
+      "title": "AI 日报｜Transcribe 2 语音模型与实时转写实践，Pomelli 扩展视频制作",
+      "summary": "Transcribe 2 提供两款 Apache 2.0 语音模型，并有实时转写应用实践；Pomelli 扩展商家视频制作；开源条目关注智能体编排与本地推理。[S25][S7][S14][S20]",
+      "content": "## 今日重点\n\n### Transcribe 2：两款开放许可模型，应用层补上实时转写\n\nSimon Willison 的 12 月 7 日文章介绍，Cohere 当日上午推出 Transcribe 2 语音转文字模型家族，包含完整版本和 Nano 版本，均采用 Apache 2.0 许可；文中给出的模型大小分别为 **4.32GB 和 933MB**。[S25]\n\nWillison 借助 Claude Opus 5.5 构建了 `simonw/cohere-transcribe-ui`，支持上传音频、麦克风录音，以及同时对比两款模型。开发过程主要通过手机操作，结合 Claude Code Remote Control 在 MacBook Pro 上执行，并通过 Tailscale 预览应用。[S25]\n\n**需要区分模型能力与应用实现：**模型本身不直接支持实时转写。该应用通过检测短暂停顿，对不断增长的音频片段反复转写，片段最长为 20 秒；随着上下文增加，界面可能修订先前识别的词。因此，这是应用层实现的实时交互方案，不能据此认定模型具备原生流式转写能力。[S25]\n\n### Pomelli：把商家已有素材转为宣传视频\n\nGoogle Labs 在 12 月 7 日宣布，Pomelli 新增三种视频形式：**多场景宣传视频、精彩集锦和产品实操演示**。另一则介绍补充，它可利用已有照片和手机视频，生成采用品牌颜色与字体的竖屏宣传视频、集锦及循环短片。[S7][S10]\n\n观察：这组更新瞄准的是“商家已有素材，但剪辑费时”的制作环节，而非要求用户从零准备内容。现有条目未交代价格、开放地区或成片质量评测，不宜据此判断实际制作成本与效果。[S7][S10]\n\n## Builder 动态\n\n### LLM CLI：统一调用接口，以及模型使用范围管理\n\nWillison 的 12 月 7 日文章演示了 LLM CLI 的两项能力：显示、记录推理 token，并通过 Python API 访问；使用 `llm openai endpoint` 调用 OpenAI 兼容接口，结合 `uvx` 可免去预先安装 LLM 的步骤。**这两项能力来自 8 月的 LLM 0.32，并非本次新发布。**[S26]\n\n文章还介绍了一项于 12 月 7 日加入 `datasette-llm` 的功能：通过界面管理 LLM 中哪些模型可用于哪些用途。对开发者而言，本次值得留意的是模型使用范围的管理入口，而不是将整篇演示当作 CLI 新版本公告。[S26]\n\n## 开源趋势\n\n以下为本次新增收录中的 AI 相关项目；资料未提供发布时间，**首次收录不代表项目今日创建或发布**。[S14][S17][S20]\n\n- **ruvnet/ruflo：智能体编排。**仓库自述提供多智能体协作、自主工作流、记忆、向量 RAG，以及 Claude Code、Codex、Hermes 等集成。适合关注智能体运行与协调框架；当前材料仅为项目简介，尚不足以验证其自学习等能力的实际效果。[S14]\n- **magnitudedev/magnitude：面向普通电脑的推理引擎。**项目称可将模型分布到 GPU、内存与 SSD，支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU。值得关注的是跨存储层运行模型的路线，但资料没有给出速度、内存需求或模型兼容性测试。[S20]\n- **rohitg00/ai-engineering-from-scratch：AI 工程学习资源。**简介定位于学习、构建和交付 AI 工程项目；未提供课程目录与示例细节，暂宜作为学习资源线索，而非成熟度推荐。[S17]"
+    },
     {
       "id": "daily-2026-12-07",
       "date": "2026-12-07",
@@ -1817,6 +1995,378 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "2c905e7569488e9f",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok @bot led me to",
+      "url": "https://x.com/ryolu_/status/2129929845006303729",
+      "excerpt": "went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok @bot led me to Taipei, and a choice we face now: use software to replace humans, or unlock a new renaissance\n\nwatch on YouTube: https://t.co/zjROql0yTn",
+      "author": "Ryo Lu",
+      "publishedAt": "2026-12-07T13:23:41.000Z",
+      "collectedAt": "2026-12-08T10:58:56.189544+00:00",
+      "likes": 364,
+      "handle": "ryolu_"
+    },
+    {
+      "id": "ea17a8393fccb589",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "AI has real world benefits and we are seeing it in healthcare now",
+      "url": "https://x.com/garrytan/status/2129937329930518559",
+      "excerpt": "AI has real world benefits and we are seeing it in healthcare now \n\nJust scratching the surface https://t.co/TEif4FERvP",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-07T13:53:26.000Z",
+      "collectedAt": "2026-12-08T10:58:56.189566+00:00",
+      "likes": 425,
+      "handle": "garrytan"
+    },
+    {
+      "id": "13d8fb3cf4bc7d61",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "In 1956, the year AI was established as a field, the first major application was an automated theorem prover.",
+      "url": "https://x.com/amasad/status/2129955003079250084",
+      "excerpt": "In 1956, the year AI was established as a field, the first major application was an automated theorem prover.\n\nBertrand Russell, who had spent a decade working on Principia Mathematica, loved it and predicted that “everything in deductive logic can be done by a machine.”\n\nIt only took 70 years.",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-07T15:03:40.000Z",
+      "collectedAt": "2026-12-08T10:58:56.189464+00:00",
+      "likes": 334,
+      "handle": "amasad"
+    },
+    {
+      "id": "bdd0944b3dfb52d8",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "how about high density UI…",
+      "url": "https://x.com/ryolu_/status/2129983077518922230",
+      "excerpt": "how about high density UI… \non a phone?\n\nryOS now available on the App Store https://t.co/I619V7jNOe https://t.co/87v5Ekzyjo",
+      "author": "Ryo Lu",
+      "publishedAt": "2026-12-07T16:55:13.000Z",
+      "collectedAt": "2026-12-08T10:58:56.189533+00:00",
+      "likes": 290,
+      "handle": "ryolu_"
+    },
+    {
+      "id": "fc8f81ec9980cdab",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Every 3 months, Vercel is adding more deployments than the first 10 years of its existence combined https://t.",
+      "url": "https://x.com/rauchg/status/2129983256737259716",
+      "excerpt": "Every 3 months, Vercel is adding more deployments than the first 10 years of its existence combined https://t.co/qFbMHIFqph",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-07T16:55:56.000Z",
+      "collectedAt": "2026-12-08T10:58:56.189497+00:00",
+      "likes": 1078,
+      "handle": "rauchg"
+    },
+    {
+      "id": "25d6415e1226df58",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Neon has unlocked a new era of coding, and Easter eggs. Fun awaits! :)",
+      "url": "https://x.com/joshwoodward/status/2129985085416042684",
+      "excerpt": "Neon has unlocked a new era of coding, and Easter eggs. Fun awaits! :)",
+      "author": "Josh Woodward",
+      "publishedAt": "2026-12-07T17:03:12.000Z",
+      "collectedAt": "2026-12-08T10:58:56.189347+00:00",
+      "likes": 1982,
+      "handle": "joshwoodward"
+    },
+    {
+      "id": "e2189094a05ad15d",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Turn your camera roll into promotional videos for your business 🤯",
+      "url": "https://x.com/GoogleLabs/status/2129999575306187070",
+      "excerpt": "Turn your camera roll into promotional videos for your business 🤯\n\nStarting today, Pomelli is adding THREE new video formats:\n\n—Multi-scene promo videos\n—Highlight reels\n—Hands-on product demos\n\nTry it today: https://t.co/ocuo0qRaKy https://t.co/0HcFZ1YgjL",
+      "author": "Google Labs",
+      "publishedAt": "2026-12-07T18:00:46.000Z",
+      "collectedAt": "2026-12-08T10:58:56.189429+00:00",
+      "likes": 811,
+      "handle": "GoogleLabs"
+    },
+    {
+      "id": "2a9d31e952c033a0",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Vercel Sandbox can now stream VTA6 at 120fps https://t.co/ynR5fqnFaC",
+      "url": "https://x.com/rauchg/status/2130002505111400901",
+      "excerpt": "Vercel Sandbox can now stream VTA6 at 120fps https://t.co/ynR5fqnFaC",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-07T18:12:25.000Z",
+      "collectedAt": "2026-12-08T10:58:56.189486+00:00",
+      "likes": 172,
+      "handle": "rauchg"
+    },
+    {
+      "id": "2b536a66370b5d57",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I was going to post a “request for startups” for agents that build autonomous companies.",
+      "url": "https://x.com/rauchg/status/2130009338416951585",
+      "excerpt": "I was going to post a “request for startups” for agents that build autonomous companies. \n\nBut they’re already here. The future is happening so fast 😊 https://t.co/qyhxCJI7zt",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-07T18:39:34.000Z",
+      "collectedAt": "2026-12-08T10:58:56.189475+00:00",
+      "likes": 878,
+      "handle": "rauchg"
+    },
+    {
+      "id": "49bd3bd866d9d750",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLa",
+      "url": "https://x.com/joshwoodward/status/2130022205451026576",
+      "excerpt": "Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo videos, highlight reels, and looping clips in your brand's colors and fonts. Enjoy! https://t.co/1C91QUuvBJ",
+      "author": "Josh Woodward",
+      "publishedAt": "2026-12-07T19:30:42.000Z",
+      "collectedAt": "2026-12-08T10:58:56.189328+00:00",
+      "likes": 200,
+      "handle": "joshwoodward"
+    },
+    {
+      "id": "469d9d5590379419",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "AI means if you can talk, you can build",
+      "url": "https://x.com/garrytan/status/2130125584378528197",
+      "excerpt": "AI means if you can talk, you can build\n\nhttps://t.co/me2vJrhTih https://t.co/jzFf5nuE4R",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-08T02:21:29.000Z",
+      "collectedAt": "2026-12-08T10:58:56.189555+00:00",
+      "likes": 249,
+      "handle": "garrytan"
+    },
+    {
+      "id": "6150ef25890a5da6",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Still can't believe a f'ing 12-year-old jumped in the air and stomped on the head and neck of Jacky while he w",
+      "url": "https://x.com/petergyang/status/2130132842059534504",
+      "excerpt": "Still can't believe a f'ing 12-year-old jumped in the air and stomped on the head and neck of Jacky while he was already down. Honestly am still angry about this.",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-08T02:50:20.000Z",
+      "collectedAt": "2026-12-08T10:58:56.189364+00:00",
+      "likes": 1072,
+      "handle": "petergyang"
+    },
+    {
+      "id": "de82663542a7f451",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "helm / helm",
+      "url": "https://github.com/helm/helm",
+      "excerpt": "The Kubernetes Package Manager",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-08T10:58:56.483412+00:00",
+      "language": "Go",
+      "stars": "30,640"
+    },
+    {
+      "id": "c60b77ce50fb8910",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "ruvnet / ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "excerpt": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-08T10:58:56.484158+00:00",
+      "language": "TypeScript",
+      "stars": "83,163"
+    },
+    {
+      "id": "e9238e80d3db0d2b",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "prettier / prettier",
+      "url": "https://github.com/prettier/prettier",
+      "excerpt": "Prettier is an opinionated code formatter.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-08T10:58:56.484541+00:00",
+      "language": "JavaScript",
+      "stars": "52,523"
+    },
+    {
+      "id": "dd199a68fa584ae4",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "fluxcd / flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "excerpt": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-08T10:58:56.484861+00:00",
+      "language": "Go",
+      "stars": "8,593"
+    },
+    {
+      "id": "7b553354eb544407",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "rohitg00 / ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "excerpt": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-08T10:58:56.485247+00:00",
+      "language": "Python",
+      "stars": "82,118"
+    },
+    {
+      "id": "068fdb7f37d07979",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "elastic / elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "excerpt": "Free and Open Source, Distributed, RESTful Search Engine",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-08T10:58:56.485916+00:00",
+      "language": "Java",
+      "stars": "78,996"
+    },
+    {
+      "id": "ea794a1f5f672288",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "nodejs / node",
+      "url": "https://github.com/nodejs/node",
+      "excerpt": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-08T10:58:56.486329+00:00",
+      "language": "JavaScript",
+      "stars": "123,669"
+    },
+    {
+      "id": "0241e600b90d751e",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "magnitudedev / magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "excerpt": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-08T10:58:56.486646+00:00",
+      "language": "Rust",
+      "stars": "12,343"
+    },
+    {
+      "id": "f6766eed5d836e01",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "rancher / rancher",
+      "url": "https://github.com/rancher/rancher",
+      "excerpt": "Complete container management platform",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-08T10:58:56.487661+00:00",
+      "language": "Go",
+      "stars": "26,127"
+    },
+    {
+      "id": "c848eb89631bd00c",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "goharbor / harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "excerpt": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-08T10:58:56.487979+00:00",
+      "language": "Go",
+      "stars": "29,881"
+    },
+    {
+      "id": "1654b63eff725da1",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "zeux / meshoptimizer",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "excerpt": "Mesh optimization library that makes meshes smaller and faster to render",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-08T10:58:56.488296+00:00",
+      "language": "C++",
+      "stars": "9,216"
+    },
+    {
+      "id": "f95ed07ac3c66e6d",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "prometheus / prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "excerpt": "The Prometheus monitoring system and time series database.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-08T10:58:56.489053+00:00",
+      "language": "Go",
+      "stars": "68,302"
+    },
+    {
+      "id": "6a8fb3d375a1a502",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "excerpt": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here . I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it. After some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well. The code is at simonw/cohere-transcribe-ui . The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once). The best feature is the live transcription mode, which displays results directly as you talk. Live transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds. Here's a video demo showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example - when the extended audio clip reveals that the original guess was incorrect. Tags: projects , youtube , ai , generative-ai , llms , cohere , vibe-coding , claude-code , speech-to-text",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-07T21:46:56+00:00",
+      "collectedAt": "2026-12-08T10:58:56.671870+00:00"
+    },
+    {
+      "id": "7945d83fb147ec41",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "excerpt": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well. The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans: uvx llm openai endpoint http://localhost:8080/v1 \\\n --model Qwen4-35B-A3B \\\n 'describe this photo' -a pelicans.jpg --responses The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes. Tags: youtube , ai , datasette , openai , generative-ai , llms , llm , datasette-agent",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-07T23:57:32+00:00",
+      "collectedAt": "2026-12-08T10:58:56.670798+00:00"
+    },
+    {
+      "id": "21baa3a3dd6fd4ff",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-08T00:00:00+00:00",
+      "collectedAt": "2026-12-08T10:58:56.808324+00:00"
+    },
     {
       "id": "8e35ce17f1fa861e",
       "sourceId": "builders",
@@ -5379,9 +5929,9 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-07T08:23:51.686280+00:00",
+      "lastCheckedAt": "2026-12-08T10:58:56.189647+00:00",
       "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
-      "fetchedCount": 19,
+      "fetchedCount": 26,
       "duplicateCount": 0,
       "olderItemCount": 0
     },
@@ -5392,11 +5942,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 2,
-      "lastCheckedAt": "2026-12-07T08:23:52.033609+00:00",
-      "message": "新增 2 条；跳过历史重复 10 条、上期前旧内容 0 条",
-      "fetchedCount": 12,
-      "duplicateCount": 10,
+      "count": 12,
+      "lastCheckedAt": "2026-12-08T10:58:56.490114+00:00",
+      "message": "新增 12 条；跳过历史重复 7 条、上期前旧内容 0 条",
+      "fetchedCount": 21,
+      "duplicateCount": 7,
       "olderItemCount": 0
     },
     {
@@ -5407,11 +5957,11 @@
       "enabled": true,
       "status": "ok",
       "count": 2,
-      "lastCheckedAt": "2026-12-07T08:23:52.150019+00:00",
-      "message": "新增 2 条；跳过历史重复 7 条、上期前旧内容 0 条",
-      "fetchedCount": 9,
-      "duplicateCount": 7,
-      "olderItemCount": 0
+      "lastCheckedAt": "2026-12-08T10:58:56.732974+00:00",
+      "message": "新增 2 条；跳过历史重复 5 条、上期前旧内容 1 条",
+      "fetchedCount": 8,
+      "duplicateCount": 5,
+      "olderItemCount": 1
     },
     {
       "id": "huggingface",
@@ -5419,23 +5969,23 @@
       "kind": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "enabled": true,
-      "status": "empty",
-      "count": 0,
-      "lastCheckedAt": "2026-12-07T08:23:52.246605+00:00",
-      "message": "新增 0 条；跳过历史重复 1 条、上期前旧内容 0 条",
-      "fetchedCount": 1,
-      "duplicateCount": 1,
-      "olderItemCount": 0
+      "status": "ok",
+      "count": 1,
+      "lastCheckedAt": "2026-12-08T10:58:56.824327+00:00",
+      "message": "新增 1 条；跳过历史重复 0 条、上期前旧内容 1 条",
+      "fetchedCount": 2,
+      "duplicateCount": 0,
+      "olderItemCount": 1
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 16 条，跳过历史重复 18 条、上期前旧内容 0 条",
+    "message": "4/4 个来源完成采集；新增 27 条，跳过历史重复 12 条、上期前旧内容 2 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-07T08:23:52.247235+00:00",
-    "date": "2026-12-07",
-    "newItemCount": 16,
-    "duplicateCount": 18,
-    "olderItemCount": 0
+    "lastAttemptAt": "2026-12-08T10:58:56.825204+00:00",
+    "date": "2026-12-08",
+    "newItemCount": 27,
+    "duplicateCount": 12,
+    "olderItemCount": 2
   }
 }
