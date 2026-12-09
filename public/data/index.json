@@ -1,8 +1,168 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T10:58:56.825182+00:00",
+  "updatedAt": "2026-12-09T11:34:35.944555+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-09",
+      "date": "2026-12-09",
+      "createdAt": "2026-12-09T11:35:08.166373+00:00",
+      "collectedAt": "2026-12-09T11:34:34.261187+00:00",
+      "mode": "ai",
+      "itemCount": 24,
+      "sourceCount": 4,
+      "references": [
+        {
+          "id": "S1",
+          "title": "With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and m",
+          "url": "https://x.com/claudeai/status/2130290328305565878"
+        },
+        {
+          "id": "S2",
+          "title": "Set up your QuickBooks account, connect your banks and cards, and bring in your sales from Shopify, PayPal, St",
+          "url": "https://x.com/claudeai/status/2130290330486337765"
+        },
+        {
+          "id": "S3",
+          "title": "“Knuth has paid out checks for $2.56 for every error reported in his books. Uncovering a single rare mistake a",
+          "url": "https://x.com/amasad/status/2130330124990222784"
+        },
+        {
+          "id": "S4",
+          "title": "Time to lock in",
+          "url": "https://x.com/garrytan/status/2130340826526220606"
+        },
+        {
+          "id": "S5",
+          "title": "The Mechanical Turk https://t.co/L3ww2hKxOM https://t.co/TmdHB4LnIJ",
+          "url": "https://x.com/amasad/status/2130353443886035236"
+        },
+        {
+          "id": "S6",
+          "title": "My favorite magic word to my agents these days is “skillify”",
+          "url": "https://x.com/garrytan/status/2130360804856004849"
+        },
+        {
+          "id": "S7",
+          "title": "Kimi mogged Kimi https://t.co/XehhNugCez",
+          "url": "https://x.com/rauchg/status/2130362496536260747"
+        },
+        {
+          "id": "S8",
+          "title": "So amazing team up with all of you! https://t.co/tq9iMTsdrl",
+          "url": "https://x.com/joshwoodward/status/2130413862252097937"
+        },
+        {
+          "id": "S9",
+          "title": "The best is yet to come. You’ve heard that before, because of our incredible collective progress over the past",
+          "url": "https://x.com/rauchg/status/2130417230668325326"
+        },
+        {
+          "id": "S10",
+          "title": "An image experience made by people who make images https://t.co/IafxnBqkKV",
+          "url": "https://x.com/joshwoodward/status/2130430619574542407"
+        },
+        {
+          "id": "S11",
+          "title": "\"I rise today to honor the life of Jia Cai Jacky Liang. Jacky came to this country in pursuit of the American",
+          "url": "https://x.com/petergyang/status/2130488033212596679"
+        },
+        {
+          "id": "S12",
+          "title": "Archives from the singularity: https://t.co/9hW0Sx0VPS",
+          "url": "https://x.com/amasad/status/2130539216480391326"
+        },
+        {
+          "id": "S13",
+          "title": "hindsightai / hindsight",
+          "url": "https://github.com/hindsightai/hindsight"
+        },
+        {
+          "id": "S14",
+          "title": "mksglu / context-mode",
+          "url": "https://github.com/mksglu/context-mode"
+        },
+        {
+          "id": "S15",
+          "title": "PurpleDoubleD / locally-uncensored",
+          "url": "https://github.com/PurpleDoubleD/locally-uncensored"
+        },
+        {
+          "id": "S16",
+          "title": "langbot-app / LangBot",
+          "url": "https://github.com/langbot-app/LangBot"
+        },
+        {
+          "id": "S17",
+          "title": "ethanplusai / sellbird",
+          "url": "https://github.com/ethanplusai/sellbird"
+        },
+        {
+          "id": "S18",
+          "title": "XiaomingX / ai-money-maker-handbook",
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
+        },
+        {
+          "id": "S19",
+          "title": "Quoting Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+        },
+        {
+          "id": "S20",
+          "title": "Earshot: speech to text that stays on your device",
+          "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+        },
+        {
+          "id": "S21",
+          "title": "The Datasette JSON API (Datasette Advent Day 8)",
+          "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
+        },
+        {
+          "id": "S22",
+          "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+          "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/"
+        },
+        {
+          "id": "S23",
+          "title": "datasette 1.0a48",
+          "url": "https://simonwillison.net/2026/Dec/9/datasette/"
+        },
+        {
+          "id": "S24",
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "url": "https://huggingface.co/blog/allenai/specter3"
+        }
+      ],
+      "itemIds": [
+        "e7b9f9a84176c172",
+        "99f41f7a54182f58",
+        "f10d1335fe957f05",
+        "a12f45503c265a4f",
+        "5b7b4be23f53584a",
+        "3d8a1c576a9c6a81",
+        "83d49473f10dd1d4",
+        "1f33f20407431879",
+        "5babe61d871f7b3d",
+        "3c7707a7de07b788",
+        "045266ddaa9b9af9",
+        "d00c676c6c4c9888",
+        "29dc868a13d9ac7a",
+        "cfe6b1639c3c3094",
+        "b823134c94ac4798",
+        "a44c7aa655602648",
+        "3ac18e87396163a7",
+        "e1010a77c96a5331",
+        "0b9d43594c102791",
+        "68e237af4f7af05a",
+        "a5f4f3db4ff7b76e",
+        "243e51f0e7b2817f",
+        "10a8066c7528079c",
+        "4816f202c85eefc0"
+      ],
+      "title": "AI 日报｜Claude 接入财务流程，端侧语音识别进入浏览器",
+      "summary": "Claude 的 QuickBooks 集成支持交易分类、对账和账单管理；Anthropic 收紧密码分析用途政策；Earshot 展示浏览器端实时转录。开源条目聚焦 Agent 记忆、上下文管理与业务自动化。[S1][S19][S20][S13][S14][S17]",
+      "content": "## 今日重点\n\n### Claude × QuickBooks：财务操作需经用户审批\nClaude 官方于 12 月 8 日介绍，用户可在 Claude 中为企业交易分类、核对账户并管理账单；变更保存前，由用户审核和批准。该能力面向美国地区所有 Claude 套餐开放。[S1]\n\n配套说明还列出 QuickBooks 账户设置、银行与银行卡连接，以及导入 Shopify、PayPal、Stripe、Square 销售数据等功能。值得关注的是，这一集成将助手接入具体财务操作，同时保留保存前的人工审批环节，而非宣称完全无人值守。[S1][S2]\n\n### Anthropic 收紧 Claude 的密码分析用途边界\nSimon Willison 于 12 月 8 日摘引 Anthropic 政策更新：禁止使用 Claude 开发破解广泛使用的密码学体系的新方法或改进方法，也禁止用其求解这些体系安全性所依赖的数学问题。这里的生效时间对应来源所述的 12 月 8 日，并非本期日报日期。[S19]\n\n所给材料仅包含政策摘录，未提供完整例外条款、执行方式或相关能力评估，不能据此判断 Claude 已具备破解现有密码体系的能力。[S19]\n\n## Builder 动态\n\n### Earshot：约 290 MB 的模型在手机浏览器运行实时转录\n据 Simon Willison 的体验记录，Robert Wittams 借助 Opus 5.5，将 Cohere Transcript 2 Nano 转为 ONNX 并进行 4 位量化，模型体积由 933 MB 降至约 290 MB，随后实现浏览器内运行。Willison 表示，演示已在其 iPhone 的 Mobile Safari 中成功完成实时转录。[S20]\n\n这为端侧语音应用提供了一个具体实现案例；但当前材料没有给出识别准确率、延迟、耗电或跨设备测试，尚不能将单次体验推广为普遍性能结论。[S20]\n\n### Datasette 1.0a48：改进数据导入与权限配置\n12 月 9 日的发布记录列出：表格筛选支持外键及常见值自动补全；受限 API 令牌的创建界面改进；拥有 `trust-query` 权限的用户可通过网页创建可信存储查询；支持拖放 CSV、TSV、JSON 文件导入数据；CORS 可按域名白名单配置。该版本仍属 1.0 alpha 系列。[S23]\n\n配套 JSON API 视频介绍了数据读取、修改及 API 密钥权限设置：修改数据需要密钥，密钥可使用账户全部或部分权限。[S21]\n\n## 开源趋势\n\n以下为本次新增收录的项目；资料未提供发布时间，不代表它们今日创建或发布。功能与性能描述均来自项目简介，未经本日报独立测试。[S13][S14][S15][S16][S17]\n\n- **hindsight：Agent 记忆。** 简介定位为“能够学习的 Agent 记忆”，但未给出记忆更新机制、评测结果或集成细节。[S13]\n- **context-mode：减少工具输出占用上下文。** 项目称通过沙箱与 SQLite FTS5 检索，将工具输出保留在编码 Agent 上下文之外；支持 Claude Code、Codex、Gemini CLI 等，并宣称上下文字节数减少 99%、零遥测。该比例的测试条件未提供。[S14]\n- **locally-uncensored：本地一体化 AI 工作台。** 简介称集成聊天、图像与视频生成、编码 Agent，支持 Windows 和 Linux，无需 Docker、终端或云服务；未列出硬件门槛及模型清单。[S15]\n- **LangBot：多平台智能机器人开发。** 提供 Agent、知识库编排和插件系统，列出企业微信、飞书、钉钉、Discord、Slack 等渠道及多种模型、工作流工具集成；“生产级”为项目自述。[S16]\n- **Sellbird：销售触达流程自动化。** 项目前身为 Harvey，简介称可基于用户的 Claude 或 ChatGPT 套餐，完成企业与决策者查找、邮箱验证、个性化邮件撰写、发送及回复处理。费用、配额与合规机制未在材料中说明。[S17]\n\n**观察：** 这批条目覆盖了 Agent 的记忆、上下文管理、消息入口和业务执行，关注点不只在模型本身。不过，仅凭本次收录无法判断其增长速度或实际采用规模。[S13][S14][S16][S17]\n\n## 值得阅读\n\n### dbshare.town：通过 AT Protocol 分享 SQLite 数据库\nSimon Willison 介绍，Alex Garcia 开发的 dbshare.town 将公开 SQLite 数据库文件存放在用户的个人数据服务器（PDS）上，并可通过 Datasette Lite 打开；文章还称其借助 Spaces 机制支持私有数据库。[S22]\n\n对数据工具开发者而言，值得关注的是“分享页面与底层文件存储分离”的实现：示例文件实际存放于用户 PDS，取回地址包含身份标识和内容哈希。所给文章末尾被截断，且作者对其中的 `name` 参数用途明确存疑，不宜补全解释。[S22]"
+    },
     {
       "id": "daily-2026-12-08",
       "date": "2026-12-08",
@@ -1995,6 +2155,330 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "e7b9f9a84176c172",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and m",
+      "url": "https://x.com/claudeai/status/2130290328305565878",
+      "excerpt": "With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved.\n\nAvailable on all Claude plans in the US. https://t.co/IdN5oWy7hC",
+      "author": "Claude",
+      "publishedAt": "2026-12-08T13:16:07.000Z",
+      "collectedAt": "2026-12-09T11:34:34.400603+00:00",
+      "likes": 12470,
+      "handle": "claudeai"
+    },
+    {
+      "id": "99f41f7a54182f58",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Set up your QuickBooks account, connect your banks and cards, and bring in your sales from Shopify, PayPal, St",
+      "url": "https://x.com/claudeai/status/2130290330486337765",
+      "excerpt": "Set up your QuickBooks account, connect your banks and cards, and bring in your sales from Shopify, PayPal, Stripe, and Square.\n\nLearn more: https://t.co/LQosBtzEiv",
+      "author": "Claude",
+      "publishedAt": "2026-12-08T13:16:08.000Z",
+      "collectedAt": "2026-12-09T11:34:34.400591+00:00",
+      "likes": 451,
+      "handle": "claudeai"
+    },
+    {
+      "id": "f10d1335fe957f05",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "“Knuth has paid out checks for $2.56 for every error reported in his books. Uncovering a single rare mistake a",
+      "url": "https://x.com/amasad/status/2130330124990222784",
+      "excerpt": "“Knuth has paid out checks for $2.56 for every error reported in his books. Uncovering a single rare mistake and receiving one of these payments was a badge of honor for a select group of computer science students. From about May of this year, instead of the usual trickle, Knuth started receiving more and more emails. One had 17 errors attached, another 91 errors. Then over two hundred. He’s had to suspend his bounty, so he can actually work on anything but errors in his own past.”\n\nhttps://t.co/vfxLvmszdl",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-08T15:54:16.000Z",
+      "collectedAt": "2026-12-09T11:34:34.400382+00:00",
+      "likes": 533,
+      "handle": "amasad"
+    },
+    {
+      "id": "a12f45503c265a4f",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Time to lock in",
+      "url": "https://x.com/garrytan/status/2130340826526220606",
+      "excerpt": "Time to lock in\n\nAt the dawn of superintelligence it is a true gift to bring these capabilities to government https://t.co/AXgEgIFCxJ",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-08T16:36:47.000Z",
+      "collectedAt": "2026-12-09T11:34:34.400501+00:00",
+      "likes": 342,
+      "handle": "garrytan"
+    },
+    {
+      "id": "5b7b4be23f53584a",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "The Mechanical Turk https://t.co/L3ww2hKxOM https://t.co/TmdHB4LnIJ",
+      "url": "https://x.com/amasad/status/2130353443886035236",
+      "excerpt": "The Mechanical Turk https://t.co/L3ww2hKxOM https://t.co/TmdHB4LnIJ",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-08T17:26:55.000Z",
+      "collectedAt": "2026-12-09T11:34:34.400367+00:00",
+      "likes": 2286,
+      "handle": "amasad"
+    },
+    {
+      "id": "3d8a1c576a9c6a81",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "My favorite magic word to my agents these days is “skillify”",
+      "url": "https://x.com/garrytan/status/2130360804856004849",
+      "excerpt": "My favorite magic word to my agents these days is “skillify”\n\nIf I want the agent to do something better, it will remember it in its skill file and just do it like that from now on\n\nIn-context learning is the most underrated thing any plain user of AI can use 1000x more https://t.co/0MME6lQC36",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-08T17:56:10.000Z",
+      "collectedAt": "2026-12-09T11:34:34.400442+00:00",
+      "likes": 272,
+      "handle": "garrytan"
+    },
+    {
+      "id": "83d49473f10dd1d4",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Kimi mogged Kimi https://t.co/XehhNugCez",
+      "url": "https://x.com/rauchg/status/2130362496536260747",
+      "excerpt": "Kimi mogged Kimi https://t.co/XehhNugCez",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-08T18:02:54.000Z",
+      "collectedAt": "2026-12-09T11:34:34.400418+00:00",
+      "likes": 295,
+      "handle": "rauchg"
+    },
+    {
+      "id": "1f33f20407431879",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "So amazing team up with all of you! https://t.co/tq9iMTsdrl",
+      "url": "https://x.com/joshwoodward/status/2130413862252097937",
+      "excerpt": "So amazing team up with all of you! https://t.co/tq9iMTsdrl",
+      "author": "Josh Woodward",
+      "publishedAt": "2026-12-08T21:27:00.000Z",
+      "collectedAt": "2026-12-09T11:34:34.400253+00:00",
+      "likes": 166,
+      "handle": "joshwoodward"
+    },
+    {
+      "id": "5babe61d871f7b3d",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "The best is yet to come. You’ve heard that before, because of our incredible collective progress over the past",
+      "url": "https://x.com/rauchg/status/2130417230668325326",
+      "excerpt": "The best is yet to come. You’ve heard that before, because of our incredible collective progress over the past 100+ years. What’s different now is just how much faster the best will come.",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-08T21:40:23.000Z",
+      "collectedAt": "2026-12-09T11:34:34.400394+00:00",
+      "likes": 452,
+      "handle": "rauchg"
+    },
+    {
+      "id": "3c7707a7de07b788",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "An image experience made by people who make images https://t.co/IafxnBqkKV",
+      "url": "https://x.com/joshwoodward/status/2130430619574542407",
+      "excerpt": "An image experience made by people who make images https://t.co/IafxnBqkKV",
+      "author": "Josh Woodward",
+      "publishedAt": "2026-12-08T22:33:35.000Z",
+      "collectedAt": "2026-12-09T11:34:34.400240+00:00",
+      "likes": 184,
+      "handle": "joshwoodward"
+    },
+    {
+      "id": "045266ddaa9b9af9",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "\"I rise today to honor the life of Jia Cai Jacky Liang. Jacky came to this country in pursuit of the American",
+      "url": "https://x.com/petergyang/status/2130488033212596679",
+      "excerpt": "\"I rise today to honor the life of Jia Cai Jacky Liang. Jacky came to this country in pursuit of the American dream.\n\nAs a chef he worked six days a week for over 11 hours a day to provide for his wife, son, and mom who still does not know of his death.\n\nBut Jacky had dreams of his own too. He was preparing to open a food truck, studying English in hopes of one day becoming a US citizen, and looking forward to visiting family in China this December.\n\nThose dreams were shattered by a senseless act of violence which was felt not only by his loved ones and Asian New Yorkers but in diverse communities across the nation who saw themselves in Jacky.\"\n\nHeartbreaking. Rest in peace Jacky 💔\nhttps://t.co/07KTK8xg0G",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-09T02:21:44.000Z",
+      "collectedAt": "2026-12-09T11:34:34.400306+00:00",
+      "likes": 261,
+      "handle": "petergyang"
+    },
+    {
+      "id": "d00c676c6c4c9888",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Archives from the singularity: https://t.co/9hW0Sx0VPS",
+      "url": "https://x.com/amasad/status/2130539216480391326",
+      "excerpt": "Archives from the singularity: https://t.co/9hW0Sx0VPS",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-09T05:45:07.000Z",
+      "collectedAt": "2026-12-09T11:34:34.400355+00:00",
+      "likes": 274,
+      "handle": "amasad"
+    },
+    {
+      "id": "29dc868a13d9ac7a",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "hindsightai / hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "excerpt": "Hindsight: Agent Memory That Learns",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-09T11:34:35.940806+00:00",
+      "language": "Python",
+      "stars": "66,931"
+    },
+    {
+      "id": "cfe6b1639c3c3094",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "mksglu / context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "excerpt": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-09T11:34:35.941552+00:00",
+      "language": "JavaScript",
+      "stars": "35,208"
+    },
+    {
+      "id": "b823134c94ac4798",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "PurpleDoubleD / locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "excerpt": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-09T11:34:35.941945+00:00",
+      "language": "TypeScript",
+      "stars": "5,726"
+    },
+    {
+      "id": "a44c7aa655602648",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "langbot-app / LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "excerpt": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-09T11:34:35.942285+00:00",
+      "language": "Python",
+      "stars": "20,259"
+    },
+    {
+      "id": "3ac18e87396163a7",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "ethanplusai / sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "excerpt": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-09T11:34:35.942678+00:00",
+      "language": "Python",
+      "stars": "9,336"
+    },
+    {
+      "id": "e1010a77c96a5331",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "XiaomingX / ai-money-maker-handbook",
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "excerpt": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-09T11:34:35.943375+00:00",
+      "language": "CSS",
+      "stars": "9,295"
+    },
+    {
+      "id": "0b9d43594c102791",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "excerpt": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-08T19:17:25+00:00",
+      "collectedAt": "2026-12-09T11:34:34.524587+00:00"
+    },
+    {
+      "id": "68e237af4f7af05a",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "excerpt": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB. They he got it working in a browser - here's the Hugging Face Spaces demo , which loaded and successfully ran real time transcription through the model in Mobile Safari on my iPhone! Via @rjwittams Tags: ai , webassembly , generative-ai , llms , claude , cohere , coding-agents , speech-to-text",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-08T22:38:00+00:00",
+      "collectedAt": "2026-12-09T11:34:34.524024+00:00"
+    },
+    {
+      "id": "a5f4f3db4ff7b76e",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "excerpt": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-08T23:58:28+00:00",
+      "collectedAt": "2026-12-09T11:34:34.523352+00:00"
+    },
+    {
+      "id": "243e51f0e7b2817f",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "excerpt": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses this to store public SQLite database files directly on your PDS, and also supports private databases thanks to the new Spaces mechanism , which entered public beta on December 1st . Here's what I see when I'm signed in: I've shared a copy of the NYC squirrel census , compiled into a SQLite database. You can see the dbshare.town page for that here , but note that the actual data is stored in my PDS. If you click the \"Open in Datasette Lite\" link you'll get a URL like this one: https://lite.datasette.io/?url=https%3A%2F%2Fshimeji.us-east.host.bsky.network%2Fxrpc%2Fcom.atproto.sync.getBlob%3Fdid%3Ddid%253Aplc%253Akft6lu4trxowqmter2b6vg6z%26cid%3Dbafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py%26name%3D%2F3n46v7zz7ud2d.db Which decodes to: ...?url=https://shimeji.us-east.host.bsky.network/xrpc/com.atproto.sync.getBlob?did=did%3Aplc%3Akft6lu4trxowqmter2b6vg6z&cid=bafkreide26nce64d5hprjsb24o24m2ha4hsa6uuo5ejzkfbes2b6hih2py&name=/3n46v7zz7ud2d.db That URL for retrieving the SQLite database file from my PDS is stable - the ?did= is my identity, the &cid= is a content hash. I'm not sure what &name= is for, it's not listed in the getBlob documentation - maybe it's there just to ensure the URL ends in .db ? Bluesky's PDS serves open CORS headers (confirmed by my CORS fetch tester tool ), which means client-side web apps like Datasette Lite can directly access files that are hos",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-09T04:01:29+00:00",
+      "collectedAt": "2026-12-09T11:34:34.522898+00:00"
+    },
+    {
+      "id": "10a8066c7528079c",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "excerpt": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR . A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now created trusted stored queries through the web UI. Previously these could only be created in a static configuration file. Trusted queries are queries that anyone can execute even if they don't have permission to interact with the underlying tables. Users can now drag and drop one or more CSV/TSV/JSON files directly onto the database page to kick off a data import, or drop a single file onto a table in order to insert more data. Video in PR . You can now configure Datasette to allow CORS requests from a specific list of domains. Tags: cors , datasette , annotated-release-notes",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-09T05:52:48+00:00",
+      "collectedAt": "2026-12-09T11:34:34.482733+00:00"
+    },
+    {
+      "id": "4816f202c85eefc0",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-08T20:06:21+00:00",
+      "collectedAt": "2026-12-09T11:34:34.634096+00:00"
+    },
     {
       "id": "2c905e7569488e9f",
       "sourceId": "builders",
@@ -5929,11 +6413,11 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-08T10:58:56.189647+00:00",
-      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
-      "fetchedCount": 26,
+      "lastCheckedAt": "2026-12-09T11:34:34.400649+00:00",
+      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 2 条",
+      "fetchedCount": 27,
       "duplicateCount": 0,
-      "olderItemCount": 0
+      "olderItemCount": 2
     },
     {
       "id": "github",
@@ -5942,10 +6426,10 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 12,
-      "lastCheckedAt": "2026-12-08T10:58:56.490114+00:00",
-      "message": "新增 12 条；跳过历史重复 7 条、上期前旧内容 0 条",
-      "fetchedCount": 21,
+      "count": 6,
+      "lastCheckedAt": "2026-12-09T11:34:35.943732+00:00",
+      "message": "新增 6 条；跳过历史重复 7 条、上期前旧内容 0 条",
+      "fetchedCount": 13,
       "duplicateCount": 7,
       "olderItemCount": 0
     },
@@ -5956,12 +6440,12 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 2,
-      "lastCheckedAt": "2026-12-08T10:58:56.732974+00:00",
-      "message": "新增 2 条；跳过历史重复 5 条、上期前旧内容 1 条",
-      "fetchedCount": 8,
-      "duplicateCount": 5,
-      "olderItemCount": 1
+      "count": 5,
+      "lastCheckedAt": "2026-12-09T11:34:34.561423+00:00",
+      "message": "新增 5 条；跳过历史重复 4 条、上期前旧内容 2 条",
+      "fetchedCount": 11,
+      "duplicateCount": 4,
+      "olderItemCount": 2
     },
     {
       "id": "huggingface",
@@ -5971,21 +6455,21 @@
       "enabled": true,
       "status": "ok",
       "count": 1,
-      "lastCheckedAt": "2026-12-08T10:58:56.824327+00:00",
-      "message": "新增 1 条；跳过历史重复 0 条、上期前旧内容 1 条",
-      "fetchedCount": 2,
-      "duplicateCount": 0,
+      "lastCheckedAt": "2026-12-09T11:34:34.652656+00:00",
+      "message": "新增 1 条；跳过历史重复 1 条、上期前旧内容 1 条",
+      "fetchedCount": 3,
+      "duplicateCount": 1,
       "olderItemCount": 1
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 27 条，跳过历史重复 12 条、上期前旧内容 2 条",
+    "message": "4/4 个来源完成采集；新增 24 条，跳过历史重复 12 条、上期前旧内容 5 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-08T10:58:56.825204+00:00",
-    "date": "2026-12-08",
-    "newItemCount": 27,
+    "lastAttemptAt": "2026-12-09T11:34:35.944574+00:00",
+    "date": "2026-12-09",
+    "newItemCount": 24,
     "duplicateCount": 12,
-    "olderItemCount": 2
+    "olderItemCount": 5
   }
 }
