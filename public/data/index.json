@@ -1,8 +1,180 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T14:32:58.615228+00:00",
+  "updatedAt": "2026-12-11T15:16:19.133031+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-11",
+      "date": "2026-12-11",
+      "createdAt": "2026-12-11T15:16:56.339970+00:00",
+      "collectedAt": "2026-12-11T15:16:17.694903+00:00",
+      "mode": "ai",
+      "itemCount": 26,
+      "sourceCount": 4,
+      "references": [
+        {
+          "id": "S1",
+          "title": "Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languag",
+          "url": "https://x.com/joshwoodward/status/2131074439009947711"
+        },
+        {
+          "id": "S2",
+          "title": "We've heard your feedback about the app becoming too complex and the design team has done a big round of simpl",
+          "url": "https://x.com/thenanyu/status/2131080812401737931"
+        },
+        {
+          "id": "S3",
+          "title": "Claude Duet now asks about a third less often before starting email, calendar, and document-related work. You",
+          "url": "https://x.com/claudeai/status/2131090975585914994"
+        },
+        {
+          "id": "S4",
+          "title": "Many early users enjoy having a separate app that's built for coordinating their work across Claude.",
+          "url": "https://x.com/claudeai/status/2131090978971033981"
+        },
+        {
+          "id": "S5",
+          "title": "Claude Duet is on iOS, Android, Mac, and web. Enterprise plans can request private beta access through our sal",
+          "url": "https://x.com/claudeai/status/2131090980371575010"
+        },
+        {
+          "id": "S6",
+          "title": "Speech to speech is a huge deal for multi-modal models doing real work https://t.co/kN0wN0ZXy1",
+          "url": "https://x.com/garrytan/status/2131100120309694571"
+        },
+        {
+          "id": "S7",
+          "title": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or th",
+          "url": "https://x.com/bcherny/status/2131105499487887415"
+        },
+        {
+          "id": "S8",
+          "title": "In the spirit of the '90s RSA T-shirts that protested government restrictions on encryption, I made a T-shirt",
+          "url": "https://x.com/amasad/status/2131109776130252818"
+        },
+        {
+          "id": "S9",
+          "title": "Entering an era of leaps and breakthroughs https://t.co/NT5pOKp8f9",
+          "url": "https://x.com/thsottiaux/status/2131156698006159392"
+        },
+        {
+          "id": "S10",
+          "title": "What else should we improvel? https://t.co/KntPA2mMe7",
+          "url": "https://x.com/thsottiaux/status/2131157105940038072"
+        },
+        {
+          "id": "S11",
+          "title": "I had dinner with @kevinhou22 from the @antigravity team last night and naturally had to complain to him about",
+          "url": "https://x.com/petergyang/status/2131183066236465495"
+        },
+        {
+          "id": "S12",
+          "title": "product manager https://t.co/mipmcMw4ux",
+          "url": "https://x.com/thenanyu/status/2131187733632803158"
+        },
+        {
+          "id": "S13",
+          "title": "cloudflare / security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill"
+        },
+        {
+          "id": "S14",
+          "title": "KKKKhazix / khazix-skills",
+          "url": "https://github.com/KKKKhazix/khazix-skills"
+        },
+        {
+          "id": "S15",
+          "title": "MervinPraison / PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI"
+        },
+        {
+          "id": "S16",
+          "title": "DietrichGebert / ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail"
+        },
+        {
+          "id": "S17",
+          "title": "weave-os / router",
+          "url": "https://github.com/weave-os/router"
+        },
+        {
+          "id": "S18",
+          "title": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
+          "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+        },
+        {
+          "id": "S19",
+          "title": "xtool-org / xtool",
+          "url": "https://github.com/xtool-org/xtool"
+        },
+        {
+          "id": "S20",
+          "title": "sqlite-utils 4.3",
+          "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
+        },
+        {
+          "id": "S21",
+          "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+          "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/"
+        },
+        {
+          "id": "S22",
+          "title": "Unpatched critical vulnerabilities in orjson",
+          "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+        },
+        {
+          "id": "S23",
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
+        },
+        {
+          "id": "S24",
+          "title": "The Open Data Behind Nemotron Models",
+          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+        },
+        {
+          "id": "S25",
+          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "url": "https://huggingface.co/blog/training-swarms-part-2"
+        },
+        {
+          "id": "S26",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "url": "https://huggingface.co/blog/hf-s3ream"
+        }
+      ],
+      "itemIds": [
+        "a91edd93bea2199e",
+        "f4ad3193ad2c7fd5",
+        "531e6e6643f469ca",
+        "6481252bbf59770e",
+        "2247af94ce541f5f",
+        "cc1f2a55aa11feb1",
+        "090d84574762b0f8",
+        "ee8d3a51ba73d7bf",
+        "5b513acdebb0ba68",
+        "562fa8094cde3a78",
+        "f453bba00a75ddb9",
+        "c2a956d2b6f72fcd",
+        "9c15e014464735eb",
+        "223708bc50ca802e",
+        "7af51f043b61b8b5",
+        "38c3408d933af173",
+        "2619ce1c2c981c08",
+        "d7da047c1cfadf8e",
+        "6165c7ee0513cba1",
+        "781227bf65710768",
+        "e435c0fed7478319",
+        "662f458f4b052a7a",
+        "33270ab39ee3c0db",
+        "413991a54afca56a",
+        "3b891474f1ec041d",
+        "5232e4b68b587092"
+      ],
+      "title": "AI 日报：Claude Duet 扩大开放，orjson 安全风险受关注",
+      "summary": "Claude Duet 扩大开放并减少操作前询问；orjson 被报告存在未修复严重漏洞。Codex 推进界面简化，开源新增条目关注安全审计、离线 Agent 与模型路由。[S2][S3][S7][S13][S15][S17][S22]",
+      "content": "## 今日重点\n\n### Claude Duet：扩大开放，降低日常操作的确认频率\n\n12 月 10 日的消息称，Claude Duet 已结束研究预览，在已支持地区向 Pro、Max、Ultra 和 Team 计划用户开放，无需等待名单。[S7]\n\n具体变化包括：\n- **减少确认打断**：处理邮件、日历和文档工作前的询问次数减少约三分之一；用户也可一次性指定哪些步骤无需再问。付款、删除等高风险操作仍设计为需要批准。[S3]\n- **连接工作入口**：可从 Duet 启动 Project 或 Claude Code 会话，并选择其可读取和操作的范围。[S4]\n- **覆盖多端，但仍有地区限制**：支持 iOS、Android、Mac 和网页；企业计划可通过销售团队申请私测。欧洲经济区、英国和瑞士仍列为后续拓展地区。[S5]\n\n一位使用者描述了散步时口述待办、随后查看 PR 或代码落地结果的工作流；这属于个人体验，不代表普遍成功率或交付时效。[S7]\n\n### orjson：优先核查不可信 JSON 处理链路\n\n12 月 11 日，Simon Willison 的条目转述称，Trail of Bits 在 Python/C JSON 解析库 orjson 中发现严重漏洞，但未能促使维护者发布修复版本；文中建议处理不可信 JSON 的用户移除该库，或考虑迁移至 meteorjson 分支，并检查间接依赖。[S22]\n\n该条目列举的依赖项目包括 vLLM、AutoGPT、Streamlit 和 DSPy。**这提示 AI 应用团队核查依赖树，但不能据此认定所有相关部署均可被利用。**所给材料未列出受影响版本、触发条件或漏洞编号，具体风险仍需进一步确认。[S22]\n\n## Builder 动态\n\n- **Codex 推进设计简化**：针对应用变得过于复杂的反馈，团队称已进行一轮较大范围的简化，并将继续改善质量和可用性。材料没有列出具体界面或功能改动，不宜解读为某项新能力上线。[S2]\n- **sqlite-utils 4.3 补齐 CLI 迁移记录流程**：12 月 10 日的发布说明介绍，建表、加列等命令可通过 `--record`（简写 `-R`）将变更写入 `migrations.py`，而不是直接修改数据库；随后可用 `sqlite-utils migrate creatures.db` 应用迁移，便于将结构变更重复应用到其他数据库副本。[S20][S21]\n- **智能眼镜的续航与翻译信息**：Josh Woodward 在 12 月 10 日的帖子中称，所述眼镜已开始提供，重量 41 克、单次充电最长使用 9 小时，支持 70 多种语言实时翻译，并配有实体关闭开关。所给文字未注明产品名称、价格或销售地区，续航与音频表现也未附独立测试。[S1]\n\n## 开源趋势\n\n以下为本次新增收录项目，**并不代表它们于今天创建或发布**；所给 GitHub 条目均未提供发布时间。[S13][S14][S15][S17]\n\n| 项目 | 值得关注的具体方向 |\n| --- | --- |\n| `cloudflare/security-audit-skill` | 面向编码 Agent 的多阶段安全审计 Skill，项目描述强调独立验证、机器可读的发现结果。[S13] |\n| `KKKKhazix/khazix-skills` | AI Skills 合集，包含多模型协作、存储分析、写作等工具，描述列出 Claude Code、Codex 及 40 多种 Agent。[S14] |\n| `MervinPraison/PraisonAI` | 开源 Python Agent 框架，定位于受监管团队和本机私有 AI，项目称可完全离线运行。[S15] |\n| `weave-os/router` | 面向 Agent 系统的模型路由器，项目宣称路由耗时低于 50 毫秒、通过更换端点节省 40%—70% 成本；材料未提供测试条件或独立验证。[S17] |\n\n**编辑观察**：这批条目更多指向 Agent 的运行配套——安全审计、技能复用、离线部署和成本控制，而非单纯增加模型入口。这只是对本次样本的归纳，不能外推为整个开源生态的趋势。[S13][S14][S15][S17]\n\n## 值得阅读\n\n以下条目仅提供标题与链接，未提供正文，因此只列出主题，不概括文章结论：\n\n- **《Training the next Olmo with Google Cloud TPUs》**：围绕使用 Google Cloud TPU 训练下一代 Olmo 的主题。[S23]\n- **《The Open Data Behind Nemotron Models》**：关注 Nemotron 模型背后的开放数据。[S24]\n- **《Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?》**：以多 Agent 群体何时应相互通信为题。[S25]\n- **《Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets》**：涉及从 Amazon S3 向 Hugging Face Buckets 进行 PB 级流式复制。[S26]"
+    },
     {
       "id": "daily-2026-12-10",
       "date": "2026-12-10",
@@ -2327,6 +2499,356 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "a91edd93bea2199e",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languag",
+      "url": "https://x.com/joshwoodward/status/2131074439009947711",
+      "excerpt": "Get your glasses, starting today! They weigh 41g, last up to 9 hours on a single charge, translate 70+ languages live, and have a physical off switch. The audio is great - so good for phone calls on the go or listening to music. https://t.co/8kdSgSrBxB",
+      "author": "Josh Woodward",
+      "publishedAt": "2026-12-10T17:11:54.000Z",
+      "collectedAt": "2026-12-11T15:16:17.785433+00:00",
+      "likes": 352,
+      "handle": "joshwoodward"
+    },
+    {
+      "id": "f4ad3193ad2c7fd5",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "We've heard your feedback about the app becoming too complex and the design team has done a big round of simpl",
+      "url": "https://x.com/thenanyu/status/2131080812401737931",
+      "excerpt": "We've heard your feedback about the app becoming too complex and the design team has done a big round of simplification.\n\nThings are starting to feel much nicer in codex and we will continue to push the quality and usability bar further https://t.co/1qZtIGcSjt",
+      "author": "Nan Yu",
+      "publishedAt": "2026-12-10T17:37:13.000Z",
+      "collectedAt": "2026-12-11T15:16:17.785612+00:00",
+      "likes": 345,
+      "handle": "thenanyu"
+    },
+    {
+      "id": "531e6e6643f469ca",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Claude Duet now asks about a third less often before starting email, calendar, and document-related work. You",
+      "url": "https://x.com/claudeai/status/2131090975585914994",
+      "excerpt": "Claude Duet now asks about a third less often before starting email, calendar, and document-related work. You can also tell it once which steps it can take without asking.\n\nIt's still designed to ask for your approval before higher-risk actions like payments and deletions. https://t.co/SCvqsFdNpy",
+      "author": "Claude",
+      "publishedAt": "2026-12-10T18:17:36.000Z",
+      "collectedAt": "2026-12-11T15:16:17.785922+00:00",
+      "likes": 894,
+      "handle": "claudeai"
+    },
+    {
+      "id": "6481252bbf59770e",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Many early users enjoy having a separate app that's built for coordinating their work across Claude.",
+      "url": "https://x.com/claudeai/status/2131090978971033981",
+      "excerpt": "Many early users enjoy having a separate app that's built for coordinating their work across Claude.\n\nYou can start a project or Claude Code session from Claude Duet, and choose what it can read and act on.",
+      "author": "Claude",
+      "publishedAt": "2026-12-10T18:17:37.000Z",
+      "collectedAt": "2026-12-11T15:16:17.785908+00:00",
+      "likes": 604,
+      "handle": "claudeai"
+    },
+    {
+      "id": "2247af94ce541f5f",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Claude Duet is on iOS, Android, Mac, and web. Enterprise plans can request private beta access through our sal",
+      "url": "https://x.com/claudeai/status/2131090980371575010",
+      "excerpt": "Claude Duet is on iOS, Android, Mac, and web. Enterprise plans can request private beta access through our sales team, and we're working to bring it to the EEA, the UK, and Switzerland next.\n\nGet the app: https://t.co/kNwzHHeqCg\nRead more: https://t.co/Y2v5T3fI9o",
+      "author": "Claude",
+      "publishedAt": "2026-12-10T18:17:38.000Z",
+      "collectedAt": "2026-12-11T15:16:17.785894+00:00",
+      "likes": 870,
+      "handle": "claudeai"
+    },
+    {
+      "id": "cc1f2a55aa11feb1",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Speech to speech is a huge deal for multi-modal models doing real work https://t.co/kN0wN0ZXy1",
+      "url": "https://x.com/garrytan/status/2131100120309694571",
+      "excerpt": "Speech to speech is a huge deal for multi-modal models doing real work https://t.co/kN0wN0ZXy1",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-10T18:53:57.000Z",
+      "collectedAt": "2026-12-11T15:16:17.785758+00:00",
+      "likes": 372,
+      "handle": "garrytan"
+    },
+    {
+      "id": "090d84574762b0f8",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or th",
+      "url": "https://x.com/bcherny/status/2131105499487887415",
+      "excerpt": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that’s running on my computer.\n\nReally excited that it’s out of research preview and in many more places today. No waitlist on Pro, Max, Ultra and Team plans where it’s available. Try it and tell me what you’d change.",
+      "author": "Boris Cherny",
+      "publishedAt": "2026-12-10T19:15:19.000Z",
+      "collectedAt": "2026-12-11T15:16:17.785497+00:00",
+      "likes": 1870,
+      "handle": "bcherny"
+    },
+    {
+      "id": "ee8d3a51ba73d7bf",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "In the spirit of the '90s RSA T-shirts that protested government restrictions on encryption, I made a T-shirt",
+      "url": "https://x.com/amasad/status/2131109776130252818",
+      "excerpt": "In the spirit of the '90s RSA T-shirts that protested government restrictions on encryption, I made a T-shirt containing the full weight of a language model downloaded from Hugging Face.\n\nCOME AND TRACE IT. https://t.co/dZoUmMd8id",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-10T19:32:19.000Z",
+      "collectedAt": "2026-12-11T15:16:17.785660+00:00",
+      "likes": 1887,
+      "handle": "amasad"
+    },
+    {
+      "id": "5b513acdebb0ba68",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Entering an era of leaps and breakthroughs https://t.co/NT5pOKp8f9",
+      "url": "https://x.com/thsottiaux/status/2131156698006159392",
+      "excerpt": "Entering an era of leaps and breakthroughs https://t.co/NT5pOKp8f9",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-10T22:38:46.000Z",
+      "collectedAt": "2026-12-11T15:16:17.785537+00:00",
+      "likes": 2768,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "562fa8094cde3a78",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "What else should we improvel? https://t.co/KntPA2mMe7",
+      "url": "https://x.com/thsottiaux/status/2131157105940038072",
+      "excerpt": "What else should we improvel? https://t.co/KntPA2mMe7",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-10T22:40:23.000Z",
+      "collectedAt": "2026-12-11T15:16:17.785515+00:00",
+      "likes": 1872,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "f453bba00a75ddb9",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I had dinner with @kevinhou22 from the @antigravity team last night and naturally had to complain to him about",
+      "url": "https://x.com/petergyang/status/2131183066236465495",
+      "excerpt": "I had dinner with @kevinhou22 from the @antigravity team last night and naturally had to complain to him about various missing features and let's just say they're cooking something with the harness akin to the jump from Gemini 3.5 to Neon.",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-11T00:23:33.000Z",
+      "collectedAt": "2026-12-11T15:16:17.785567+00:00",
+      "likes": 305,
+      "handle": "petergyang"
+    },
+    {
+      "id": "c2a956d2b6f72fcd",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "product manager https://t.co/mipmcMw4ux",
+      "url": "https://x.com/thenanyu/status/2131187733632803158",
+      "excerpt": "product manager https://t.co/mipmcMw4ux",
+      "author": "Nan Yu",
+      "publishedAt": "2026-12-11T00:42:05.000Z",
+      "collectedAt": "2026-12-11T15:16:17.785599+00:00",
+      "likes": 1152,
+      "handle": "thenanyu"
+    },
+    {
+      "id": "9c15e014464735eb",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "cloudflare / security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "excerpt": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-11T15:16:19.126536+00:00",
+      "language": "JavaScript",
+      "stars": "84,673"
+    },
+    {
+      "id": "223708bc50ca802e",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "KKKKhazix / khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "excerpt": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-11T15:16:19.127781+00:00",
+      "language": "Python",
+      "stars": "23,370"
+    },
+    {
+      "id": "7af51f043b61b8b5",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "MervinPraison / PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "excerpt": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-11T15:16:19.129383+00:00",
+      "language": "Python",
+      "stars": "9,972"
+    },
+    {
+      "id": "38c3408d933af173",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "DietrichGebert / ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "excerpt": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-11T15:16:19.129873+00:00",
+      "language": "JavaScript",
+      "stars": "209,009"
+    },
+    {
+      "id": "2619ce1c2c981c08",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "weave-os / router",
+      "url": "https://github.com/weave-os/router",
+      "excerpt": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-11T15:16:19.130437+00:00",
+      "language": "Go",
+      "stars": "5,898"
+    },
+    {
+      "id": "d7da047c1cfadf8e",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "excerpt": "暂无项目描述",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-11T15:16:19.130890+00:00",
+      "language": "Lua",
+      "stars": "2,052"
+    },
+    {
+      "id": "6165c7ee0513cba1",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "xtool-org / xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "excerpt": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-11T15:16:19.132179+00:00",
+      "language": "Swift",
+      "stars": "17,264"
+    },
+    {
+      "id": "781227bf65710768",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "excerpt": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\\n creatures id integer name text --pk id -R\nsqlite-utils add-column creatures.db \\\n creatures weight float --record -R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file. Having constructed that file, you can apply those migrations to a database like this: sqlite-utils migrate creatures.db Tags: sqlite-utils , schema-migrations , sqlite",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-10T23:17:18+00:00",
+      "collectedAt": "2026-12-11T15:16:17.854895+00:00"
+    },
+    {
+      "id": "e435c0fed7478319",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "excerpt": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation . Tags: schema-migrations , sqlite , sqlite-utils",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-10T23:29:13+00:00",
+      "collectedAt": "2026-12-11T15:16:17.854047+00:00"
+    },
+    {
+      "id": "662f458f4b052a7a",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "excerpt": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more. Tags: json , python , security",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-11T08:30:19+00:00",
+      "collectedAt": "2026-12-11T15:16:17.853435+00:00"
+    },
+    {
+      "id": "33270ab39ee3c0db",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-10T15:05:52+00:00",
+      "collectedAt": "2026-12-11T15:16:18.089812+00:00"
+    },
+    {
+      "id": "413991a54afca56a",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-10T19:15:09+00:00",
+      "collectedAt": "2026-12-11T15:16:18.089783+00:00"
+    },
+    {
+      "id": "3b891474f1ec041d",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "collectedAt": "2026-12-11T15:16:18.089718+00:00"
+    },
+    {
+      "id": "5232e4b68b587092",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "collectedAt": "2026-12-11T15:16:18.089754+00:00"
+    },
     {
       "id": "9c9a9e5c3fb2f633",
       "sourceId": "builders",
@@ -6931,11 +7453,11 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-10T14:32:57.301902+00:00",
-      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 3 条",
-      "fetchedCount": 30,
+      "lastCheckedAt": "2026-12-11T15:16:17.785977+00:00",
+      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 2 条",
+      "fetchedCount": 34,
       "duplicateCount": 0,
-      "olderItemCount": 3
+      "olderItemCount": 2
     },
     {
       "id": "github",
@@ -6944,11 +7466,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 5,
-      "lastCheckedAt": "2026-12-10T14:32:58.614263+00:00",
-      "message": "新增 5 条；跳过历史重复 7 条、上期前旧内容 0 条",
-      "fetchedCount": 12,
-      "duplicateCount": 7,
+      "count": 7,
+      "lastCheckedAt": "2026-12-11T15:16:19.132192+00:00",
+      "message": "新增 7 条；跳过历史重复 8 条、上期前旧内容 0 条",
+      "fetchedCount": 15,
+      "duplicateCount": 8,
       "olderItemCount": 0
     },
     {
@@ -6958,12 +7480,12 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 5,
-      "lastCheckedAt": "2026-12-10T14:32:57.340746+00:00",
-      "message": "新增 5 条；跳过历史重复 7 条、上期前旧内容 1 条",
+      "count": 3,
+      "lastCheckedAt": "2026-12-11T15:16:17.898655+00:00",
+      "message": "新增 3 条；跳过历史重复 10 条、上期前旧内容 0 条",
       "fetchedCount": 13,
-      "duplicateCount": 7,
-      "olderItemCount": 1
+      "duplicateCount": 10,
+      "olderItemCount": 0
     },
     {
       "id": "huggingface",
@@ -6973,21 +7495,21 @@
       "enabled": true,
       "status": "ok",
       "count": 4,
-      "lastCheckedAt": "2026-12-10T14:32:57.560446+00:00",
-      "message": "新增 4 条；跳过历史重复 2 条、上期前旧内容 1 条",
-      "fetchedCount": 7,
-      "duplicateCount": 2,
-      "olderItemCount": 1
+      "lastCheckedAt": "2026-12-11T15:16:18.113887+00:00",
+      "message": "新增 4 条；跳过历史重复 4 条、上期前旧内容 3 条",
+      "fetchedCount": 11,
+      "duplicateCount": 4,
+      "olderItemCount": 3
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 26 条，跳过历史重复 16 条、上期前旧内容 5 条",
+    "message": "4/4 个来源完成采集；新增 26 条，跳过历史重复 22 条、上期前旧内容 5 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-10T14:32:58.615246+00:00",
-    "date": "2026-12-10",
+    "lastAttemptAt": "2026-12-11T15:16:19.133048+00:00",
+    "date": "2026-12-11",
     "newItemCount": 26,
-    "duplicateCount": 16,
+    "duplicateCount": 22,
     "olderItemCount": 5
   }
 }
