@@ -1,8 +1,132 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T15:16:19.133031+00:00",
+  "updatedAt": "2026-12-12T14:52:55.409413+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-12",
+      "date": "2026-12-12",
+      "createdAt": "2026-12-12T14:53:18.325178+00:00",
+      "collectedAt": "2026-12-12T14:52:53.979262+00:00",
+      "mode": "ai",
+      "itemCount": 18,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "They let me host a podcast",
+          "url": "https://x.com/alexalbert__/status/2131429731061146017"
+        },
+        {
+          "id": "S2",
+          "title": "The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the",
+          "url": "https://x.com/rauchg/status/2131440812827525386"
+        },
+        {
+          "id": "S3",
+          "title": "New level of success in tech unlocked: are you even adorable https://t.co/lIRnTYoFZU",
+          "url": "https://x.com/mattturck/status/2131484834409111726"
+        },
+        {
+          "id": "S4",
+          "title": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
+          "url": "https://x.com/thsottiaux/status/2131494304573215049"
+        },
+        {
+          "id": "S5",
+          "title": "persistent reasoning is way better than /goal https://t.co/0QJFL2oLM5",
+          "url": "https://x.com/steipete/status/2131510053069087090"
+        },
+        {
+          "id": "S6",
+          "title": "i love to see this https://t.co/RRkc0cm1sl",
+          "url": "https://x.com/sama/status/2131546209353634026"
+        },
+        {
+          "id": "S7",
+          "title": "Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia & Dalian University.",
+          "url": "https://x.com/rauchg/status/2131560563985756662"
+        },
+        {
+          "id": "S8",
+          "title": "GPT-5.2 launched a year ago today",
+          "url": "https://x.com/sama/status/2131569901655429287"
+        },
+        {
+          "id": "S9",
+          "title": "check out its wave simulation lol",
+          "url": "https://x.com/sama/status/2131570395572842785"
+        },
+        {
+          "id": "S10",
+          "title": "you have to start somewhere https://t.co/YCq4EknZi1",
+          "url": "https://x.com/trq212/status/2131588023511032238"
+        },
+        {
+          "id": "S11",
+          "title": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+          "url": "https://x.com/thsottiaux/status/2131602423676641488"
+        },
+        {
+          "id": "S12",
+          "title": "GPT-6.3 Astra answers well to time-based constraints.",
+          "url": "https://x.com/thsottiaux/status/2131634402371518654"
+        },
+        {
+          "id": "S13",
+          "title": "BaaRai / ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX"
+        },
+        {
+          "id": "S14",
+          "title": "CopilotKit / OpenBot",
+          "url": "https://github.com/CopilotKit/OpenBot"
+        },
+        {
+          "id": "S15",
+          "title": "twobirdsfly / Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park"
+        },
+        {
+          "id": "S16",
+          "title": "datasette-graphql 3.2a0",
+          "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
+        },
+        {
+          "id": "S17",
+          "title": "GPT-6.3 Astra",
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+        },
+        {
+          "id": "S18",
+          "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+          "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+        }
+      ],
+      "itemIds": [
+        "03083271f91fc525",
+        "99fafe1e5b8dbf11",
+        "458a54612b4cb9ce",
+        "eb4bbd920b7bd086",
+        "d94290c9ba90b648",
+        "1cfd7e9451cab027",
+        "f86ad82334892e1a",
+        "790ba7e66b4d69a8",
+        "676070442f97b02d",
+        "d73b4d182a9f78bb",
+        "c889deaa4bbcac2c",
+        "059f66e7829126b2",
+        "d613713582a82efc",
+        "229b322ed982d40b",
+        "189022a96c1fc574",
+        "da23a289cd1123f4",
+        "7ffe01c610ece69a",
+        "3767ebdca3f4fd60"
+      ],
+      "title": "AI 日报｜12月12日：Astra 用量与多模态能力，Agent 工具链更新",
+      "summary": "新增资料聚焦 GPT-6.3 Astra 的用量、速度与多模态能力；Datasette 为 Agent 增加 GraphQL 查询工具，NeDO 出现浏览器演示，自托管 Agent 与安全测试项目值得关注。[S17][S16][S7][S13][S14]",
+      "content": "## 今日重点\n\n### GPT-6.3 Astra：关注用量、速度与工具式多模态\n\nSimon Willison 的文章摘录转述：ChatGPT Plus、Pro、Business 用户的 GPT-6.3 Astra 用量较 GPT-6.2 Astra 提高至 **3 倍**；API 的 standard 与 fast 模式服务速度提高 **25%**。这些是来源转述的产品信息，并非本报实测。[S17]\n\n能力方面，摘录称 Responses API 支持直接输入音频、通过视频理解工具检查录像，以及使用 **persistent reasoning** 跨多次工具调用持续推进目标。视频理解属于工具式流程，不宜直接等同于原生视频输入。[S17]\n\n性能与成本值得继续核验：文章引用 OpenAI 自报结果，称 Astra 在 Terminal-Bench 4.1 上超过 Gemini 4 Neon 和 Claude Fable 5.2，单任务成本为后者的十分之一；同时转述 Artificial Analysis 的评价，Fable 5.2 Max 仍领先 Astra Max 1 分。不同测试与配置不能混为一个综合排名，现有摘录也不足以独立核验这些结果。[S17]\n\n## Builder 动态\n\n### Datasette：让 Agent 协助编写和测试 GraphQL\n\n12 月 11 日的 **datasette-graphql 3.2a0** 发布条目新增可选的 Datasette Agent 集成：同时安装后，Agent 可获得辅助构造和测试 GraphQL 查询的工具。[S16]\n\n配套演示展示了通过 GraphQL 查询 SQLite 数据，以及让 Agent 帮助组装查询的过程。作者还报告，GPT-6.3 Astra 为其误做反规范化的数据提出了变通方案；这是具体演示案例，不代表普遍可靠性结论。[S18]\n\n### NeDO：研究成果进入浏览器商店演示\n\nGuillermo Rauch 分享了基于 Neural Deformable Optimizer（NeDO）制作的 Vercel 商店演示，并称布料物理效果可在浏览器中运行。其价值在于展示研究成果向交互式网页体验转化的可能性；新增资料未提供性能测试、设备要求或实现细节，不能据此认定其已普遍解决布料模拟问题。[S7]\n\n## 开源趋势\n\n以下为本次新增收录的仓库，均未提供发布时间，**不代表今天创建或发布**。[S13][S14]\n\n- **BaaRai/ARTEX**：仓库描述为可自托管、模型无关的 AI 自主渗透测试系统，强调以证据支撑发现；它是 Autumn-27/ARTEX 的社区延续版本，采用 AGPL-3.0。是否适用于具体安全评估场景，仍需进一步验证。[S13]\n- **CopilotKit/OpenBot**：定位为封闭式 AI bot 的开放、自托管替代方案，宣称可接入不同 Agent、模型和工具。“生产就绪”是项目方描述，当前资料没有提供部署验证或兼容性测试。[S14]\n\n## 观察\n\n**时间约束提示词值得测试，但尚不是已验证能力。** 一则帖子建议向 GPT-6.3 Astra 明确表达“2 分钟内需要”或“可以花 20 分钟，优先打磨质量”。这提供了可复现的提示方式，但来源没有给出对照实验，也不能据此推定模型会严格按指定时长运行。[S12]"
+    },
     {
       "id": "daily-2026-12-11",
       "date": "2026-12-11",
@@ -2499,6 +2623,252 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "03083271f91fc525",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "They let me host a podcast",
+      "url": "https://x.com/alexalbert__/status/2131429731061146017",
+      "excerpt": "They let me host a podcast\n\nIf you could ask anyone at Anthropic one question, what would it be? Hard ones welcome\n\nReply here or send a voice note to podcast at anthropic dot com and you might end up on the show https://t.co/pRjxzU1yJ6",
+      "author": "Alex Albert",
+      "publishedAt": "2026-12-11T16:43:42.000Z",
+      "collectedAt": "2026-12-12T14:52:54.030381+00:00",
+      "likes": 440,
+      "handle": "alexalbert__"
+    },
+    {
+      "id": "99fafe1e5b8dbf11",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the",
+      "url": "https://x.com/rauchg/status/2131440812827525386",
+      "excerpt": "The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get. Remember when people questioned whether AI for coding was was worth it? 😁 Pepperidge farm remembers…",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-11T17:27:44.000Z",
+      "collectedAt": "2026-12-12T14:52:54.030365+00:00",
+      "likes": 426,
+      "handle": "rauchg"
+    },
+    {
+      "id": "458a54612b4cb9ce",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "New level of success in tech unlocked: are you even adorable https://t.co/lIRnTYoFZU",
+      "url": "https://x.com/mattturck/status/2131484834409111726",
+      "excerpt": "New level of success in tech unlocked: are you even adorable https://t.co/lIRnTYoFZU",
+      "author": "Matt Turck",
+      "publishedAt": "2026-12-11T20:22:40.000Z",
+      "collectedAt": "2026-12-12T14:52:54.030427+00:00",
+      "likes": 1195,
+      "handle": "mattturck"
+    },
+    {
+      "id": "eb4bbd920b7bd086",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "excerpt": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-11T21:00:18.000Z",
+      "collectedAt": "2026-12-12T14:52:54.030209+00:00",
+      "likes": 16953,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "d94290c9ba90b648",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "persistent reasoning is way better than /goal https://t.co/0QJFL2oLM5",
+      "url": "https://x.com/steipete/status/2131510053069087090",
+      "excerpt": "persistent reasoning is way better than /goal https://t.co/0QJFL2oLM5",
+      "author": "Peter Steinberger",
+      "publishedAt": "2026-12-11T22:02:52.000Z",
+      "collectedAt": "2026-12-12T14:52:54.030459+00:00",
+      "likes": 1183,
+      "handle": "steipete"
+    },
+    {
+      "id": "1cfd7e9451cab027",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "i love to see this https://t.co/RRkc0cm1sl",
+      "url": "https://x.com/sama/status/2131546209353634026",
+      "excerpt": "i love to see this https://t.co/RRkc0cm1sl",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-12T00:26:33.000Z",
+      "collectedAt": "2026-12-12T14:52:54.030506+00:00",
+      "likes": 3625,
+      "handle": "sama"
+    },
+    {
+      "id": "f86ad82334892e1a",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia & Dalian University.",
+      "url": "https://x.com/rauchg/status/2131560563985756662",
+      "excerpt": "Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia & Dalian University.\n\nhttps://t.co/FhpF4YRGre\n\nAbsolutely incredible open research contribution by @AnkaHeChen. Not only did she \"solve\" (get it?!) cloth physics, it runs beautifully in the browser. https://t.co/cAQONFDYM6",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-12T01:23:35.000Z",
+      "collectedAt": "2026-12-12T14:52:54.030354+00:00",
+      "likes": 376,
+      "handle": "rauchg"
+    },
+    {
+      "id": "790ba7e66b4d69a8",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "GPT-5.2 launched a year ago today",
+      "url": "https://x.com/sama/status/2131569901655429287",
+      "excerpt": "GPT-5.2 launched a year ago today\n\n🫡",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-12T02:00:41.000Z",
+      "collectedAt": "2026-12-12T14:52:54.030498+00:00",
+      "likes": 7776,
+      "handle": "sama"
+    },
+    {
+      "id": "676070442f97b02d",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "check out its wave simulation lol",
+      "url": "https://x.com/sama/status/2131570395572842785",
+      "excerpt": "check out its wave simulation lol\n\nhttps://t.co/B9xYkTdpug",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-12T02:02:39.000Z",
+      "collectedAt": "2026-12-12T14:52:54.030490+00:00",
+      "likes": 590,
+      "handle": "sama"
+    },
+    {
+      "id": "d73b4d182a9f78bb",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "you have to start somewhere https://t.co/YCq4EknZi1",
+      "url": "https://x.com/trq212/status/2131588023511032238",
+      "excerpt": "you have to start somewhere https://t.co/YCq4EknZi1",
+      "author": "Thariq",
+      "publishedAt": "2026-12-12T03:12:42.000Z",
+      "collectedAt": "2026-12-12T14:52:54.030290+00:00",
+      "likes": 662,
+      "handle": "trq212"
+    },
+    {
+      "id": "c889deaa4bbcac2c",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "excerpt": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-12T04:09:55.000Z",
+      "collectedAt": "2026-12-12T14:52:54.030197+00:00",
+      "likes": 6182,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "059f66e7829126b2",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "GPT-6.3 Astra answers well to time-based constraints.",
+      "url": "https://x.com/thsottiaux/status/2131634402371518654",
+      "excerpt": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-12T06:17:00.000Z",
+      "collectedAt": "2026-12-12T14:52:54.030188+00:00",
+      "likes": 1423,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "d613713582a82efc",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "BaaRai / ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "excerpt": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-12T14:52:55.406713+00:00",
+      "language": "Go",
+      "stars": "38,694"
+    },
+    {
+      "id": "229b322ed982d40b",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "CopilotKit / OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "excerpt": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-12T14:52:55.407634+00:00",
+      "language": "TypeScript",
+      "stars": "15,366"
+    },
+    {
+      "id": "189022a96c1fc574",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "twobirdsfly / Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "excerpt": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-12T14:52:55.408761+00:00",
+      "language": "TypeScript",
+      "stars": "9,307"
+    },
+    {
+      "id": "da23a289cd1123f4",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "excerpt": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-11T21:16:05+00:00",
+      "collectedAt": "2026-12-12T14:52:54.140462+00:00"
+    },
+    {
+      "id": "7ffe01c610ece69a",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "excerpt": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead And notably for OpenAI subscribers and API users: We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date. A 3x usage boost is a really big deal. I expect I'll be getting a whole lot done with the new Astra over the next few weeks. The model is also multi-modal beyond just image inputs. From the new model page : In the Responses API, you can send audio directly, use the video understanding tool to inspect a recording, or use persistent reasoning to let Astra work toward a goal across multiple tool calls. Video understanding is tool-based: you either upload the video to OpenAI first, or you implement your own client-side execution of their new video_read_call tool which then requests e.g. 2fps 768x432 frames from 1-3s and expects you to return four base64-encoded frame images plus the encoded audio/wav audio data. That persistent reasoning mode lets you run really long prompts - you can send the following JSO",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-11T22:30:41+00:00",
+      "collectedAt": "2026-12-12T14:52:54.140101+00:00"
+    },
+    {
+      "id": "3767ebdca3f4fd60",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "excerpt": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data. Tags: sqlite , youtube , graphql , datasette , datasette-agent",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-11T23:52:35+00:00",
+      "collectedAt": "2026-12-12T14:52:54.138928+00:00"
+    },
     {
       "id": "a91edd93bea2199e",
       "sourceId": "builders",
@@ -7453,11 +7823,11 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-11T15:16:17.785977+00:00",
-      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 2 条",
-      "fetchedCount": 34,
+      "lastCheckedAt": "2026-12-12T14:52:54.030547+00:00",
+      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
+      "fetchedCount": 38,
       "duplicateCount": 0,
-      "olderItemCount": 2
+      "olderItemCount": 0
     },
     {
       "id": "github",
@@ -7466,11 +7836,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 7,
-      "lastCheckedAt": "2026-12-11T15:16:19.132192+00:00",
-      "message": "新增 7 条；跳过历史重复 8 条、上期前旧内容 0 条",
-      "fetchedCount": 15,
-      "duplicateCount": 8,
+      "count": 3,
+      "lastCheckedAt": "2026-12-12T14:52:55.408771+00:00",
+      "message": "新增 3 条；跳过历史重复 9 条、上期前旧内容 0 条",
+      "fetchedCount": 12,
+      "duplicateCount": 9,
       "olderItemCount": 0
     },
     {
@@ -7481,10 +7851,10 @@
       "enabled": true,
       "status": "ok",
       "count": 3,
-      "lastCheckedAt": "2026-12-11T15:16:17.898655+00:00",
-      "message": "新增 3 条；跳过历史重复 10 条、上期前旧内容 0 条",
-      "fetchedCount": 13,
-      "duplicateCount": 10,
+      "lastCheckedAt": "2026-12-12T14:52:54.163752+00:00",
+      "message": "新增 3 条；跳过历史重复 8 条、上期前旧内容 0 条",
+      "fetchedCount": 11,
+      "duplicateCount": 8,
       "olderItemCount": 0
     },
     {
@@ -7493,23 +7863,23 @@
       "kind": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "enabled": true,
-      "status": "ok",
-      "count": 4,
-      "lastCheckedAt": "2026-12-11T15:16:18.113887+00:00",
-      "message": "新增 4 条；跳过历史重复 4 条、上期前旧内容 3 条",
-      "fetchedCount": 11,
-      "duplicateCount": 4,
-      "olderItemCount": 3
+      "status": "empty",
+      "count": 0,
+      "lastCheckedAt": "2026-12-12T14:52:54.266716+00:00",
+      "message": "新增 0 条；跳过历史重复 8 条、上期前旧内容 2 条",
+      "fetchedCount": 10,
+      "duplicateCount": 8,
+      "olderItemCount": 2
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 26 条，跳过历史重复 22 条、上期前旧内容 5 条",
+    "message": "4/4 个来源完成采集；新增 18 条，跳过历史重复 25 条、上期前旧内容 2 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-11T15:16:19.133048+00:00",
-    "date": "2026-12-11",
-    "newItemCount": 26,
-    "duplicateCount": 22,
-    "olderItemCount": 5
+    "lastAttemptAt": "2026-12-12T14:52:55.409430+00:00",
+    "date": "2026-12-12",
+    "newItemCount": 18,
+    "duplicateCount": 25,
+    "olderItemCount": 2
   }
 }
