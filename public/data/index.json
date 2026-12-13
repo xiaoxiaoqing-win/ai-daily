@@ -1,8 +1,138 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T14:52:55.409413+00:00",
+  "updatedAt": "2026-12-13T13:33:02.667722+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-13",
+      "date": "2026-12-13",
+      "createdAt": "2026-12-13T13:33:29.539865+00:00",
+      "collectedAt": "2026-12-13T13:33:00.974429+00:00",
+      "mode": "ai",
+      "itemCount": 19,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "Fun fact: some eager clickers/tappers out there have spawned 500M bananas on the home screen as of yesterday!",
+          "url": "https://x.com/joshwoodward/status/2131796260906803644"
+        },
+        {
+          "id": "S2",
+          "title": "The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost",
+          "url": "https://x.com/levie/status/2131805294619676965"
+        },
+        {
+          "id": "S3",
+          "title": "enjoy! https://t.co/kCnBXPhdu2",
+          "url": "https://x.com/sama/status/2131815797458923800"
+        },
+        {
+          "id": "S4",
+          "title": "I would love more high quality “short form” games- like I’d play for 30 min to 1 hour and pay $5 https://t.co/",
+          "url": "https://x.com/trq212/status/2131839966821163019"
+        },
+        {
+          "id": "S5",
+          "title": "Years of hot takes on X only to get mogged in one day by an account named Dario Amodei’s Horse",
+          "url": "https://x.com/mattturck/status/2131861031291125829"
+        },
+        {
+          "id": "S6",
+          "title": "Speeds are back within target. Go wild. https://t.co/eP713RGAkg",
+          "url": "https://x.com/thsottiaux/status/2131869234397696476"
+        },
+        {
+          "id": "S7",
+          "title": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control",
+          "url": "https://x.com/sama/status/2131870791688175710"
+        },
+        {
+          "id": "S8",
+          "title": "GPT-6.3 Astra's Persistent mode visualized:",
+          "url": "https://x.com/danshipper/status/2131880392089075846"
+        },
+        {
+          "id": "S9",
+          "title": "Using Astra 6.3 to fix every project I am working on simultaneously is way more fun than even a Saturday playi",
+          "url": "https://x.com/garrytan/status/2131933774892118036"
+        },
+        {
+          "id": "S10",
+          "title": "Asked Astra to pick 10 things from the thread and make an edit.",
+          "url": "https://x.com/thsottiaux/status/2131944016975696273"
+        },
+        {
+          "id": "S11",
+          "title": "was just at 日月潭 (sun moon lake) in taiwan 🇹🇼",
+          "url": "https://x.com/ryolu_/status/2131953317786083708"
+        },
+        {
+          "id": "S12",
+          "title": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of",
+          "url": "https://x.com/thsottiaux/status/2131982894872789205"
+        },
+        {
+          "id": "S13",
+          "title": "KeygraphHQ / shannon",
+          "url": "https://github.com/KeygraphHQ/shannon"
+        },
+        {
+          "id": "S14",
+          "title": "AlexsJones / llmfit",
+          "url": "https://github.com/AlexsJones/llmfit"
+        },
+        {
+          "id": "S15",
+          "title": "shiyu-coder / Kronos",
+          "url": "https://github.com/shiyu-coder/Kronos"
+        },
+        {
+          "id": "S16",
+          "title": "antoniaci / blackbird",
+          "url": "https://github.com/antoniaci/blackbird"
+        },
+        {
+          "id": "S17",
+          "title": "abhinavxd / libredesk",
+          "url": "https://github.com/abhinavxd/libredesk"
+        },
+        {
+          "id": "S18",
+          "title": "datasette-auth-atproto 0.1",
+          "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+        },
+        {
+          "id": "S19",
+          "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+          "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+        }
+      ],
+      "itemIds": [
+        "d4443edc6daf65ca",
+        "e6edd41dc1cf420f",
+        "c6f449cc0f0378bd",
+        "2dfe18d5c5852aae",
+        "b624943bdef857ec",
+        "bea9d83dfb9de42d",
+        "1909c42e22cfc58a",
+        "725c02e20eec228e",
+        "038b0cab3a56e79a",
+        "a7c62fff35a19cb7",
+        "476fe216c546aa9f",
+        "d5885567b3f9a5a1",
+        "cc3eedd955ecc928",
+        "234088bc43763aa2",
+        "6ea9960b31645056",
+        "aea44b7b0c024445",
+        "8ee5afcb085f541c",
+        "24a6f10474673621",
+        "115ec7a0cef8ca4e"
+      ],
+      "title": "AI 日报｜Astra 编程实践集中出现，开源工具关注安全与部署",
+      "summary": "新增讨论集中于 GPT-6.3 Astra 的代码重构、多项目修复与 WebGPU 创作，但主要是个人陈述，缺少独立评测。开源条目涵盖 AI 渗透测试、硬件选型和金融模型，另有 Datasette 登录插件更新。",
+      "content": "## 今日重点\n\n### Astra：能力宣称与使用案例需分开看\n\nSam Altman 发帖称，6.3 Astra 能创建复杂软件系统、发现新数学、自动化工作并控制机器人。这属于发帖者的能力宣称；所给材料没有提供相应测试过程或独立验证，也不足以确定模型的正式发布时间。[S7]\n\n更具体的新增信息来自代码使用场景：\n\n- **同一代码重构任务的模式对比**：Dan Shipper 发帖展示 GPT-6.3 Astra 在 high、xhigh、persistent 三种设置下重写同一份代码库的情况。但所给文字没有包含输出细节、耗时或质量评分，尚不能据此判断各模式的实际收益。[S8]\n- **多项目修复体验**：Garry Tan 表示，正在同时用 Astra 6.3 修复自己参与的多个项目。这是个人使用反馈，不等于已验证的并行处理能力或生产力增幅。[S9]\n\n**观察**：这批帖子把关注点从笼统的能力描述推进到代码库重写和多项目维护；下一步值得核查的是修复正确率、人工复核成本，以及不同模式的耗时与费用，而非仅看体验评价。[S8][S9]\n\n## Builder 动态\n\n### WebGPU 场景：浏览器实时运行的创作案例\n\n一位开发者称，在游览台湾日月潭后，使用 GPT-6.3 Astra 制作了一个可在浏览器中通过 WebGPU 实时运行的场景，并提供声音、降雨和日落等交互。它是本批材料中较具体的视觉应用案例，但没有披露开发时长、代码规模或设备兼容性测试。[S11]\n\n### Datasette 新增 AT Protocol 登录插件\n\n12 月 12 日的条目介绍了 **datasette-auth-atproto 0.1**：用户可通过 Bluesky 账号或其他兼容的 AT Protocol 身份登录 Datasette。作者强调，与需要先在第三方后台配置的 OAuth 集成不同，该插件安装后即可使用，无须预先配置 OAuth 提供方。[S18][S19]\n\n配套视频还介绍了 Datasette 的认证与权限机制。对正在构建数据工具、希望降低登录接入配置成本的开发者，这是一项具体可考察的基础设施更新，而非模型能力更新。[S19]\n\n## 开源趋势\n\n以下是本次新增收录的项目；资料均未提供发布时间，不能将收录理解为今日创建或发布。[S13][S14][S15]\n\n| 项目 | 资料中的定位 | 选型时仍需核查 |\n| --- | --- | --- |\n| **KeygraphHQ/shannon** | 面向 Web 应用和 API 的 AI 渗透测试工具，描述的流程包括源码分析、攻击向量识别及执行真实漏洞利用。[S13] | 漏洞覆盖范围、误报率和执行隔离机制，当前简介未提供。[S13] |\n| **AlexsJones/llmfit** | 根据硬件寻找可运行模型的命令行工具，简介称覆盖数百种模型与提供方。[S14] | 硬件适配判断依据，以及“可运行”对应的性能水平。[S14] |\n| **shiyu-coder/Kronos** | 定位为面向金融市场语言的基础模型。[S15] | 训练数据、评测方法和实际预测能力；仅凭一句项目简介无法判断。[S15] |\n\n## 值得阅读与观察\n\n### “代码能力外溢”是一个待验证的产业判断\n\nAaron Levie 的观点是：模型编程和操作计算机的能力增强后，可以利用既有数字工具，将软件工程中的效率提升扩展到游戏、影视、制造、机器人、生命科学和金融等领域。其论证重点不只是生成代码，而是智能体对现有工具体系的调用。[S2]\n\n这是一种产业推断，不是上述行业已取得同等生产力收益的证据。本批 Astra 案例主要涉及软件维护和浏览器视觉创作，尚不足以验证这种跨行业外溢的规模。[S2][S8][S9][S11]"
+    },
     {
       "id": "daily-2026-12-12",
       "date": "2026-12-12",
@@ -2623,6 +2753,268 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "d4443edc6daf65ca",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Fun fact: some eager clickers/tappers out there have spawned 500M bananas on the home screen as of yesterday!",
+      "url": "https://x.com/joshwoodward/status/2131796260906803644",
+      "excerpt": "Fun fact: some eager clickers/tappers out there have spawned 500M bananas on the home screen as of yesterday! But not sure I've seen anyone post a video (yet) of how to clean them all up! Have you found it? https://t.co/4eGcC4UeHq",
+      "author": "Josh Woodward",
+      "publishedAt": "2026-12-12T17:00:10.000Z",
+      "collectedAt": "2026-12-13T13:33:01.072695+00:00",
+      "likes": 258,
+      "handle": "joshwoodward"
+    },
+    {
+      "id": "e6edd41dc1cf420f",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost",
+      "url": "https://x.com/levie/status/2131805294619676965",
+      "excerpt": "The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost of acceleration due to AI. \n\nBecause we’ve spent the past few decades building digital tools for major areas of knowledge work, and because models can write code and use computers effectively now, agents are getting increasingly good at leveraging these same tools. And for any field where a tool doesn’t exist, we can generally expect them to come.\n\nAs a result, the leverage you’re seeing in software engineering will flow into gaming, film production, manufacturing, robotics, life sciences, finance, and many other fields that are heavily driven by how much information you can process or create to produce value. Crazy times.",
+      "author": "Aaron Levie",
+      "publishedAt": "2026-12-12T17:36:03.000Z",
+      "collectedAt": "2026-12-13T13:33:01.072866+00:00",
+      "likes": 370,
+      "handle": "levie"
+    },
+    {
+      "id": "c6f449cc0f0378bd",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "enjoy! https://t.co/kCnBXPhdu2",
+      "url": "https://x.com/sama/status/2131815797458923800",
+      "excerpt": "enjoy! https://t.co/kCnBXPhdu2",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-12T18:17:47.000Z",
+      "collectedAt": "2026-12-13T13:33:01.073032+00:00",
+      "likes": 4152,
+      "handle": "sama"
+    },
+    {
+      "id": "2dfe18d5c5852aae",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I would love more high quality “short form” games- like I’d play for 30 min to 1 hour and pay $5 https://t.co/",
+      "url": "https://x.com/trq212/status/2131839966821163019",
+      "excerpt": "I would love more high quality “short form” games- like I’d play for 30 min to 1 hour and pay $5 https://t.co/hNnSmcjR1s",
+      "author": "Thariq",
+      "publishedAt": "2026-12-12T19:53:50.000Z",
+      "collectedAt": "2026-12-13T13:33:01.072840+00:00",
+      "likes": 1992,
+      "handle": "trq212"
+    },
+    {
+      "id": "b624943bdef857ec",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Years of hot takes on X only to get mogged in one day by an account named Dario Amodei’s Horse",
+      "url": "https://x.com/mattturck/status/2131861031291125829",
+      "excerpt": "Years of hot takes on X only to get mogged in one day by an account named Dario Amodei’s Horse",
+      "author": "Matt Turck",
+      "publishedAt": "2026-12-12T21:17:32.000Z",
+      "collectedAt": "2026-12-13T13:33:01.072932+00:00",
+      "likes": 304,
+      "handle": "mattturck"
+    },
+    {
+      "id": "bea9d83dfb9de42d",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Speeds are back within target. Go wild. https://t.co/eP713RGAkg",
+      "url": "https://x.com/thsottiaux/status/2131869234397696476",
+      "excerpt": "Speeds are back within target. Go wild. https://t.co/eP713RGAkg",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-12T21:50:08.000Z",
+      "collectedAt": "2026-12-13T13:33:01.072745+00:00",
+      "likes": 5589,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "1909c42e22cfc58a",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control",
+      "url": "https://x.com/sama/status/2131870791688175710",
+      "excerpt": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and\n\nit can even order you a lobster salad",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-12T21:56:19.000Z",
+      "collectedAt": "2026-12-13T13:33:01.073020+00:00",
+      "likes": 17777,
+      "handle": "sama"
+    },
+    {
+      "id": "725c02e20eec228e",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "GPT-6.3 Astra's Persistent mode visualized:",
+      "url": "https://x.com/danshipper/status/2131880392089075846",
+      "excerpt": "GPT-6.3 Astra's Persistent mode visualized:\n\nThis is Astra 6.3 doing the same task (a rewrite of a vibe-coded slop codebase) on high vs. xhigh vs. persistent https://t.co/7JUJXepkhY",
+      "author": "Dan Shipper",
+      "publishedAt": "2026-12-12T22:34:28.000Z",
+      "collectedAt": "2026-12-13T13:33:01.072995+00:00",
+      "likes": 379,
+      "handle": "danshipper"
+    },
+    {
+      "id": "038b0cab3a56e79a",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Using Astra 6.3 to fix every project I am working on simultaneously is way more fun than even a Saturday playi",
+      "url": "https://x.com/garrytan/status/2131933774892118036",
+      "excerpt": "Using Astra 6.3 to fix every project I am working on simultaneously is way more fun than even a Saturday playing GTA6",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-13T02:06:36.000Z",
+      "collectedAt": "2026-12-13T13:33:01.072892+00:00",
+      "likes": 926,
+      "handle": "garrytan"
+    },
+    {
+      "id": "a7c62fff35a19cb7",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Asked Astra to pick 10 things from the thread and make an edit.",
+      "url": "https://x.com/thsottiaux/status/2131944016975696273",
+      "excerpt": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already.\"",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-13T02:47:17.000Z",
+      "collectedAt": "2026-12-13T13:33:01.072726+00:00",
+      "likes": 1579,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "476fe216c546aa9f",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "was just at 日月潭 (sun moon lake) in taiwan 🇹🇼",
+      "url": "https://x.com/ryolu_/status/2131953317786083708",
+      "excerpt": "was just at 日月潭 (sun moon lake) in taiwan 🇹🇼\n\nmade this on my way back with gpt-6.3 astra\n\nruns in real time in your browser with webgpu. turn on sound, make it rain, stay for sunset\n\nhttps://t.co/8utjl19Zi0 https://t.co/9b7VVi4Og1",
+      "author": "Ryo Lu",
+      "publishedAt": "2026-12-13T03:24:15.000Z",
+      "collectedAt": "2026-12-13T13:33:01.072880+00:00",
+      "likes": 411,
+      "handle": "ryolu_"
+    },
+    {
+      "id": "d5885567b3f9a5a1",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of",
+      "url": "https://x.com/thsottiaux/status/2131982894872789205",
+      "excerpt": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-13T05:21:47.000Z",
+      "collectedAt": "2026-12-13T13:33:01.072711+00:00",
+      "likes": 6404,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "cc3eedd955ecc928",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "KeygraphHQ / shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "excerpt": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-13T13:33:02.664669+00:00",
+      "language": "TypeScript",
+      "stars": "53,141"
+    },
+    {
+      "id": "234088bc43763aa2",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "AlexsJones / llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "excerpt": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-13T13:33:02.665065+00:00",
+      "language": "Rust",
+      "stars": "40,008"
+    },
+    {
+      "id": "6ea9960b31645056",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "shiyu-coder / Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "excerpt": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-13T13:33:02.665744+00:00",
+      "language": "Python",
+      "stars": "48,909"
+    },
+    {
+      "id": "aea44b7b0c024445",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "antoniaci / blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "excerpt": "An OSINT tool to search for accounts by username and email in social networks.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-13T13:33:02.666419+00:00",
+      "language": "Python",
+      "stars": "10,593"
+    },
+    {
+      "id": "8ee5afcb085f541c",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "abhinavxd / libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "excerpt": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-13T13:33:02.666823+00:00",
+      "language": "Go",
+      "stars": "3,864"
+    },
+    {
+      "id": "24a6f10474673621",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "excerpt": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that there's no setup required . If you want to do OAuth with a provider like GitHub or Google you have to go configure your integration in their labyrinthine dashboards first. With AT Protocol you can just install the Datasette plugin and you're done. Tags: bluesky , datasette , openai",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-12T23:35:39+00:00",
+      "collectedAt": "2026-12-13T13:33:01.117761+00:00"
+    },
+    {
+      "id": "115ec7a0cef8ca4e",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "excerpt": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documentation on Datasette's approach to authentication and permissions. Tags: youtube , datasette , bluesky",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-12T23:54:53+00:00",
+      "collectedAt": "2026-12-13T13:33:01.117176+00:00"
+    },
     {
       "id": "03083271f91fc525",
       "sourceId": "builders",
@@ -7823,11 +8215,11 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-12T14:52:54.030547+00:00",
-      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
-      "fetchedCount": 38,
+      "lastCheckedAt": "2026-12-13T13:33:01.073080+00:00",
+      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 2 条",
+      "fetchedCount": 28,
       "duplicateCount": 0,
-      "olderItemCount": 0
+      "olderItemCount": 2
     },
     {
       "id": "github",
@@ -7836,11 +8228,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 3,
-      "lastCheckedAt": "2026-12-12T14:52:55.408771+00:00",
-      "message": "新增 3 条；跳过历史重复 9 条、上期前旧内容 0 条",
+      "count": 5,
+      "lastCheckedAt": "2026-12-13T13:33:02.666836+00:00",
+      "message": "新增 5 条；跳过历史重复 7 条、上期前旧内容 0 条",
       "fetchedCount": 12,
-      "duplicateCount": 9,
+      "duplicateCount": 7,
       "olderItemCount": 0
     },
     {
@@ -7850,11 +8242,11 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 3,
-      "lastCheckedAt": "2026-12-12T14:52:54.163752+00:00",
-      "message": "新增 3 条；跳过历史重复 8 条、上期前旧内容 0 条",
-      "fetchedCount": 11,
-      "duplicateCount": 8,
+      "count": 2,
+      "lastCheckedAt": "2026-12-13T13:33:01.168341+00:00",
+      "message": "新增 2 条；跳过历史重复 6 条、上期前旧内容 0 条",
+      "fetchedCount": 8,
+      "duplicateCount": 6,
       "olderItemCount": 0
     },
     {
@@ -7865,21 +8257,21 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-12-12T14:52:54.266716+00:00",
-      "message": "新增 0 条；跳过历史重复 8 条、上期前旧内容 2 条",
-      "fetchedCount": 10,
-      "duplicateCount": 8,
-      "olderItemCount": 2
+      "lastCheckedAt": "2026-12-13T13:33:01.330919+00:00",
+      "message": "新增 0 条；跳过历史重复 4 条、上期前旧内容 0 条",
+      "fetchedCount": 4,
+      "duplicateCount": 4,
+      "olderItemCount": 0
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 18 条，跳过历史重复 25 条、上期前旧内容 2 条",
+    "message": "4/4 个来源完成采集；新增 19 条，跳过历史重复 17 条、上期前旧内容 2 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-12T14:52:55.409430+00:00",
-    "date": "2026-12-12",
-    "newItemCount": 18,
-    "duplicateCount": 25,
+    "lastAttemptAt": "2026-12-13T13:33:02.667745+00:00",
+    "date": "2026-12-13",
+    "newItemCount": 19,
+    "duplicateCount": 17,
     "olderItemCount": 2
   }
 }
