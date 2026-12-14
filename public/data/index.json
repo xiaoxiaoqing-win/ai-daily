@@ -1,8 +1,144 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T13:33:02.667722+00:00",
+  "updatedAt": "2026-12-14T14:20:01.068598+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-14",
+      "date": "2026-12-14",
+      "createdAt": "2026-12-14T14:20:27.544407+00:00",
+      "collectedAt": "2026-12-14T14:19:59.386322+00:00",
+      "mode": "ai",
+      "itemCount": 20,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "This is a real thing",
+          "url": "https://x.com/garrytan/status/2132175412239483178"
+        },
+        {
+          "id": "S2",
+          "title": "something i didn't expect with writing @coding_career 6 years ago is that I accidentally wrote the perfect boo",
+          "url": "https://x.com/swyx/status/2132179190464340183"
+        },
+        {
+          "id": "S3",
+          "title": "Much of the world's critical infrastructure runs on aging software because modernizing it was economically inf",
+          "url": "https://x.com/amasad/status/2132195021084610570"
+        },
+        {
+          "id": "S4",
+          "title": "We're already seeing people who have never touched code build mind-blowing things, and we will see many more o",
+          "url": "https://x.com/rauchg/status/2132198167341109454"
+        },
+        {
+          "id": "S5",
+          "title": "𝕏 auto-translate feature is genius. It’s bringing the world together. I’m finding truly exceptional and origin",
+          "url": "https://x.com/rauchg/status/2132268668138688620"
+        },
+        {
+          "id": "S6",
+          "title": "Some fun things people said or tried https://t.co/NmoYpGS7jB",
+          "url": "https://x.com/thsottiaux/status/2132270030339580035"
+        },
+        {
+          "id": "S7",
+          "title": "gonna need to build streamer mode into Codex",
+          "url": "https://x.com/trq212/status/2132281813284602212"
+        },
+        {
+          "id": "S8",
+          "title": "Anti-vibe coding vibecoding club https://t.co/HMmCrJa3eh",
+          "url": "https://x.com/trq212/status/2132287860523118694"
+        },
+        {
+          "id": "S9",
+          "title": "just trying to mess around with streaming and vibecoding with Codex",
+          "url": "https://x.com/trq212/status/2132288181903212677"
+        },
+        {
+          "id": "S10",
+          "title": "This 16 year old made a better speech about Jacky and what’s going on than any politician. He’s awesome.  http",
+          "url": "https://x.com/petergyang/status/2132331120750735799"
+        },
+        {
+          "id": "S11",
+          "title": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+          "url": "https://x.com/thsottiaux/status/2132339476580172101"
+        },
+        {
+          "id": "S12",
+          "title": "Will select randomly from DMs over next hour.",
+          "url": "https://x.com/thsottiaux/status/2132339597275463889"
+        },
+        {
+          "id": "S13",
+          "title": "heygen-com / hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes"
+        },
+        {
+          "id": "S14",
+          "title": "horizon-rust / horizon",
+          "url": "https://github.com/horizon-rust/horizon"
+        },
+        {
+          "id": "S15",
+          "title": "openai / skills",
+          "url": "https://github.com/openai/skills"
+        },
+        {
+          "id": "S16",
+          "title": "qbittorrent / qBittorrent",
+          "url": "https://github.com/qbittorrent/qBittorrent"
+        },
+        {
+          "id": "S17",
+          "title": "openai / openai-cookbook",
+          "url": "https://github.com/openai/openai-cookbook"
+        },
+        {
+          "id": "S18",
+          "title": "Genymobile / scrcpy",
+          "url": "https://github.com/Genymobile/scrcpy"
+        },
+        {
+          "id": "S19",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        },
+        {
+          "id": "S20",
+          "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+        }
+      ],
+      "itemIds": [
+        "bac947da1c54e4cd",
+        "2db7b932a173cece",
+        "2ba719a60c44a725",
+        "939129ef7dbae728",
+        "c02f6c8ff13924e0",
+        "de2af49f678fbdb0",
+        "a31342f69f63a119",
+        "229546364c672d4d",
+        "9be203b8be3189f8",
+        "0b5c07ec28260466",
+        "3263962835ab1437",
+        "bfb186218e41a851",
+        "6e18aa23e1f0d144",
+        "6abbd9bee3052337",
+        "2cc5eab13f08dcd3",
+        "d1f9a4d63a0ec840",
+        "0718f8d625f0f102",
+        "cc774cf30d78440d",
+        "36f69b9bba569b80",
+        "c080168af4311589"
+      ],
+      "title": "AI 日报｜代码驱动视频制作，Agent 工作流走向可视化",
+      "summary": "Astra 动画实验展示代码与图像工具的组合路径；shot-scraper 可录制 Agent 网页操作；新增收录 Hyperframes 视频编辑项目。[S19][S20][S13]",
+      "content": "## 今日重点\n\n### Astra 动画实验：视频结果背后是代码与图像工具\n\nSimon Willison 在文章节选中记录了使用 GPT-6.3 Astra Ultra 制作二维动画的实验。他在 ChatGPT iOS 应用中提交提示词，并展示了生成结果；据其分析，制作过程结合了代码与静态图像生成工具，而非直接依赖视频生成模型。[S19]\n\n**值得关注的路径**：这项实验展示了通过编程与图像工具组合完成动画制作的方式，但不能据此判断其在复杂视频任务中的稳定性、成本或成片质量。文章标题也提到三维建模，不过本次提供的节选没有展开具体案例。[S19]\n\n## Builder 动态\n\n### shot-scraper：让 Agent 用 YAML 编排网页录屏\n\nWillison 介绍了 `shot-scraper video`：通过 YAML 描述网站操作序列，并在执行过程中录制视频。其格式面向 Agent 使用，Agent 可先阅读 `shot-scraper video --help` 学习语法。[S20]\n\n作者明确表示，该命令是在今年早些时候加入工具的，**此次是用法介绍，不是新功能首发**。从功能看，它可用于展示网页操作过程；是否适合特定验收流程，仍需实际验证。[S20]\n\n## 开源趋势\n\n以下项目为本次新增收录，资料未提供发布时间，不能视为今日创建或发布。[S13][S15][S17]\n\n- **heygen-com/hyperframes**：HeyGen 的开源 AI 视频编辑器。项目描述支持编辑已有素材，或通过 Claude Code、Codex、免费 Studio 应用创建和重制视频；核心表述是“编写 HTML，渲染 MP4”。本次资料没有提供许可细节、性能或效果评测。[S13]\n- **openai/skills**：定位为 Codex 的 Skills 目录，适合关注 Codex 技能资源的开发者查阅；本次条目未列出具体技能或新增变更。[S15]\n- **openai/openai-cookbook**：提供 OpenAI API 的使用示例与指南。本次仅有仓库简介，不能据此判断近期更新了哪些内容。[S17]\n\n## 值得阅读与观察\n\n### 当编码门槛降低，差异化能力转向哪里？\n\nGarry Tan 将品味、行动力、个人与公司的知识积累、技能文件，以及针对 Agent 输出的确定性测试列为仍然存在的“护城河”。这是其对 AI 开发竞争力的判断，而非经量化验证的结论。[S1]\n\nGuillermo Rauch 则强调从终端用户体验倒推工程实现，并以“端到端系统是否满足客户需求”讨论测试取向。这同样属于工程观点，不能理解为局部测试已无价值。[S4]\n\n**编辑观察**：将这些观点与本次工具条目放在一起看，一个值得跟踪的方向是：开发者如何把需求判断、技能资产和结果验证组织成可复用流程，而不只是提高代码生成速度。当前资料提供了相关工具与主张，尚不足以证明这一路径已普遍有效。[S1][S4][S15][S20]"
+    },
     {
       "id": "daily-2026-12-13",
       "date": "2026-12-13",
@@ -2753,6 +2889,282 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "bac947da1c54e4cd",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "This is a real thing",
+      "url": "https://x.com/garrytan/status/2132175412239483178",
+      "excerpt": "This is a real thing\n\nAnd also... you still have moats. Your taste. Your agency. Your personal and company brain. Your own skill files. Your own deterministic tests for agent output. \n\nYou really should be making your own gstack. You should be using gbrain. https://t.co/eiWLn16vv2",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-13T18:06:46.000Z",
+      "collectedAt": "2026-12-14T14:19:59.565025+00:00",
+      "likes": 2400,
+      "handle": "garrytan"
+    },
+    {
+      "id": "2db7b932a173cece",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "something i didn't expect with writing @coding_career 6 years ago is that I accidentally wrote the perfect boo",
+      "url": "https://x.com/swyx/status/2132179190464340183",
+      "excerpt": "something i didn't expect with writing @coding_career 6 years ago is that I accidentally wrote the perfect book about what still remains if you assume that coding is solved.\n\nit mattered before, but it REALLY matters more now.\n\nbook + audiobook is entirely free + human written + narrated online, and print versions available at cost on Amazon (synced, ported and formatted by GPT6 Astra, but otherwise it's all me)",
+      "author": "Swyx",
+      "publishedAt": "2026-12-13T18:21:47.000Z",
+      "collectedAt": "2026-12-14T14:19:59.564742+00:00",
+      "likes": 331,
+      "handle": "swyx"
+    },
+    {
+      "id": "2ba719a60c44a725",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Much of the world's critical infrastructure runs on aging software because modernizing it was economically inf",
+      "url": "https://x.com/amasad/status/2132195021084610570",
+      "excerpt": "Much of the world's critical infrastructure runs on aging software because modernizing it was economically infeasible.\n\nAI is changing software economics, ultimately tilting the balance of power toward cyber defenders.\n\nI wrote about the era of \"self-healing\" software in Semafor: https://t.co/XGZUFNSOLZ",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-13T19:24:41.000Z",
+      "collectedAt": "2026-12-14T14:19:59.564928+00:00",
+      "likes": 207,
+      "handle": "amasad"
+    },
+    {
+      "id": "939129ef7dbae728",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "We're already seeing people who have never touched code build mind-blowing things, and we will see many more o",
+      "url": "https://x.com/rauchg/status/2132198167341109454",
+      "excerpt": "We're already seeing people who have never touched code build mind-blowing things, and we will see many more of them over time. This will make some \"experts\" extremely mad.\n\nMany of those outspoken people never \"got it\" anyways. Steve Jobs built the iPhone by focusing on the end-user experience and working backwards to the engineering.\n\nAs a parallel, engineers always debated what kind of \"testing\" was more effective. You had the engineers who focused on \"the end to end system works and delivers what the customer wants\" and that informed their testing methodology, and then you had the people writing a test that 𝚊𝚍𝚍(𝟸, 𝟸) is still 𝟺. Forest or trees.\n\nEngineering has always been about delivering delight to customers at scale. I've called the era we're going through now the true birth of software engineering. If you know absolutely nothing about what happened in the past 50 years, don't feel timid or diminished. Focus on shipping.",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-13T19:37:12.000Z",
+      "collectedAt": "2026-12-14T14:19:59.564973+00:00",
+      "likes": 1677,
+      "handle": "rauchg"
+    },
+    {
+      "id": "c02f6c8ff13924e0",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "𝕏 auto-translate feature is genius. It’s bringing the world together. I’m finding truly exceptional and origin",
+      "url": "https://x.com/rauchg/status/2132268668138688620",
+      "excerpt": "𝕏 auto-translate feature is genius. It’s bringing the world together. I’m finding truly exceptional and original content from eg: Japanese and Chinese posters I would have been oblivious to in the past.",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-14T00:17:20.000Z",
+      "collectedAt": "2026-12-14T14:19:59.564957+00:00",
+      "likes": 1394,
+      "handle": "rauchg"
+    },
+    {
+      "id": "de2af49f678fbdb0",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Some fun things people said or tried https://t.co/NmoYpGS7jB",
+      "url": "https://x.com/thsottiaux/status/2132270030339580035",
+      "excerpt": "Some fun things people said or tried https://t.co/NmoYpGS7jB",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-14T00:22:45.000Z",
+      "collectedAt": "2026-12-14T14:19:59.564795+00:00",
+      "likes": 501,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "a31342f69f63a119",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "gonna need to build streamer mode into Codex",
+      "url": "https://x.com/trq212/status/2132281813284602212",
+      "excerpt": "gonna need to build streamer mode into Codex",
+      "author": "Thariq",
+      "publishedAt": "2026-12-14T01:09:34.000Z",
+      "collectedAt": "2026-12-14T14:19:59.564913+00:00",
+      "likes": 6556,
+      "handle": "trq212"
+    },
+    {
+      "id": "229546364c672d4d",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Anti-vibe coding vibecoding club https://t.co/HMmCrJa3eh",
+      "url": "https://x.com/trq212/status/2132287860523118694",
+      "excerpt": "Anti-vibe coding vibecoding club https://t.co/HMmCrJa3eh",
+      "author": "Thariq",
+      "publishedAt": "2026-12-14T01:33:36.000Z",
+      "collectedAt": "2026-12-14T14:19:59.564899+00:00",
+      "likes": 1502,
+      "handle": "trq212"
+    },
+    {
+      "id": "9be203b8be3189f8",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "just trying to mess around with streaming and vibecoding with Codex",
+      "url": "https://x.com/trq212/status/2132288181903212677",
+      "excerpt": "just trying to mess around with streaming and vibecoding with Codex",
+      "author": "Thariq",
+      "publishedAt": "2026-12-14T01:34:53.000Z",
+      "collectedAt": "2026-12-14T14:19:59.564884+00:00",
+      "likes": 129,
+      "handle": "trq212"
+    },
+    {
+      "id": "0b5c07ec28260466",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "This 16 year old made a better speech about Jacky and what’s going on than any politician. He’s awesome.  http",
+      "url": "https://x.com/petergyang/status/2132331120750735799",
+      "excerpt": "This 16 year old made a better speech about Jacky and what’s going on than any politician. He’s awesome.  https://t.co/MazhiE61lq",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-14T04:25:30.000Z",
+      "collectedAt": "2026-12-14T14:19:59.564811+00:00",
+      "likes": 108,
+      "handle": "petergyang"
+    },
+    {
+      "id": "3263962835ab1437",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+      "url": "https://x.com/thsottiaux/status/2132339476580172101",
+      "excerpt": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out. https://t.co/UsJrABYZBY",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-14T04:58:42.000Z",
+      "collectedAt": "2026-12-14T14:19:59.564779+00:00",
+      "likes": 11840,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "bfb186218e41a851",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Will select randomly from DMs over next hour.",
+      "url": "https://x.com/thsottiaux/status/2132339597275463889",
+      "excerpt": "Will select randomly from DMs over next hour.",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-14T04:59:11.000Z",
+      "collectedAt": "2026-12-14T14:19:59.564762+00:00",
+      "likes": 2551,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "6e18aa23e1f0d144",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "heygen-com / hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "excerpt": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T14:20:01.062096+00:00",
+      "language": "TypeScript",
+      "stars": "102,966"
+    },
+    {
+      "id": "6abbd9bee3052337",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "horizon-rust / horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "excerpt": "Minecraft 26.3 rewritten in Rust.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T14:20:01.063643+00:00",
+      "language": "Rust",
+      "stars": "12,369"
+    },
+    {
+      "id": "2cc5eab13f08dcd3",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "openai / skills",
+      "url": "https://github.com/openai/skills",
+      "excerpt": "Skills Catalog for Codex",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T14:20:01.064090+00:00",
+      "language": "Python",
+      "stars": "29,688"
+    },
+    {
+      "id": "d1f9a4d63a0ec840",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "qbittorrent / qBittorrent",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "excerpt": "qBittorrent BitTorrent client",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T14:20:01.066729+00:00",
+      "language": "C++",
+      "stars": "42,500"
+    },
+    {
+      "id": "0718f8d625f0f102",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "openai / openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "excerpt": "Examples and guides for using the OpenAI API",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T14:20:01.067157+00:00",
+      "language": "Jupyter Notebook",
+      "stars": "77,966"
+    },
+    {
+      "id": "cc774cf30d78440d",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "Genymobile / scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "excerpt": "Display and control your Android device",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-14T14:20:01.067571+00:00",
+      "language": "C",
+      "stars": "157,530"
+    },
+    {
+      "id": "36f69b9bba569b80",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "excerpt": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination: Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace: The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue. OpenAI retired their video generation model, Sora, earlier this year . So how did Astra create this animated video? Unsurprisingly, the answer is code, combined with their static image generation model. Astra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn't expose the exact version of the underlying image model, but I expect it's ChatGPT Images 2.6 , which was released on November 4th. Here's one of those reference images: I extracted the prompts it sent to the image generator into this markdown file . Some highlights: Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. [...] Rescuer is an anthropomorphic white pelican with a long orange gular pouch and beak on a ",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-13T22:16:51+00:00",
+      "collectedAt": "2026-12-14T14:19:59.615485+00:00"
+    },
+    {
+      "id": "c080168af4311589",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "excerpt": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax. Tags: youtube , shot-scraper , coding-agents",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-13T23:45:15+00:00",
+      "collectedAt": "2026-12-14T14:19:59.592984+00:00"
+    },
     {
       "id": "d4443edc6daf65ca",
       "sourceId": "builders",
@@ -8215,11 +8627,11 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-13T13:33:01.073080+00:00",
-      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 2 条",
+      "lastCheckedAt": "2026-12-14T14:19:59.565237+00:00",
+      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 1 条",
       "fetchedCount": 28,
       "duplicateCount": 0,
-      "olderItemCount": 2
+      "olderItemCount": 1
     },
     {
       "id": "github",
@@ -8228,10 +8640,10 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 5,
-      "lastCheckedAt": "2026-12-13T13:33:02.666836+00:00",
-      "message": "新增 5 条；跳过历史重复 7 条、上期前旧内容 0 条",
-      "fetchedCount": 12,
+      "count": 6,
+      "lastCheckedAt": "2026-12-14T14:20:01.067587+00:00",
+      "message": "新增 6 条；跳过历史重复 7 条、上期前旧内容 0 条",
+      "fetchedCount": 13,
       "duplicateCount": 7,
       "olderItemCount": 0
     },
@@ -8243,10 +8655,10 @@
       "enabled": true,
       "status": "ok",
       "count": 2,
-      "lastCheckedAt": "2026-12-13T13:33:01.168341+00:00",
-      "message": "新增 2 条；跳过历史重复 6 条、上期前旧内容 0 条",
-      "fetchedCount": 8,
-      "duplicateCount": 6,
+      "lastCheckedAt": "2026-12-14T14:19:59.658831+00:00",
+      "message": "新增 2 条；跳过历史重复 5 条、上期前旧内容 0 条",
+      "fetchedCount": 7,
+      "duplicateCount": 5,
       "olderItemCount": 0
     },
     {
@@ -8257,21 +8669,21 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-12-13T13:33:01.330919+00:00",
-      "message": "新增 0 条；跳过历史重复 4 条、上期前旧内容 0 条",
-      "fetchedCount": 4,
-      "duplicateCount": 4,
+      "lastCheckedAt": "2026-12-14T14:19:59.873699+00:00",
+      "message": "时间窗口内暂无新内容",
+      "fetchedCount": 0,
+      "duplicateCount": 0,
       "olderItemCount": 0
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 19 条，跳过历史重复 17 条、上期前旧内容 2 条",
+    "message": "4/4 个来源完成采集；新增 20 条，跳过历史重复 12 条、上期前旧内容 1 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-13T13:33:02.667745+00:00",
-    "date": "2026-12-13",
-    "newItemCount": 19,
-    "duplicateCount": 17,
-    "olderItemCount": 2
+    "lastAttemptAt": "2026-12-14T14:20:01.068618+00:00",
+    "date": "2026-12-14",
+    "newItemCount": 20,
+    "duplicateCount": 12,
+    "olderItemCount": 1
   }
 }
