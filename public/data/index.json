@@ -1,8 +1,162 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T14:20:01.068598+00:00",
+  "updatedAt": "2026-12-15T19:36:36.061201+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-16",
+      "date": "2026-12-16",
+      "createdAt": "2026-12-15T19:37:06.701175+00:00",
+      "collectedAt": "2026-12-15T19:36:34.644884+00:00",
+      "mode": "ai",
+      "itemCount": 23,
+      "sourceCount": 4,
+      "references": [
+        {
+          "id": "S1",
+          "title": "got some magic for you today! https://t.co/oxRJHVpNHe",
+          "url": "https://x.com/sama/status/2132515465570419164"
+        },
+        {
+          "id": "S2",
+          "title": "🎉 LAUNCH DAY",
+          "url": "https://x.com/joshwoodward/status/2132521071551402326"
+        },
+        {
+          "id": "S3",
+          "title": "Make your own Home Screen widgets with Claude.",
+          "url": "https://x.com/claudeai/status/2132534213522149429"
+        },
+        {
+          "id": "S4",
+          "title": "On Android, you can also scroll through and type into the widgets you make with Claude. For example, scroll th",
+          "url": "https://x.com/claudeai/status/2132534216324006208"
+        },
+        {
+          "id": "S5",
+          "title": "Widgets are in beta on Pro, Max, and Ultra plans, for iOS 26.4 or later and Android 12 or later.",
+          "url": "https://x.com/claudeai/status/2132534218920202273"
+        },
+        {
+          "id": "S6",
+          "title": "This is not our Christmas present, but I am nonetheless very very happy about it. https://t.co/oa8eH6Vtue",
+          "url": "https://x.com/sama/status/2132547936395403413"
+        },
+        {
+          "id": "S7",
+          "title": "https://t.co/zixovW0m1S",
+          "url": "https://x.com/thsottiaux/status/2132557741764010469"
+        },
+        {
+          "id": "S8",
+          "title": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite c",
+          "url": "https://x.com/thsottiaux/status/2132558049995010532"
+        },
+        {
+          "id": "S9",
+          "title": "Skydive is very fast and when it works well you feel like a superhero.",
+          "url": "https://x.com/sama/status/2132570430586376613"
+        },
+        {
+          "id": "S10",
+          "title": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands",
+          "url": "https://x.com/steipete/status/2132570587646365909"
+        },
+        {
+          "id": "S11",
+          "title": "48 days later",
+          "url": "https://x.com/thsottiaux/status/2132579380165849579"
+        },
+        {
+          "id": "S12",
+          "title": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel.",
+          "url": "https://x.com/rauchg/status/2132615010811851148"
+        },
+        {
+          "id": "S13",
+          "title": "danieldaeschle / rusty-teams",
+          "url": "https://github.com/danieldaeschle/rusty-teams"
+        },
+        {
+          "id": "S14",
+          "title": "openai / plugins",
+          "url": "https://github.com/openai/plugins"
+        },
+        {
+          "id": "S15",
+          "title": "sqlite-utils 4.4",
+          "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
+        },
+        {
+          "id": "S16",
+          "title": "Quoting Sarah Drasner",
+          "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
+        },
+        {
+          "id": "S17",
+          "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+          "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/"
+        },
+        {
+          "id": "S18",
+          "title": "Ask HN: How do I stop getting dumber",
+          "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
+        },
+        {
+          "id": "S19",
+          "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+          "url": "https://huggingface.co/blog/diffusersjs"
+        },
+        {
+          "id": "S20",
+          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "url": "https://huggingface.co/blog/phonon-small"
+        },
+        {
+          "id": "S21",
+          "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+        },
+        {
+          "id": "S22",
+          "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+        },
+        {
+          "id": "S23",
+          "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+        }
+      ],
+      "itemIds": [
+        "ff777842d2e4f592",
+        "13f67ab96b6ca663",
+        "d48cb785c4795e93",
+        "d234bcb9d528d416",
+        "8fd0e3993ba93f17",
+        "875601852cb6defc",
+        "fc5cbc35d7330872",
+        "c166ca0b13ab9ad5",
+        "61e6e998ad738acc",
+        "d28ead0392a4e612",
+        "a9ed84d79fba1f70",
+        "d422a026961e312b",
+        "531c7968331cd567",
+        "f36df30631aaa417",
+        "a40257016a325c78",
+        "23c056fae3147705",
+        "46472ac689c155d9",
+        "8ebac720af303d8a",
+        "1e8315f87ebad291",
+        "b8d15c129b8995d5",
+        "a83e276b86e03943",
+        "b0322f4778df8572",
+        "470c3da240f30e89"
+      ],
+      "title": "AI 日报：Gemini 持续对话代理与 Claude 桌面组件",
+      "summary": "Gemini 新代理开始在四国免费推出，Claude 测试可生成的手机桌面组件；开发侧关注 sqlite-utils 的表重构回调，以及浏览器本地生成与小型语音模型的新条目。[S2][S3][S15][S19][S20]",
+      "content": "## 今日重点\n\n### Gemini：以持续对话承接问题与后台事务\n12 月 14 日，Josh Woodward 宣布新版 Gemini agent 开始在美国、加拿大、澳大利亚和韩国免费逐步推出。其交互形态是一条持续的对话线程，用于快速提问和委托后台事务。[S2]\n\n普通聊天仍然保留，公告将其定位于写作、编程和深度工作；团队正在内部测试升级后的聊天运行框架，但未提供对外上线时间。不能把新代理的推出理解为普通聊天已同步完成升级。[S2]\n\n### Claude：描述需求即可生成手机桌面组件\nClaude 宣布在 iOS 和 Android 测试 Home Screen widgets：用户描述想看到的内容，例如会议备忘或计分板，由 Claude 构建组件；组件可以从已连接的应用获取信息并保持更新。Android 版本还支持在组件内滚动和输入，例如浏览会议列表、输入采购清单并按货架通道整理。[S3][S4]\n\n测试面向 Pro、Max、Ultra 订阅，要求 iOS 26.4 及以上或 Android 12 及以上。公告给出的入口是更新 Claude 应用后，直接请求创建桌面组件。[S5]\n\n## Builder 动态\n\n### sqlite-utils 4.4：为表替换增加介入时机\nsqlite-utils 4.4 为 `table.transform()` 和 `table.extract()` 增加 `before_swap=` 回调：数据行复制完成后、替代表正式取代原表前，开发者可以检查或修改替代表。发布说明称，这项功能由 GPT-6.3 Astra 建议，用于解决 Datasette 列提取实现中的边界情况；这是具体开发过程的记录，不足以据此判断模型的普遍能力。[S15]\n\n相关的 Datasette “extract columns” 功能已合入，但尚未进入 alpha 发布。它通过界面将非规范化表中的一个或多个列提取到独立表，并建立外键关系，底层使用 sqlite-utils 的提取机制。[S17]\n\n### @bot 与 Vercel 的部署支持\nGuillermo Rauch 宣布 @bot 获得 Vercel 部署基础设施支持。这是代理构建与部署链路结合的新增信号；不过，帖文关于代理团队可运营任意类型、任意规模在线业务的说法属于宣传性主张，所给材料没有提供案例或性能数据验证。[S12]\n\n## 开源与本地运行线索\n\n以下两条仅提供文章标题、没有正文，具体能力与可用性仍需核实：\n\n- **Diffusers.js**：标题介绍在浏览器中本地生成图像、视频和音乐。现有材料未说明支持的模型、浏览器兼容性、硬件要求或运行速度。[S19]\n- **Phonon 小型语音模型**：标题称开源了三个体积在 12 MB 至 22 MB 之间的文本转语音模型。现有材料未提供语言覆盖、音质评测、许可证或推理性能信息。[S20]\n\n## 值得阅读\n\n### AI 是否改变了 WebAssembly 的采用门槛？\nSimon Willison 摘引 Sarah Drasner 的观点：AI 一方面减少工具链与 FFI／绑定的摩擦，另一方面增加对快速、可移植沙箱的需求，因此插件系统、边缘计算、跨客户端共享逻辑和代理生成代码沙箱值得重新评估 WASM。这是技术选型观点，而非性能评测结论。[S16]\n\n### 把 AI 当作学习工具，而不只是代做工具\n在关于能力退化的讨论中，Simon Willison 建议保持好奇、继续学习技术栈的更底层，并有意识地用 AI 加速理解，例如制作交互式讲解。他的核心建议是主动设置学习挑战；材料属于个人经验与建议，不是关于 AI 学习效果的实证研究。[S18]"
+    },
     {
       "id": "daily-2026-12-14",
       "date": "2026-12-14",
@@ -2889,6 +3043,310 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "ff777842d2e4f592",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "got some magic for you today! https://t.co/oxRJHVpNHe",
+      "url": "https://x.com/sama/status/2132515465570419164",
+      "excerpt": "got some magic for you today! https://t.co/oxRJHVpNHe",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-14T16:38:01.000Z",
+      "collectedAt": "2026-12-15T19:36:34.707564+00:00",
+      "likes": 10833,
+      "handle": "sama"
+    },
+    {
+      "id": "13f67ab96b6ca663",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "🎉 LAUNCH DAY",
+      "url": "https://x.com/joshwoodward/status/2132521071551402326",
+      "excerpt": "🎉 LAUNCH DAY\n\nThe new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and South Korea.\n\nWe’ve been using it for a while internally and with trusted testers, and it crossed an important threshold last week: when we temporarily turned it off, people complained and wanted it back. :)\n\nYour normal chats aren't going anywhere. They're still the best place for writing, coding, and deep work. And we’re already testing an upgraded chat harness internally that will match today's new agentic harness.\n\nEnjoy today’s big update!",
+      "author": "Josh Woodward",
+      "publishedAt": "2026-12-14T17:00:18.000Z",
+      "collectedAt": "2026-12-15T19:36:34.707226+00:00",
+      "likes": 4321,
+      "handle": "joshwoodward"
+    },
+    {
+      "id": "d48cb785c4795e93",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Make your own Home Screen widgets with Claude.",
+      "url": "https://x.com/claudeai/status/2132534213522149429",
+      "excerpt": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. https://t.co/4WcUa8cwRC",
+      "author": "Claude",
+      "publishedAt": "2026-12-14T17:52:31.000Z",
+      "collectedAt": "2026-12-15T19:36:34.707597+00:00",
+      "likes": 71925,
+      "handle": "claudeai"
+    },
+    {
+      "id": "d234bcb9d528d416",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "On Android, you can also scroll through and type into the widgets you make with Claude. For example, scroll th",
+      "url": "https://x.com/claudeai/status/2132534216324006208",
+      "excerpt": "On Android, you can also scroll through and type into the widgets you make with Claude. For example, scroll through your upcoming meetings, or type in your groceries and have them sorted by aisle. https://t.co/9TGiyy4JWA",
+      "author": "Claude",
+      "publishedAt": "2026-12-14T17:52:32.000Z",
+      "collectedAt": "2026-12-15T19:36:34.707586+00:00",
+      "likes": 1773,
+      "handle": "claudeai"
+    },
+    {
+      "id": "8fd0e3993ba93f17",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Widgets are in beta on Pro, Max, and Ultra plans, for iOS 26.4 or later and Android 12 or later.",
+      "url": "https://x.com/claudeai/status/2132534218920202273",
+      "excerpt": "Widgets are in beta on Pro, Max, and Ultra plans, for iOS 26.4 or later and Android 12 or later.\n\nUpdate the Claude app and ask for a Home Screen widget to get started: https://t.co/mTkBzw4rqE",
+      "author": "Claude",
+      "publishedAt": "2026-12-14T17:52:33.000Z",
+      "collectedAt": "2026-12-15T19:36:34.707576+00:00",
+      "likes": 1246,
+      "handle": "claudeai"
+    },
+    {
+      "id": "875601852cb6defc",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "This is not our Christmas present, but I am nonetheless very very happy about it. https://t.co/oa8eH6Vtue",
+      "url": "https://x.com/sama/status/2132547936395403413",
+      "excerpt": "This is not our Christmas present, but I am nonetheless very very happy about it. https://t.co/oa8eH6Vtue",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-14T18:47:03.000Z",
+      "collectedAt": "2026-12-15T19:36:34.707554+00:00",
+      "likes": 9934,
+      "handle": "sama"
+    },
+    {
+      "id": "fc5cbc35d7330872",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "https://t.co/zixovW0m1S",
+      "url": "https://x.com/thsottiaux/status/2132557741764010469",
+      "excerpt": "https://t.co/zixovW0m1S",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-14T19:26:01.000Z",
+      "collectedAt": "2026-12-15T19:36:34.707274+00:00",
+      "likes": 1505,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "c166ca0b13ab9ad5",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite c",
+      "url": "https://x.com/thsottiaux/status/2132558049995010532",
+      "excerpt": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-14T19:27:14.000Z",
+      "collectedAt": "2026-12-15T19:36:34.707261+00:00",
+      "likes": 2081,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "61e6e998ad738acc",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Skydive is very fast and when it works well you feel like a superhero.",
+      "url": "https://x.com/sama/status/2132570430586376613",
+      "excerpt": "Skydive is very fast and when it works well you feel like a superhero.\n\nIt is a small reminder of how much better technology can get.",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-14T20:16:26.000Z",
+      "collectedAt": "2026-12-15T19:36:34.707544+00:00",
+      "likes": 16328,
+      "handle": "sama"
+    },
+    {
+      "id": "d28ead0392a4e612",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands",
+      "url": "https://x.com/steipete/status/2132570587646365909",
+      "excerpt": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start. https://t.co/nCqPrhoBtv",
+      "author": "Peter Steinberger",
+      "publishedAt": "2026-12-14T20:17:03.000Z",
+      "collectedAt": "2026-12-15T19:36:34.707479+00:00",
+      "likes": 2407,
+      "handle": "steipete"
+    },
+    {
+      "id": "a9ed84d79fba1f70",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "48 days later",
+      "url": "https://x.com/thsottiaux/status/2132579380165849579",
+      "excerpt": "48 days later\n\nNarrator: It turns out, they indeed had locked in. https://t.co/0oFXZ7LY5T",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-14T20:52:00.000Z",
+      "collectedAt": "2026-12-15T19:36:34.707238+00:00",
+      "likes": 5815,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "d422a026961e312b",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel.",
+      "url": "https://x.com/rauchg/status/2132615010811851148",
+      "excerpt": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. \n\nA team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions. https://t.co/JoCRFSY7Q9",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-14T23:13:35.000Z",
+      "collectedAt": "2026-12-15T19:36:34.707355+00:00",
+      "likes": 1520,
+      "handle": "rauchg"
+    },
+    {
+      "id": "531c7968331cd567",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "danieldaeschle / rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "excerpt": "A fast, native Microsoft Teams chat client.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-15T19:36:36.059925+00:00",
+      "language": "Rust",
+      "stars": "1,707"
+    },
+    {
+      "id": "f36df30631aaa417",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "openai / plugins",
+      "url": "https://github.com/openai/plugins",
+      "excerpt": "OpenAI Plugins",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-15T19:36:36.060238+00:00",
+      "language": "JavaScript",
+      "stars": "9,077"
+    },
+    {
+      "id": "a40257016a325c78",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "excerpt": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-14T22:41:58+00:00",
+      "collectedAt": "2026-12-15T19:36:34.868963+00:00"
+    },
+    {
+      "id": "23c056fae3147705",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "excerpt": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We Use WebAssembly Tags: sandboxing , webassembly",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-14T23:01:10+00:00",
+      "collectedAt": "2026-12-15T19:36:34.868436+00:00"
+    },
+    {
+      "id": "46472ac689c155d9",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "excerpt": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a trend for Datasette features. Tags: youtube , datasette , sqlite-utils",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-14T23:52:55+00:00",
+      "collectedAt": "2026-12-15T19:36:34.868032+00:00"
+    },
+    {
+      "id": "8ebac720af303d8a",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "excerpt": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to optimize the site, for example. See also \"The Law of Leaky Abstractions\" by Joel Spolsky: https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-a... AI makes this easier, because you can accelerate your rate of learning about different topics - IF you apply it thoughtfully and figure out the best way to use it as a learning resource. I'm having a ton of fun getting it to build me interactive explainers for things at the moment, for example. If you're worried about not learning right now that means you're already in a good position, because you're actively thinking about your own development. Lean into that, set yourself challenges, and remind yourself that you will never run out of new things to learn. (Later in my career I've also found that trying to learn things that are way outside my comfort zone helps keep me humble and keep me thinking about how to grow. I've been taking tap dancing classes at community college for example, and I suck at that.) Tags: joel-spolsky , brad-fitzpatrick , ai , hacker-news , careers",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-15T15:58:40+00:00",
+      "collectedAt": "2026-12-15T19:36:34.867458+00:00"
+    },
+    {
+      "id": "1e8315f87ebad291",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "url": "https://huggingface.co/blog/diffusersjs",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "collectedAt": "2026-12-15T19:36:35.047024+00:00"
+    },
+    {
+      "id": "b8d15c129b8995d5",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "collectedAt": "2026-12-15T19:36:35.047043+00:00"
+    },
+    {
+      "id": "a83e276b86e03943",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-15T15:13:08+00:00",
+      "collectedAt": "2026-12-15T19:36:35.047005+00:00"
+    },
+    {
+      "id": "b0322f4778df8572",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-15T15:47:52+00:00",
+      "collectedAt": "2026-12-15T19:36:35.046984+00:00"
+    },
+    {
+      "id": "470c3da240f30e89",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-15T18:00:53+00:00",
+      "collectedAt": "2026-12-15T19:36:35.046954+00:00"
+    },
     {
       "id": "bac947da1c54e4cd",
       "sourceId": "builders",
@@ -8627,11 +9085,11 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-14T14:19:59.565237+00:00",
-      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 1 条",
-      "fetchedCount": 28,
+      "lastCheckedAt": "2026-12-15T19:36:34.707648+00:00",
+      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
+      "fetchedCount": 36,
       "duplicateCount": 0,
-      "olderItemCount": 1
+      "olderItemCount": 0
     },
     {
       "id": "github",
@@ -8640,11 +9098,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 6,
-      "lastCheckedAt": "2026-12-14T14:20:01.067587+00:00",
-      "message": "新增 6 条；跳过历史重复 7 条、上期前旧内容 0 条",
-      "fetchedCount": 13,
-      "duplicateCount": 7,
+      "count": 2,
+      "lastCheckedAt": "2026-12-15T19:36:36.060251+00:00",
+      "message": "新增 2 条；跳过历史重复 9 条、上期前旧内容 0 条",
+      "fetchedCount": 11,
+      "duplicateCount": 9,
       "olderItemCount": 0
     },
     {
@@ -8654,11 +9112,11 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 2,
-      "lastCheckedAt": "2026-12-14T14:19:59.658831+00:00",
-      "message": "新增 2 条；跳过历史重复 5 条、上期前旧内容 0 条",
-      "fetchedCount": 7,
-      "duplicateCount": 5,
+      "count": 4,
+      "lastCheckedAt": "2026-12-15T19:36:34.901942+00:00",
+      "message": "新增 4 条；跳过历史重复 4 条、上期前旧内容 0 条",
+      "fetchedCount": 8,
+      "duplicateCount": 4,
       "olderItemCount": 0
     },
     {
@@ -8667,23 +9125,23 @@
       "kind": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "enabled": true,
-      "status": "empty",
-      "count": 0,
-      "lastCheckedAt": "2026-12-14T14:19:59.873699+00:00",
-      "message": "时间窗口内暂无新内容",
-      "fetchedCount": 0,
+      "status": "ok",
+      "count": 5,
+      "lastCheckedAt": "2026-12-15T19:36:35.063581+00:00",
+      "message": "新增 5 条；跳过历史重复 0 条、上期前旧内容 0 条",
+      "fetchedCount": 5,
       "duplicateCount": 0,
       "olderItemCount": 0
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 20 条，跳过历史重复 12 条、上期前旧内容 1 条",
+    "message": "4/4 个来源完成采集；新增 23 条，跳过历史重复 13 条、上期前旧内容 0 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-14T14:20:01.068618+00:00",
-    "date": "2026-12-14",
-    "newItemCount": 20,
-    "duplicateCount": 12,
-    "olderItemCount": 1
+    "lastAttemptAt": "2026-12-15T19:36:36.061225+00:00",
+    "date": "2026-12-16",
+    "newItemCount": 23,
+    "duplicateCount": 13,
+    "olderItemCount": 0
   }
 }
