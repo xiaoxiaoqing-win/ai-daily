@@ -1,8 +1,192 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T19:36:36.061201+00:00",
+  "updatedAt": "2026-12-17T05:59:40.247561+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-17",
+      "date": "2026-12-17",
+      "createdAt": "2026-12-17T06:00:10.173849+00:00",
+      "collectedAt": "2026-12-17T05:59:39.801818+00:00",
+      "mode": "ai",
+      "itemCount": 28,
+      "sourceCount": 4,
+      "references": [
+        {
+          "id": "S1",
+          "title": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and s",
+          "url": "https://x.com/claudeai/status/2132933995763511721"
+        },
+        {
+          "id": "S2",
+          "title": "Skydive + GPT-6.3 Astra in persistent mode",
+          "url": "https://x.com/thsottiaux/status/2132943121143239029"
+        },
+        {
+          "id": "S3",
+          "title": "Salesforce in Claude is now generally available, with new skills for Marketing, Revenue Cloud, and B2B Commerc",
+          "url": "https://x.com/claudeai/status/2132962348159676551"
+        },
+        {
+          "id": "S4",
+          "title": "🎉 Now rolling out: Gemini Decision 2",
+          "url": "https://x.com/joshwoodward/status/2132967719947633087"
+        },
+        {
+          "id": "S5",
+          "title": "excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXSQDLsWfV ht",
+          "url": "https://x.com/swyx/status/2132969891343090109"
+        },
+        {
+          "id": "S6",
+          "title": "slick. https://t.co/QPFxEKaaGJ",
+          "url": "https://x.com/steipete/status/2132972106111762749"
+        },
+        {
+          "id": "S7",
+          "title": "I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anyt",
+          "url": "https://x.com/petergyang/status/2132996647269605812"
+        },
+        {
+          "id": "S8",
+          "title": "The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G",
+          "url": "https://x.com/trq212/status/2133000468104413515"
+        },
+        {
+          "id": "S9",
+          "title": "I hope this superhero era of movies can end and we can go back to making classics like Gladiator, Last Samurai",
+          "url": "https://x.com/petergyang/status/2133026644139106697"
+        },
+        {
+          "id": "S10",
+          "title": "added ferries, towns, better lighting",
+          "url": "https://x.com/ryolu_/status/2133033327535984686"
+        },
+        {
+          "id": "S11",
+          "title": "Fixed two bugs overnight while holding at <50% rollout, ramping up full speed now, thanks for the patience!",
+          "url": "https://x.com/joshwoodward/status/2133035614996185445"
+        },
+        {
+          "id": "S12",
+          "title": "It’s a pattern 😞 https://t.co/iuTmSIpIOs",
+          "url": "https://x.com/garrytan/status/2133040192802226534"
+        },
+        {
+          "id": "S13",
+          "title": "shanraisshan / claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice"
+        },
+        {
+          "id": "S14",
+          "title": "Zaneris / passenger",
+          "url": "https://github.com/Zaneris/passenger"
+        },
+        {
+          "id": "S15",
+          "title": "jamwithai / production-agentic-rag-course",
+          "url": "https://github.com/jamwithai/production-agentic-rag-course"
+        },
+        {
+          "id": "S16",
+          "title": "vllm-project / vllm-ascend",
+          "url": "https://github.com/vllm-project/vllm-ascend"
+        },
+        {
+          "id": "S17",
+          "title": "aquasecurity / trivy",
+          "url": "https://github.com/aquasecurity/trivy"
+        },
+        {
+          "id": "S18",
+          "title": "gofiber / fiber",
+          "url": "https://github.com/gofiber/fiber"
+        },
+        {
+          "id": "S19",
+          "title": "datasette-secrets 0.3a1",
+          "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
+        },
+        {
+          "id": "S20",
+          "title": "datasette-agent-sandbox 0.1a0",
+          "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+        },
+        {
+          "id": "S21",
+          "title": "datasette-agent-sandbox-sprites 0.1a0",
+          "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+        },
+        {
+          "id": "S22",
+          "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+          "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+        },
+        {
+          "id": "S23",
+          "title": "datasette 1.0a49",
+          "url": "https://simonwillison.net/2026/Dec/16/datasette/"
+        },
+        {
+          "id": "S24",
+          "title": "California Brown Pelican",
+          "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/"
+        },
+        {
+          "id": "S25",
+          "title": "xkcd 3338: Internet Friends",
+          "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/"
+        },
+        {
+          "id": "S26",
+          "title": "Datasette Enrichments (Datasette Advent Day 16)",
+          "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
+        },
+        {
+          "id": "S27",
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release"
+        },
+        {
+          "id": "S28",
+          "title": "Hugging Face Memo Series",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+        }
+      ],
+      "itemIds": [
+        "8620f7a4b4c41220",
+        "2b11c3c7ab955cb2",
+        "3112ac8de9fbbeb7",
+        "7d54905369647037",
+        "98bfabe59ce7b152",
+        "d29132e4e534e884",
+        "980df83fccfd9419",
+        "520086ce501ccdf5",
+        "53531fc9541f8ed6",
+        "f8509cae0b37bf89",
+        "230d5d5e4f10c976",
+        "533f569408c29a64",
+        "beef767476532531",
+        "dba76d4fbbf719f4",
+        "04dd280685a49f89",
+        "4f07eea645524bc8",
+        "2303616314696cdd",
+        "c7faf1fe2db2f94c",
+        "c4885579cb69c9c4",
+        "1cf0eb372d8cb6e0",
+        "a7a8d60a7c5cf62b",
+        "846835537df51a80",
+        "603302508d064f5e",
+        "feec7e60f78de38d",
+        "0c113c9069004a96",
+        "1986f8ffe7740a50",
+        "21f8014500f758da",
+        "b274f631b75044d1"
+      ],
+      "title": "AI 日报：Gemini 决策模型更新，Claude 扩展企业集成",
+      "summary": "本批新增资料涵盖12月15—16日：Gemini Decision 2 开始推送，Salesforce 在 Claude 中正式可用；Datasette Agent 新增沙箱执行与数据增强支持。[S4][S3][S21][S26]",
+      "content": "## 今日重点\n\n### Gemini Decision 2 开始推送，主打多模态判定\n\nJosh Woodward 宣布 Gemini Decision 2 开始推送，可通过 Gemini API 的 `gemini-decision-2` 使用。据其介绍，该模型可在一次处理中对文本、音频和 PDF 进行评判，支持 256K 多模态上下文，中位延迟为 143 毫秒，并位列 Artificial Analysis Decision Index 第一。[S4]\n\n**需要核实的边界：**上述性能与排名均为发布帖所述，本批资料不含独立评测。帖子列出输入价格为 0.10 美元、输出为零，但未注明计费单位，暂不能据此计算实际调用成本。[S4]\n\n### Salesforce 在 Claude 中正式可用\n\nSalesforce 在 Claude 中的集成进入正式可用阶段，面向 Team 和 Enterprise 套餐；除 Sales 外，新增 Marketing、Revenue Cloud 和 B2B Commerce 相关技能。[S3]\n\n消费端方面，受支持地区的 Max 用户现可认领 Claude 用户名和个人主页，用于分享自己制作的 artifacts，并查看其他人的作品。资料未列出具体支持地区。[S1]\n\n## Builder 动态\n\n### Datasette Agent 接入沙箱代码执行\n\n`datasette-agent-sandbox-sprites 0.1a0` 让 Datasette Agent 会话能够在 Fly Sprites 2.0 提供的沙箱中执行代码；配套的 `datasette-agent-sandbox 0.1a0` 是底层抽象，目前仅支撑这一后端。[S20][S21]\n\nSimon Willison 的演示说明了这一集成的用途：导入任意数据，以及执行难以仅用 SQL 表达的数据清理操作。他同时披露 Fly.io 曾赞助其工作，但此次视频未获报酬。[S22]\n\n### 数据增强、权限调试与密钥管理同步更新\n\n- **Agent 辅助配置数据增强：**Datasette Enrichments 最新版本支持由 Agent 建议和配置逐行转换任务，例如地理编码、正则表达式数据提取；来源表述仍是配置后由用户运行，并非全自动执行。[S26]\n- **Datasette 1.0a49：**支持将选定列抽取到另一张表并以外键关联，新增 API explorer，并改进权限检查调试。系统跟踪最近 200 次权限检查，还会标记真正用于控制用户操作的检查，插件可通过 `request_permission_checks()` 获取相关信息。[S23]\n- **datasette-secrets 0.3a1：**修复一个小问题并更新界面；该插件可在 Datasette 内管理 API 密钥等秘密信息，以加密值存入 `internal.db`。[S19]\n\n## 开源趋势\n\n以下是本批新增收录项目，**收录不代表项目当天创建或发布**；这些条目均未提供发布时间。\n\n- **Passenger：面向编码 Agent 的 .NET IDE 接口。**项目描述称其为基于 Avalonia 的开源 C#/.NET IDE，支持 Windows、macOS 和 Linux，包含 Roslyn 编辑器、支持 Hot Reload 的调试器、CPU 与内存分析器、XAML 工具，以及面向编码 Agent 的 MCP server。值得关注的是它将 Agent 接口与传统 IDE 工具放在同一产品中，但资料不足以评价实际成熟度。[S14]\n- **vllm-ascend：昇腾硬件适配。**这是社区维护的 vLLM 华为昇腾硬件插件；本批资料未提供兼容性、性能或部署要求，不能据此判断具体工作负载的适用性。[S16]\n- **claude-code-best-practice：编码实践资料。**项目以“从 vibe coding 到 agentic engineering”为定位；目前只有简短描述，尚不足以概括其具体方法或效果。[S13]\n\n## 值得阅读\n\n### AI 做游戏，先验证玩法而非画面\n\nPeter Yang 建议，在开始 vibe coding 游戏前先明确两件事：让玩家反复参与的核心循环，以及持续游玩的成长反馈。他主张先用原型验证玩法并获取玩家反馈，而不是优先反复优化画面。这是产品设计建议，并非对 AI 游戏质量的系统评测；作者也明确表示未玩过文中提及的两款游戏。[S7]"
+    },
     {
       "id": "daily-2026-12-16",
       "date": "2026-12-16",
@@ -3043,6 +3227,378 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "8620f7a4b4c41220",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and s",
+      "url": "https://x.com/claudeai/status/2132933995763511721",
+      "excerpt": "Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and see what others are building. https://t.co/nDcNC3aH1Q",
+      "author": "Claude",
+      "publishedAt": "2026-12-15T20:21:07.000Z",
+      "collectedAt": "2026-12-17T05:59:39.828252+00:00",
+      "likes": 4946,
+      "handle": "claudeai"
+    },
+    {
+      "id": "2b11c3c7ab955cb2",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Skydive + GPT-6.3 Astra in persistent mode",
+      "url": "https://x.com/thsottiaux/status/2132943121143239029",
+      "excerpt": "Skydive + GPT-6.3 Astra in persistent mode",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-15T20:57:22.000Z",
+      "collectedAt": "2026-12-17T05:59:39.827995+00:00",
+      "likes": 8305,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "3112ac8de9fbbeb7",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Salesforce in Claude is now generally available, with new skills for Marketing, Revenue Cloud, and B2B Commerc",
+      "url": "https://x.com/claudeai/status/2132962348159676551",
+      "excerpt": "Salesforce in Claude is now generally available, with new skills for Marketing, Revenue Cloud, and B2B Commerce alongside Sales.\n\nAvailable on Team and Enterprise plans.  https://t.co/LEt0hkp1kU https://t.co/pqYAq9IwAi",
+      "author": "Claude",
+      "publishedAt": "2026-12-15T22:13:46.000Z",
+      "collectedAt": "2026-12-17T05:59:39.828244+00:00",
+      "likes": 2232,
+      "handle": "claudeai"
+    },
+    {
+      "id": "7d54905369647037",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "🎉 Now rolling out: Gemini Decision 2",
+      "url": "https://x.com/joshwoodward/status/2132967719947633087",
+      "excerpt": "🎉 Now rolling out: Gemini Decision 2\n\nDon’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it in one pass across 256K multimodal context, is now #1 on the Artificial Analysis Decision Index, and charges $0.10 for input and $0 for output. Build with it using the Gemini API, look for gemini-decision-2.\n\nWhat’s new:\n- SOTA decision model\n- much faster (143 ms median)\n- better accuracy",
+      "author": "Josh Woodward",
+      "publishedAt": "2026-12-15T22:35:07.000Z",
+      "collectedAt": "2026-12-17T05:59:39.827972+00:00",
+      "likes": 427,
+      "handle": "joshwoodward"
+    },
+    {
+      "id": "98bfabe59ce7b152",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXSQDLsWfV ht",
+      "url": "https://x.com/swyx/status/2132969891343090109",
+      "excerpt": "excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXSQDLsWfV https://t.co/WWKJT1rIR1",
+      "author": "Swyx",
+      "publishedAt": "2026-12-15T22:43:45.000Z",
+      "collectedAt": "2026-12-17T05:59:39.827916+00:00",
+      "likes": 56,
+      "handle": "swyx"
+    },
+    {
+      "id": "d29132e4e534e884",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "slick. https://t.co/QPFxEKaaGJ",
+      "url": "https://x.com/steipete/status/2132972106111762749",
+      "excerpt": "slick. https://t.co/QPFxEKaaGJ",
+      "author": "Peter Steinberger",
+      "publishedAt": "2026-12-15T22:52:33.000Z",
+      "collectedAt": "2026-12-17T05:59:39.828203+00:00",
+      "likes": 489,
+      "handle": "steipete"
+    },
+    {
+      "id": "980df83fccfd9419",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anyt",
+      "url": "https://x.com/petergyang/status/2132996647269605812",
+      "excerpt": "I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anything you need to think about:\n\n1. Core loop: What is the central gameplay loop that makes the game fun? For example, in an RPG, it's explore -> fight -> upgrade. Without a fun core loop, you don't have a game.\n\n2. Progression: As players keep going through your core loop, how can they feel a sense of progression? In a RPG, that could be earning XP/coins, unlocking a skill tree, getting more levels, etc. Without progression, your game will be boring as hell no matter how good the graphics are.\n\nIf you're vibe coding a game you shouldn't run some loop to make the graphics as good as they can be (while the game is as boring as it can be), you should focus on nailing the above with some prototype first and getting it into the hands of players for feedback.\n\nI haven't played either xQc or poteto's games but 99% of the AI game slop I see on here don't have either of the above and are just optimized for graphics and engagement on X.",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-16T00:30:04.000Z",
+      "collectedAt": "2026-12-17T05:59:39.828025+00:00",
+      "likes": 295,
+      "handle": "petergyang"
+    },
+    {
+      "id": "520086ce501ccdf5",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G",
+      "url": "https://x.com/trq212/status/2133000468104413515",
+      "excerpt": "The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G",
+      "author": "Thariq",
+      "publishedAt": "2026-12-16T00:45:15.000Z",
+      "collectedAt": "2026-12-17T05:59:39.828034+00:00",
+      "likes": 3756,
+      "handle": "trq212"
+    },
+    {
+      "id": "53531fc9541f8ed6",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I hope this superhero era of movies can end and we can go back to making classics like Gladiator, Last Samurai",
+      "url": "https://x.com/petergyang/status/2133026644139106697",
+      "excerpt": "I hope this superhero era of movies can end and we can go back to making classics like Gladiator, Last Samurai, Tombstone and the like.\n\nSuperhero AI CGI slop fest gets real old real fast - last good superhero movie I watched was Logan. https://t.co/0N9FmJK99L",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-16T02:29:16.000Z",
+      "collectedAt": "2026-12-17T05:59:39.828015+00:00",
+      "likes": 163,
+      "handle": "petergyang"
+    },
+    {
+      "id": "f8509cae0b37bf89",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "added ferries, towns, better lighting",
+      "url": "https://x.com/ryolu_/status/2133033327535984686",
+      "excerpt": "added ferries, towns, better lighting\nalso as a mac screensaver\n\ndownload here: https://t.co/8utjl19Zi0 https://t.co/bMoyvVCtJK https://t.co/gF8nbuUwTI",
+      "author": "Ryo Lu",
+      "publishedAt": "2026-12-16T02:55:49.000Z",
+      "collectedAt": "2026-12-17T05:59:39.828090+00:00",
+      "likes": 161,
+      "handle": "ryolu_"
+    },
+    {
+      "id": "230d5d5e4f10c976",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Fixed two bugs overnight while holding at <50% rollout, ramping up full speed now, thanks for the patience!",
+      "url": "https://x.com/joshwoodward/status/2133035614996185445",
+      "excerpt": "Fixed two bugs overnight while holding at <50% rollout, ramping up full speed now, thanks for the patience! https://t.co/6p6wAOOOOA https://t.co/IG3owFBj08",
+      "author": "Josh Woodward",
+      "publishedAt": "2026-12-16T03:04:55.000Z",
+      "collectedAt": "2026-12-17T05:59:39.827955+00:00",
+      "likes": 336,
+      "handle": "joshwoodward"
+    },
+    {
+      "id": "533f569408c29a64",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "It’s a pattern 😞 https://t.co/iuTmSIpIOs",
+      "url": "https://x.com/garrytan/status/2133040192802226534",
+      "excerpt": "It’s a pattern 😞 https://t.co/iuTmSIpIOs",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-16T03:23:06.000Z",
+      "collectedAt": "2026-12-17T05:59:39.828106+00:00",
+      "likes": 101,
+      "handle": "garrytan"
+    },
+    {
+      "id": "beef767476532531",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "shanraisshan / claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "excerpt": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-17T05:59:40.039786+00:00",
+      "language": "HTML",
+      "stars": "71,600"
+    },
+    {
+      "id": "dba76d4fbbf719f4",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "Zaneris / passenger",
+      "url": "https://github.com/Zaneris/passenger",
+      "excerpt": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-17T05:59:40.040551+00:00",
+      "language": "C#",
+      "stars": "1,962"
+    },
+    {
+      "id": "04dd280685a49f89",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "jamwithai / production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "excerpt": "暂无项目描述",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-17T05:59:40.041016+00:00",
+      "language": "Python",
+      "stars": "11,021"
+    },
+    {
+      "id": "4f07eea645524bc8",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "vllm-project / vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "excerpt": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-17T05:59:40.041301+00:00",
+      "language": "Python",
+      "stars": "3,410"
+    },
+    {
+      "id": "2303616314696cdd",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "aquasecurity / trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "excerpt": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-17T05:59:40.041529+00:00",
+      "language": "Go",
+      "stars": "40,574"
+    },
+    {
+      "id": "c7faf1fe2db2f94c",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "gofiber / fiber",
+      "url": "https://github.com/gofiber/fiber",
+      "excerpt": "⚡️ Express inspired web framework written in Go",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-17T05:59:40.041799+00:00",
+      "language": "Go",
+      "stars": "40,766"
+    },
+    {
+      "id": "c4885579cb69c9c4",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "datasette-secrets 0.3a1",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "excerpt": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-15T22:27:05+00:00",
+      "collectedAt": "2026-12-17T05:59:40.136825+00:00"
+    },
+    {
+      "id": "1cf0eb372d8cb6e0",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "excerpt": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-15T22:50:58+00:00",
+      "collectedAt": "2026-12-17T05:59:40.136564+00:00"
+    },
+    {
+      "id": "a7a8d60a7c5cf62b",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "excerpt": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-15T22:58:14+00:00",
+      "collectedAt": "2026-12-17T05:59:40.136313+00:00"
+    },
+    {
+      "id": "846835537df51a80",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "excerpt": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations that can't be expressed using just SQL queries. Today's video is a demo of the brand new datasette-agent-sandbox-sprites plugin, the first backend for my planned general datasette-agent-sandbox abstraction. Disclaimer: Fly.io have sponsored my work in the past, but I am independently excited about Sprites and have not been compensated for this video. I don't do sponsored content. Tags: sandboxing , datasette , fly , datasette-agent",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-15T23:54:07+00:00",
+      "collectedAt": "2026-12-17T05:59:40.135970+00:00"
+    },
+    {
+      "id": "603302508d064f5e",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "excerpt": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission checks. Datasette tracks the 200 most recent permission checks that were performed, so users with the permissions-debug permission can debug permissions policies. This interface was pretty noisy, since a page might run dozens of permission checks just for things like seeing if the user should have a visible \"edit\" button or not. Datasette core now marks permission checks as \"used\" when they gate a real action that the user has performed - like updating or deleting a row. Plugins can then use the new request_permission_checks() hook to take custom actions against the list of checks used during a request. Tags: datasette , annotated-release-notes",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-16T05:30:37+00:00",
+      "collectedAt": "2026-12-17T05:59:40.135491+00:00"
+    },
+    {
+      "id": "feec7e60f78de38d",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "California Brown Pelican",
+      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "excerpt": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds . They have a large number of pelican patients right now, and would appreciate your financial support . Tags: wildlife",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-16T16:35:00+00:00",
+      "collectedAt": "2026-12-17T05:59:40.135057+00:00"
+    },
+    {
+      "id": "0c113c9069004a96",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "excerpt": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-16T22:17:40+00:00",
+      "collectedAt": "2026-12-17T05:59:40.134647+00:00"
+    },
+    {
+      "id": "1986f8ffe7740a50",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "excerpt": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-agent",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-16T23:54:15+00:00",
+      "collectedAt": "2026-12-17T05:59:40.128724+00:00"
+    },
+    {
+      "id": "21f8014500f758da",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-16T00:00:00+00:00",
+      "collectedAt": "2026-12-17T05:59:40.234482+00:00"
+    },
+    {
+      "id": "b274f631b75044d1",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-16T12:20:44+00:00",
+      "collectedAt": "2026-12-17T05:59:40.234458+00:00"
+    },
     {
       "id": "ff777842d2e4f592",
       "sourceId": "builders",
@@ -9085,11 +9641,11 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-15T19:36:34.707648+00:00",
-      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
-      "fetchedCount": 36,
+      "lastCheckedAt": "2026-12-17T05:59:39.828297+00:00",
+      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 11 条",
+      "fetchedCount": 30,
       "duplicateCount": 0,
-      "olderItemCount": 0
+      "olderItemCount": 11
     },
     {
       "id": "github",
@@ -9098,11 +9654,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 2,
-      "lastCheckedAt": "2026-12-15T19:36:36.060251+00:00",
-      "message": "新增 2 条；跳过历史重复 9 条、上期前旧内容 0 条",
-      "fetchedCount": 11,
-      "duplicateCount": 9,
+      "count": 6,
+      "lastCheckedAt": "2026-12-17T05:59:40.041811+00:00",
+      "message": "新增 6 条；跳过历史重复 6 条、上期前旧内容 0 条",
+      "fetchedCount": 12,
+      "duplicateCount": 6,
       "olderItemCount": 0
     },
     {
@@ -9112,10 +9668,10 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 4,
-      "lastCheckedAt": "2026-12-15T19:36:34.901942+00:00",
-      "message": "新增 4 条；跳过历史重复 4 条、上期前旧内容 0 条",
-      "fetchedCount": 8,
+      "count": 8,
+      "lastCheckedAt": "2026-12-17T05:59:40.190521+00:00",
+      "message": "新增 8 条；跳过历史重复 4 条、上期前旧内容 0 条",
+      "fetchedCount": 12,
       "duplicateCount": 4,
       "olderItemCount": 0
     },
@@ -9126,22 +9682,22 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "enabled": true,
       "status": "ok",
-      "count": 5,
-      "lastCheckedAt": "2026-12-15T19:36:35.063581+00:00",
-      "message": "新增 5 条；跳过历史重复 0 条、上期前旧内容 0 条",
-      "fetchedCount": 5,
-      "duplicateCount": 0,
+      "count": 2,
+      "lastCheckedAt": "2026-12-17T05:59:40.246674+00:00",
+      "message": "新增 2 条；跳过历史重复 5 条、上期前旧内容 0 条",
+      "fetchedCount": 7,
+      "duplicateCount": 5,
       "olderItemCount": 0
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 23 条，跳过历史重复 13 条、上期前旧内容 0 条",
+    "message": "4/4 个来源完成采集；新增 28 条，跳过历史重复 15 条、上期前旧内容 11 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-15T19:36:36.061225+00:00",
-    "date": "2026-12-16",
-    "newItemCount": 23,
-    "duplicateCount": 13,
-    "olderItemCount": 0
+    "lastAttemptAt": "2026-12-17T05:59:40.247579+00:00",
+    "date": "2026-12-17",
+    "newItemCount": 28,
+    "duplicateCount": 15,
+    "olderItemCount": 11
   }
 }
