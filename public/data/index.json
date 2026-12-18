@@ -1,8 +1,72 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T05:59:40.247561+00:00",
+  "updatedAt": "2026-12-18T05:30:15.795125+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-18",
+      "date": "2026-12-18",
+      "createdAt": "2026-12-18T05:30:43.512502+00:00",
+      "collectedAt": "2026-12-18T05:30:15.040355+00:00",
+      "mode": "ai",
+      "itemCount": 8,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "google-gemini / gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        },
+        {
+          "id": "S2",
+          "title": "commaai / openpilot",
+          "url": "https://github.com/commaai/openpilot"
+        },
+        {
+          "id": "S3",
+          "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+          "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
+        },
+        {
+          "id": "S4",
+          "title": "UK mountains in the Grand Canyon",
+          "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
+        },
+        {
+          "id": "S5",
+          "title": "Quoting Gilad Edelman",
+          "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
+        },
+        {
+          "id": "S6",
+          "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+        },
+        {
+          "id": "S7",
+          "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+        },
+        {
+          "id": "S8",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+        }
+      ],
+      "itemIds": [
+        "ba2f65fec6168e7a",
+        "005bd9f29aff8832",
+        "11f9faa2f1c43a76",
+        "872a8b929c87769b",
+        "3ca93efdfa3c5790",
+        "ee706ac258555a12",
+        "26040c66e29ca444",
+        "bfb1dfb3f52ab1a9"
+      ],
+      "title": "AI 日报｜协作文档工具、Gemini Skills 与多模态推理线索",
+      "summary": "本次新增关注 Datasette 协作文档插件、AI 辅助地理可视化案例与 Gemini Skills；另有三篇技术文章仅提供标题，暂不能判断具体实现与效果。",
+      "content": "## Builder 动态\n\n### Datasette Paper：把数据查询嵌入协作文档\n12 月 17 日的介绍展示了 Alex Garcia 开发的 Datasette Paper 插件：支持多人同时编辑 Markdown，将筛选后的表格 URL 粘贴进文档即可嵌入表格，也能通过斜杠命令加入自定义 SQL 查询。演示还展示了自定义嵌入插件，用 Leaflet 呈现地震数据表中某一行对应的地图视图。[S3]\n\n**值得关注的是文档与数据交互的结合**：从展示功能看，它不只是协作文本编辑器，也能作为组织查询结果与可视化组件的载体；资料未提供部署要求或生产使用表现。[S3]\n\n### AI 辅助地理可视化：把英国山地“放进”大峡谷\nSimon Willison 在 12 月 17 日的文章中自述，借助 GPT-6.3 Astra 和大量提示，制作了探索布雷肯比肯斯山地能否装进大峡谷的工具，给出的结果是“倒过来可以”。这是一则具体的 AI 辅助工具制作案例，但现有摘录没有说明数据来源、实现细节或几何验证方法，不能将其视为严格测量结论。[S4]\n\n## 开源趋势\n\n- **google-gemini/gemini-skills**：仓库描述为面向 Gemini API、SDK，以及模型与智能体交互的 Skills。现有资料没有提供技能清单、使用示例或版本信息，适合作为后续查看的开发资源入口。[S1]\n- **commaai/openpilot**：仓库将自身定位为机器人操作系统，并称当前可升级 300 多款受支持车型的驾驶辅助系统。该描述不等于完全自动驾驶能力，也未提供本次新增版本或功能变更。[S2]\n\n上述仓库均未提供发布时间；本次收录不代表项目今日创建或发布。[S1][S2]\n\n## 值得阅读\n\n### AI 写作争议中的文学筛选与读者信任\n12 月 18 日收录的 Gilad Edelman 引文认为，AI 生成文学内容可能挤压坚持自行写作的作者获得关注的机会，并损害读者对期刊、出版社及文学机构筛选能力的信任。这是一项价值判断与风险论述，而非摘录已经证实的行业影响；其关注点在于把关机制的公信力，而不只是文本是否流畅。[S5]\n\n## 技术观察：三条待补充正文的线索\n\n以下新增文章只提供标题，不能据此判断性能、实现方式或发布范围：\n\n- **Granite Switch 4.1.2**：12 月 17 日文章标题聚焦用 Granite Switch 增强前沿模型；具体机制与收益未知。[S6]\n- **Molmo 3 与 vLLM**：12 月 17 日文章标题涉及向 vLLM 添加分割与无需文本的指点能力；接口、支持范围和效果尚无正文证据。[S7]\n- **阿拉伯语 ASR 与提示语言**：12 月 18 日文章标题讨论 NVIDIA Nemotron 3.5 Transcribe 中提示语言的重要性；未提供实验设置，不能判断哪种提示语言更优或差异多大。[S8]"
+    },
     {
       "id": "daily-2026-12-17",
       "date": "2026-12-17",
@@ -3227,6 +3291,106 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "ba2f65fec6168e7a",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "google-gemini / gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "excerpt": "Skills for the Gemini API, SDK and model/agent interactions",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-18T05:30:15.532158+00:00",
+      "language": "Python",
+      "stars": "6,139"
+    },
+    {
+      "id": "005bd9f29aff8832",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "commaai / openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "excerpt": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-18T05:30:15.533301+00:00",
+      "language": "Python",
+      "stars": "65,476"
+    },
+    {
+      "id": "11f9faa2f1c43a76",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "excerpt": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries. The video ends by showing a custom embed plugin that adds a custom Leaflet-powered view of a row stored in the earthquakes table: Tags: youtube , markdown , datasette , alex-garcia",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-17T21:14:21+00:00",
+      "collectedAt": "2026-12-18T05:30:15.747938+00:00"
+    },
+    {
+      "id": "872a8b929c87769b",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "excerpt": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags: gpt , vibe-coding , tools , geospatial , ai , llms , generative-ai",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-17T22:32:19+00:00",
+      "collectedAt": "2026-12-18T05:30:15.746934+00:00"
+    },
+    {
+      "id": "3ca93efdfa3c5790",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "excerpt": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers’ trust, once undermined, will not be so easily regained. — Gilad Edelman , The Literary Industry Is Destroying Its Own Credibility Tags: ai-ethics , ai , llms , writing , ai-misuse , generative-ai",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-18T00:27:27+00:00",
+      "collectedAt": "2026-12-18T05:30:15.746235+00:00"
+    },
+    {
+      "id": "ee706ac258555a12",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-17T17:52:43+00:00",
+      "collectedAt": "2026-12-18T05:30:15.665176+00:00"
+    },
+    {
+      "id": "26040c66e29ca444",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-17T19:24:18+00:00",
+      "collectedAt": "2026-12-18T05:30:15.665153+00:00"
+    },
+    {
+      "id": "bfb1dfb3f52ab1a9",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-18T05:00:13+00:00",
+      "collectedAt": "2026-12-18T05:30:15.665119+00:00"
+    },
     {
       "id": "8620f7a4b4c41220",
       "sourceId": "builders",
@@ -9639,13 +9803,13 @@
       "kind": "builders",
       "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json",
       "enabled": true,
-      "status": "ok",
-      "count": 12,
-      "lastCheckedAt": "2026-12-17T05:59:39.828297+00:00",
-      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 11 条",
-      "fetchedCount": 30,
+      "status": "empty",
+      "count": 0,
+      "lastCheckedAt": "2026-12-18T05:30:15.187583+00:00",
+      "message": "新增 0 条；跳过历史重复 0 条、上期前旧内容 31 条",
+      "fetchedCount": 31,
       "duplicateCount": 0,
-      "olderItemCount": 11
+      "olderItemCount": 31
     },
     {
       "id": "github",
@@ -9654,11 +9818,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 6,
-      "lastCheckedAt": "2026-12-17T05:59:40.041811+00:00",
-      "message": "新增 6 条；跳过历史重复 6 条、上期前旧内容 0 条",
-      "fetchedCount": 12,
-      "duplicateCount": 6,
+      "count": 2,
+      "lastCheckedAt": "2026-12-18T05:30:15.534690+00:00",
+      "message": "新增 2 条；跳过历史重复 9 条、上期前旧内容 0 条",
+      "fetchedCount": 11,
+      "duplicateCount": 9,
       "olderItemCount": 0
     },
     {
@@ -9668,12 +9832,12 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 8,
-      "lastCheckedAt": "2026-12-17T05:59:40.190521+00:00",
-      "message": "新增 8 条；跳过历史重复 4 条、上期前旧内容 0 条",
-      "fetchedCount": 12,
-      "duplicateCount": 4,
-      "olderItemCount": 0
+      "count": 3,
+      "lastCheckedAt": "2026-12-18T05:30:15.794290+00:00",
+      "message": "新增 3 条；跳过历史重复 9 条、上期前旧内容 2 条",
+      "fetchedCount": 14,
+      "duplicateCount": 9,
+      "olderItemCount": 2
     },
     {
       "id": "huggingface",
@@ -9682,22 +9846,22 @@
       "url": "https://huggingface.co/blog/feed.xml",
       "enabled": true,
       "status": "ok",
-      "count": 2,
-      "lastCheckedAt": "2026-12-17T05:59:40.246674+00:00",
-      "message": "新增 2 条；跳过历史重复 5 条、上期前旧内容 0 条",
-      "fetchedCount": 7,
-      "duplicateCount": 5,
-      "olderItemCount": 0
+      "count": 3,
+      "lastCheckedAt": "2026-12-18T05:30:15.683708+00:00",
+      "message": "新增 3 条；跳过历史重复 4 条、上期前旧内容 2 条",
+      "fetchedCount": 9,
+      "duplicateCount": 4,
+      "olderItemCount": 2
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 28 条，跳过历史重复 15 条、上期前旧内容 11 条",
+    "message": "4/4 个来源完成采集；新增 8 条，跳过历史重复 22 条、上期前旧内容 35 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-17T05:59:40.247579+00:00",
-    "date": "2026-12-17",
-    "newItemCount": 28,
-    "duplicateCount": 15,
-    "olderItemCount": 11
+    "lastAttemptAt": "2026-12-18T05:30:15.795151+00:00",
+    "date": "2026-12-18",
+    "newItemCount": 8,
+    "duplicateCount": 22,
+    "olderItemCount": 35
   }
 }
