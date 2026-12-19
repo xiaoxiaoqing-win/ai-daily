@@ -1,8 +1,102 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T05:30:15.795125+00:00",
+  "updatedAt": "2026-12-19T05:21:47.751803+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-19",
+      "date": "2026-12-19",
+      "createdAt": "2026-12-19T05:22:12.272266+00:00",
+      "collectedAt": "2026-12-19T05:21:46.327128+00:00",
+      "mode": "ai",
+      "itemCount": 13,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "Be careful going to this place with kids you might never come out https://t.co/fpAZK147Nw",
+          "url": "https://x.com/petergyang/status/2133804736579309799"
+        },
+        {
+          "id": "S2",
+          "title": "Leonxlnx / cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        },
+        {
+          "id": "S3",
+          "title": "php / php-src",
+          "url": "https://github.com/php/php-src"
+        },
+        {
+          "id": "S4",
+          "title": "unitycatalog / unitycatalog",
+          "url": "https://github.com/unitycatalog/unitycatalog"
+        },
+        {
+          "id": "S5",
+          "title": "fastrepl / anarlog",
+          "url": "https://github.com/fastrepl/anarlog"
+        },
+        {
+          "id": "S6",
+          "title": "NVIDIA / physicsnemo",
+          "url": "https://github.com/NVIDIA/physicsnemo"
+        },
+        {
+          "id": "S7",
+          "title": "llm-openai-via-codex 0.1a1",
+          "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+        },
+        {
+          "id": "S8",
+          "title": "Quoting Hang Xu",
+          "url": "https://simonwillison.net/2026/Dec/18/hang-xu/"
+        },
+        {
+          "id": "S9",
+          "title": "datasette-unsafe-root-for-all 0.1a0",
+          "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
+        },
+        {
+          "id": "S10",
+          "title": "ijson-pyodide 3.6.0.post1",
+          "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+        },
+        {
+          "id": "S11",
+          "title": "datasette-open-data-search 0.1a0",
+          "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"
+        },
+        {
+          "id": "S12",
+          "title": "datasette-import-from-url 0.1a1",
+          "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
+        },
+        {
+          "id": "S13",
+          "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+          "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+        }
+      ],
+      "itemIds": [
+        "5ad95431c778a453",
+        "a6956d85716c0f69",
+        "b629c133b14fadb9",
+        "5dfcf1ed7e2b0eab",
+        "affe04fa3a4717f7",
+        "0db5fdc0d09905b1",
+        "8b3ab1cf59458ed8",
+        "0a47a8499f4a4b0c",
+        "c8b759bbf9024fbb",
+        "7d7402a027ce7cb3",
+        "59056a2989d41c4a",
+        "25836cce9a584c55",
+        "29cedc996d6b2041"
+      ],
+      "title": "AI 日报：Codex 会话接入 LLM，本地会议笔记与代码动效工具",
+      "summary": "LLM 插件更新支持复用 Codex/ChatGPT 会话；新增开源条目涉及本地 AI 会议笔记、代码驱动动效与物理 AI；设计讨论聚焦为 AI 生成的功能做减法。[S7][S5][S2][S6][S8]",
+      "content": "## 今日重点\n\n### LLM 插件更新：复用 Codex/ChatGPT 会话\n\n12 月 18 日，Simon Willison 发布 **llm-openai-via-codex 0.1a1**，修复了与新版 LLM 的兼容性。作者称，该插件使用现有 OpenAI Codex/ChatGPT 会话访问模型，费用计入已有订阅。提供的资料未说明可用模型范围、订阅限制或具体额度，不能据此理解为无限调用。[S7]\n\n## Builder 动态\n\n### Datasette 补齐开放数据搜索与导入流程\n\n12 月 18 日介绍的两个插件组成了一条数据获取链路：**datasette-open-data-search** 搜索 Socrata 政府开放数据门户，找到数据 URL 后预填导入表单；**datasette-import-from-url** 提供界面，将 URL 指向的 CSV、TSV、JSON 数据导入表中。两者可直接在浏览器内的 Datasette Lite 中试用。这是数据工具链更新，而非 AI 模型发布。[S13]\n\n同日发布的 **ijson-pyodide 3.6.0.post1**，为 Python 流式 JSON 解析库 ijson 提供临时的 WebAssembly/Pyodide wheel。作者指出，这是为弥补上游尚未提供相应构建的缺口，也反映了 Datasette Lite 插件运行时对依赖兼容性的需求。[S10]\n\n## 开源观察\n\n以下为本次新增收录的项目；资料均未提供发布时间，**不代表项目当天创建或发布**，也不足以判断增长速度或社区热度。[S2][S4][S5][S6]\n\n- **cinetic：代码驱动宣传片与动效。** 项目定位是由编码智能体指导，通过代码制作电影感产品宣传片和动态图形；现有简介未展示具体工作流或输出质量。[S2]\n- **anarlog：本地优先的 AI 会议记事本。** 项目强调无需会议机器人、本地 SQLite、自带密钥（BYOK），并以 Rust/GPUI 原生实现作为 Granola 的替代方案。其隐私定位不等于所有模型处理均在本地，简介未交代推理与数据传输细节。[S5]\n- **Unity Catalog：数据与 AI 的开放多模态目录。** 本次资料仅提供项目定位，没有新增版本或功能说明。[S4]\n- **PhysicsNeMo：物理 AI 框架。** NVIDIA 将其定位为支持物理 AI 模型研究、实现、训练和部署的开源框架；本次资料未包含具体模型或性能结果。[S6]\n\n## 值得阅读\n\n### AI 生成越多，设计是否越需要做减法？\n\nSimon Willison 转引 Hang Xu 的观点：不同于从简单 MVP 逐步扩展，AI 设计工具可能先生成宽泛、复杂的产品，要求设计师主动缩减；设计决策因而从“增加什么”转向“删除什么”。这是对工作方式的观察，不是已获验证的普遍规律。[S8]\n\n对使用编码智能体的团队，一个可借鉴的编辑性建议是：把功能删减、范围约束和复杂度审查列入验收环节，而不只评估生成速度。该建议由上述观点推导，并非来源提供的实验结论。[S8]"
+    },
     {
       "id": "daily-2026-12-18",
       "date": "2026-12-18",
@@ -3291,6 +3385,174 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "5ad95431c778a453",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Be careful going to this place with kids you might never come out https://t.co/fpAZK147Nw",
+      "url": "https://x.com/petergyang/status/2133804736579309799",
+      "excerpt": "Be careful going to this place with kids you might never come out https://t.co/fpAZK147Nw",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-18T06:01:08.000Z",
+      "collectedAt": "2026-12-19T05:21:46.438980+00:00",
+      "likes": 2,
+      "handle": "petergyang"
+    },
+    {
+      "id": "a6956d85716c0f69",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "Leonxlnx / cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "excerpt": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-19T05:21:47.748087+00:00",
+      "language": "TypeScript",
+      "stars": "4,233"
+    },
+    {
+      "id": "b629c133b14fadb9",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "php / php-src",
+      "url": "https://github.com/php/php-src",
+      "excerpt": "The PHP Interpreter",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-19T05:21:47.748650+00:00",
+      "language": "C",
+      "stars": "42,004"
+    },
+    {
+      "id": "5dfcf1ed7e2b0eab",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "unitycatalog / unitycatalog",
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "excerpt": "Open, Multi-modal Catalog for Data & AI",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-19T05:21:47.750040+00:00",
+      "language": "Java",
+      "stars": "4,090"
+    },
+    {
+      "id": "affe04fa3a4717f7",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "fastrepl / anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "excerpt": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-19T05:21:47.750353+00:00",
+      "language": "Rust",
+      "stars": "10,661"
+    },
+    {
+      "id": "0db5fdc0d09905b1",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "NVIDIA / physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "excerpt": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-19T05:21:47.751181+00:00",
+      "language": "Python",
+      "stars": "3,868"
+    },
+    {
+      "id": "8b3ab1cf59458ed8",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "excerpt": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-18T07:10:13+00:00",
+      "collectedAt": "2026-12-19T05:21:46.510744+00:00"
+    },
+    {
+      "id": "0a47a8499f4a4b0c",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "excerpt": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. — Hang Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-18T08:03:51+00:00",
+      "collectedAt": "2026-12-19T05:21:46.510423+00:00"
+    },
+    {
+      "id": "c8b759bbf9024fbb",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "excerpt": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette , uv",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-18T15:33:37+00:00",
+      "collectedAt": "2026-12-19T05:21:46.489248+00:00"
+    },
+    {
+      "id": "7d7402a027ce7cb3",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "excerpt": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [\n \"ijson; sys_platform != 'emscripten'\",\n \"ijson-pyodide; sys_platform == 'emscripten'\",\n] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-18T17:30:39+00:00",
+      "collectedAt": "2026-12-19T05:21:46.488671+00:00"
+    },
+    {
+      "id": "59056a2989d41c4a",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "excerpt": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-18T19:54:46+00:00",
+      "collectedAt": "2026-12-19T05:21:46.488170+00:00"
+    },
+    {
+      "id": "25836cce9a584c55",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "excerpt": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-18T19:58:31+00:00",
+      "collectedAt": "2026-12-19T05:21:46.487921+00:00"
+    },
+    {
+      "id": "29cedc996d6b2041",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "excerpt": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-18T21:31:00+00:00",
+      "collectedAt": "2026-12-19T05:21:46.487490+00:00"
+    },
     {
       "id": "ba2f65fec6168e7a",
       "sourceId": "github",
@@ -9803,13 +10065,13 @@
       "kind": "builders",
       "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json",
       "enabled": true,
-      "status": "empty",
-      "count": 0,
-      "lastCheckedAt": "2026-12-18T05:30:15.187583+00:00",
-      "message": "新增 0 条；跳过历史重复 0 条、上期前旧内容 31 条",
-      "fetchedCount": 31,
+      "status": "ok",
+      "count": 1,
+      "lastCheckedAt": "2026-12-19T05:21:46.439347+00:00",
+      "message": "新增 1 条；跳过历史重复 0 条、上期前旧内容 37 条",
+      "fetchedCount": 38,
       "duplicateCount": 0,
-      "olderItemCount": 31
+      "olderItemCount": 37
     },
     {
       "id": "github",
@@ -9818,11 +10080,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 2,
-      "lastCheckedAt": "2026-12-18T05:30:15.534690+00:00",
-      "message": "新增 2 条；跳过历史重复 9 条、上期前旧内容 0 条",
-      "fetchedCount": 11,
-      "duplicateCount": 9,
+      "count": 5,
+      "lastCheckedAt": "2026-12-19T05:21:47.751192+00:00",
+      "message": "新增 5 条；跳过历史重复 8 条、上期前旧内容 0 条",
+      "fetchedCount": 13,
+      "duplicateCount": 8,
       "olderItemCount": 0
     },
     {
@@ -9832,11 +10094,11 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 3,
-      "lastCheckedAt": "2026-12-18T05:30:15.794290+00:00",
-      "message": "新增 3 条；跳过历史重复 9 条、上期前旧内容 2 条",
-      "fetchedCount": 14,
-      "duplicateCount": 9,
+      "count": 7,
+      "lastCheckedAt": "2026-12-19T05:21:46.541494+00:00",
+      "message": "新增 7 条；跳过历史重复 7 条、上期前旧内容 2 条",
+      "fetchedCount": 16,
+      "duplicateCount": 7,
       "olderItemCount": 2
     },
     {
@@ -9845,23 +10107,23 @@
       "kind": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "enabled": true,
-      "status": "ok",
-      "count": 3,
-      "lastCheckedAt": "2026-12-18T05:30:15.683708+00:00",
-      "message": "新增 3 条；跳过历史重复 4 条、上期前旧内容 2 条",
-      "fetchedCount": 9,
+      "status": "empty",
+      "count": 0,
+      "lastCheckedAt": "2026-12-19T05:21:46.525556+00:00",
+      "message": "新增 0 条；跳过历史重复 4 条、上期前旧内容 3 条",
+      "fetchedCount": 7,
       "duplicateCount": 4,
-      "olderItemCount": 2
+      "olderItemCount": 3
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 8 条，跳过历史重复 22 条、上期前旧内容 35 条",
+    "message": "4/4 个来源完成采集；新增 13 条，跳过历史重复 19 条、上期前旧内容 42 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-18T05:30:15.795151+00:00",
-    "date": "2026-12-18",
-    "newItemCount": 8,
-    "duplicateCount": 22,
-    "olderItemCount": 35
+    "lastAttemptAt": "2026-12-19T05:21:47.751819+00:00",
+    "date": "2026-12-19",
+    "newItemCount": 13,
+    "duplicateCount": 19,
+    "olderItemCount": 42
   }
 }
