@@ -1,8 +1,108 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T05:21:47.751803+00:00",
+  "updatedAt": "2026-12-20T05:11:33.650918+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-20",
+      "date": "2026-12-20",
+      "createdAt": "2026-12-20T05:11:55.382333+00:00",
+      "collectedAt": "2026-12-20T05:11:33.302811+00:00",
+      "mode": "ai",
+      "itemCount": 14,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "still my #1 KPI of all time https://t.co/t2zwZe0Xvz",
+          "url": "https://x.com/swyx/status/2134158944625111167"
+        },
+        {
+          "id": "S2",
+          "title": "Microsoft Windows https://t.co/lswlEP6ypm",
+          "url": "https://x.com/thsottiaux/status/2134161957360218387"
+        },
+        {
+          "id": "S3",
+          "title": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+          "url": "https://x.com/thsottiaux/status/2134162240869916889"
+        },
+        {
+          "id": "S4",
+          "title": "We’ve democratized schitzoanalysis. https://t.co/AkhpMXQMUd",
+          "url": "https://x.com/amasad/status/2134167242871042178"
+        },
+        {
+          "id": "S5",
+          "title": "google / GNM",
+          "url": "https://github.com/google/GNM"
+        },
+        {
+          "id": "S6",
+          "title": "sickn33 / agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills"
+        },
+        {
+          "id": "S7",
+          "title": "HiveForensics-AI / knolo-core",
+          "url": "https://github.com/HiveForensics-AI/knolo-core"
+        },
+        {
+          "id": "S8",
+          "title": "antirez / ds4",
+          "url": "https://github.com/antirez/ds4"
+        },
+        {
+          "id": "S9",
+          "title": "0x4m4 / hexstrike-ai",
+          "url": "https://github.com/0x4m4/hexstrike-ai"
+        },
+        {
+          "id": "S10",
+          "title": "seemoo-lab / openhaystack",
+          "url": "https://github.com/seemoo-lab/openhaystack"
+        },
+        {
+          "id": "S11",
+          "title": "immich-app / immich",
+          "url": "https://github.com/immich-app/immich"
+        },
+        {
+          "id": "S12",
+          "title": "HKUDS / Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading"
+        },
+        {
+          "id": "S13",
+          "title": "Quoting Maciej Cegłowski",
+          "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+        },
+        {
+          "id": "S14",
+          "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+        }
+      ],
+      "itemIds": [
+        "1710ef03dd393d32",
+        "792686a09346bae9",
+        "961644e36793bb55",
+        "d97e2a0345674d5e",
+        "452fe1df5748e421",
+        "e8a7d399fdede511",
+        "b56bf87c5df2edf9",
+        "3eacb4655aba2497",
+        "0159e9e3e498433b",
+        "3bcfdb2e7c940ecf",
+        "bfefa0db462ca5c0",
+        "1b56cc9447a6475c",
+        "8033923ccfbafa08",
+        "5602dab254674f2c"
+      ],
+      "title": "AI 日报：Agent 技能复用、知识共享与本地推理",
+      "summary": "本批新增项目涉及 Agent 技能目录、可验证知识共享和本地推理；阅读材料呈现 AI 使用场景的认知分歧，以及 Claude Code 参与网站内容制作的案例。[S6][S7][S8][S13][S14]",
+      "content": "## Builder 动态\n\n- **agentic-awesome-skills：技能库之外，增加发现与选择流程。** 项目描述称收录超过 3,823 项可复用 Agent 技能，面向 Claude Code、Codex、Cursor 和 Gemini CLI；其 AAS Core 提供本地目录发现、由 Agent 选择技能和执行计划预览，并提供 CLI、MCP 与插件形式。该数量及能力来自项目自述，资料未提供实际使用效果。[S6]\n- **knolo-core：将 Agent 知识打包为可验证资产。** 项目提出可移植、可验证的“Knowledge Image”，支持按摘要固定版本、通过 MCP 在本地挂载，并证明使用了哪些知识；其描述强调本地优先、确定性及无需向量数据库。值得关注的是知识来源与使用记录的可追溯设计，而非仅仅增加检索入口。[S7]\n- **ds4：面向多种硬件后端的本地推理引擎。** 仓库描述将其定位为 DeepSeek 4 Flash 和 PRO 的本地推理引擎，列出 Metal、CUDA、ROCm 三种后端。现有资料不足以判断模型可用性、硬件需求、推理速度或兼容程度。[S8]\n\n## 开源趋势\n\n- **Google GNM：参数化人体模型与感知栈。** 项目将自身描述为开放生态，以 GNM Head 为起点。新增资料未说明具体模型能力、许可证或评测结果，不宜据此推断其成熟度。[S5]\n- **HexStrike AI：通过 MCP 连接安全工具。** 项目自述可让 AI Agent 自主调用超过 150 种网络安全工具，面向渗透测试、漏洞发现等任务。此处仅能确认其公开定位，工具覆盖范围与自动化效果尚无独立验证信息。[S9]\n\n**时间口径：** 上述 GitHub 条目均未提供发布时间；本次收录不代表项目今天创建、发布或更新。[S5][S6][S7][S8][S9]\n\n## 值得阅读\n\n### AI 评价为何出现“代码／文本”分野\n\nSimon Willison 摘引 Maciej Cegłowski 的会议观察：使用 AI 辅助编程或处理数据的参与者，更倾向于认为 AI 具有变革性；人文与社会科学领域的参与者则更容易质疑其价值。这是特定场合的观察，不是代表性调查，但提示我们：讨论 AI 价值时，应先厘清参与者实际使用的任务类型。[S13]\n\n### Datasette 如何支撑自己的网站与内容生产\n\nDatasette Advent Day 19 介绍 datasette.io 如何构建于 Datasette 之上，以及 Advent 日历和视频转录页面的制作方式；简介明确提到 MacWhisper 与 Claude Code，并关联 Baked Data 架构模式及网站仓库。对 Builder 而言，这是一个将数据服务、网站呈现和 AI 辅助内容处理串联起来的具体案例；当前资料仅含简介，不能据此补写实现细节。[S14]\n\n## 观察\n\n**本批项目呈现出一条可供追踪的工具链线索：技能如何被发现和选择、知识如何被固定与追溯、模型如何在本地运行。** 这是对新增条目的归纳，并不意味着这些项目已相互集成，也不足以证明整个行业正在统一转向这一架构。[S6][S7][S8]"
+    },
     {
       "id": "daily-2026-12-19",
       "date": "2026-12-19",
@@ -3385,6 +3485,198 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "1710ef03dd393d32",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "still my #1 KPI of all time https://t.co/t2zwZe0Xvz",
+      "url": "https://x.com/swyx/status/2134158944625111167",
+      "excerpt": "still my #1 KPI of all time https://t.co/t2zwZe0Xvz",
+      "author": "Swyx",
+      "publishedAt": "2026-12-19T05:28:37.000Z",
+      "collectedAt": "2026-12-20T05:11:33.498790+00:00",
+      "likes": 49,
+      "handle": "swyx"
+    },
+    {
+      "id": "792686a09346bae9",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Microsoft Windows https://t.co/lswlEP6ypm",
+      "url": "https://x.com/thsottiaux/status/2134161957360218387",
+      "excerpt": "Microsoft Windows https://t.co/lswlEP6ypm",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-19T05:40:36.000Z",
+      "collectedAt": "2026-12-20T05:11:33.498890+00:00",
+      "likes": 868,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "961644e36793bb55",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "excerpt": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra. https://t.co/iOBNi47gWr",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-19T05:41:43.000Z",
+      "collectedAt": "2026-12-20T05:11:33.498878+00:00",
+      "likes": 5505,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "d97e2a0345674d5e",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "We’ve democratized schitzoanalysis. https://t.co/AkhpMXQMUd",
+      "url": "https://x.com/amasad/status/2134167242871042178",
+      "excerpt": "We’ve democratized schitzoanalysis. https://t.co/AkhpMXQMUd",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-19T06:01:36.000Z",
+      "collectedAt": "2026-12-20T05:11:33.498952+00:00",
+      "likes": 27,
+      "handle": "amasad"
+    },
+    {
+      "id": "452fe1df5748e421",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "google / GNM",
+      "url": "https://github.com/google/GNM",
+      "excerpt": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-20T05:11:33.647333+00:00",
+      "language": "Python",
+      "stars": "3,149"
+    },
+    {
+      "id": "e8a7d399fdede511",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "sickn33 / agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "excerpt": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-20T05:11:33.647897+00:00",
+      "language": "Python",
+      "stars": "52,257"
+    },
+    {
+      "id": "b56bf87c5df2edf9",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "HiveForensics-AI / knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "excerpt": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-20T05:11:33.648168+00:00",
+      "language": "JavaScript",
+      "stars": "514"
+    },
+    {
+      "id": "3eacb4655aba2497",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "antirez / ds4",
+      "url": "https://github.com/antirez/ds4",
+      "excerpt": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-20T05:11:33.649322+00:00",
+      "language": "C",
+      "stars": "24,898"
+    },
+    {
+      "id": "0159e9e3e498433b",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "0x4m4 / hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "excerpt": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-20T05:11:33.649527+00:00",
+      "language": "Python",
+      "stars": "15,837"
+    },
+    {
+      "id": "3bcfdb2e7c940ecf",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "seemoo-lab / openhaystack",
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "excerpt": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-20T05:11:33.649734+00:00",
+      "language": "Swift",
+      "stars": "15,021"
+    },
+    {
+      "id": "bfefa0db462ca5c0",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "immich-app / immich",
+      "url": "https://github.com/immich-app/immich",
+      "excerpt": "High performance self-hosted photo and video management solution.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-20T05:11:33.649939+00:00",
+      "language": "TypeScript",
+      "stars": "122,418"
+    },
+    {
+      "id": "1b56cc9447a6475c",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "HKUDS / Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "excerpt": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-20T05:11:33.650359+00:00",
+      "language": "Python",
+      "stars": "40,805"
+    },
+    {
+      "id": "8033923ccfbafa08",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "excerpt": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-19T21:53:24+00:00",
+      "collectedAt": "2026-12-20T05:11:33.474306+00:00"
+    },
+    {
+      "id": "5602dab254674f2c",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "excerpt": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-19T23:56:01+00:00",
+      "collectedAt": "2026-12-20T05:11:33.449935+00:00"
+    },
     {
       "id": "5ad95431c778a453",
       "sourceId": "builders",
@@ -10066,12 +10358,12 @@
       "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json",
       "enabled": true,
       "status": "ok",
-      "count": 1,
-      "lastCheckedAt": "2026-12-19T05:21:46.439347+00:00",
-      "message": "新增 1 条；跳过历史重复 0 条、上期前旧内容 37 条",
-      "fetchedCount": 38,
+      "count": 4,
+      "lastCheckedAt": "2026-12-20T05:11:33.499153+00:00",
+      "message": "新增 4 条；跳过历史重复 0 条、上期前旧内容 25 条",
+      "fetchedCount": 29,
       "duplicateCount": 0,
-      "olderItemCount": 37
+      "olderItemCount": 25
     },
     {
       "id": "github",
@@ -10080,11 +10372,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 5,
-      "lastCheckedAt": "2026-12-19T05:21:47.751192+00:00",
-      "message": "新增 5 条；跳过历史重复 8 条、上期前旧内容 0 条",
-      "fetchedCount": 13,
-      "duplicateCount": 8,
+      "count": 8,
+      "lastCheckedAt": "2026-12-20T05:11:33.650370+00:00",
+      "message": "新增 8 条；跳过历史重复 6 条、上期前旧内容 0 条",
+      "fetchedCount": 14,
+      "duplicateCount": 6,
       "olderItemCount": 0
     },
     {
@@ -10094,12 +10386,12 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 7,
-      "lastCheckedAt": "2026-12-19T05:21:46.541494+00:00",
-      "message": "新增 7 条；跳过历史重复 7 条、上期前旧内容 2 条",
-      "fetchedCount": 16,
-      "duplicateCount": 7,
-      "olderItemCount": 2
+      "count": 2,
+      "lastCheckedAt": "2026-12-20T05:11:33.497482+00:00",
+      "message": "新增 2 条；跳过历史重复 10 条、上期前旧内容 0 条",
+      "fetchedCount": 12,
+      "duplicateCount": 10,
+      "olderItemCount": 0
     },
     {
       "id": "huggingface",
@@ -10109,21 +10401,21 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-12-19T05:21:46.525556+00:00",
-      "message": "新增 0 条；跳过历史重复 4 条、上期前旧内容 3 条",
-      "fetchedCount": 7,
-      "duplicateCount": 4,
-      "olderItemCount": 3
+      "lastCheckedAt": "2026-12-20T05:11:33.473732+00:00",
+      "message": "新增 0 条；跳过历史重复 3 条、上期前旧内容 1 条",
+      "fetchedCount": 4,
+      "duplicateCount": 3,
+      "olderItemCount": 1
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 13 条，跳过历史重复 19 条、上期前旧内容 42 条",
+    "message": "4/4 个来源完成采集；新增 14 条，跳过历史重复 19 条、上期前旧内容 26 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-19T05:21:47.751819+00:00",
-    "date": "2026-12-19",
-    "newItemCount": 13,
+    "lastAttemptAt": "2026-12-20T05:11:33.650933+00:00",
+    "date": "2026-12-20",
+    "newItemCount": 14,
     "duplicateCount": 19,
-    "olderItemCount": 42
+    "olderItemCount": 26
   }
 }
