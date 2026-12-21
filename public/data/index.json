@@ -1,8 +1,66 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T05:11:33.650918+00:00",
+  "updatedAt": "2026-12-21T05:47:49.090265+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-21",
+      "date": "2026-12-21",
+      "createdAt": "2026-12-21T05:48:10.566160+00:00",
+      "collectedAt": "2026-12-21T05:47:48.761923+00:00",
+      "mode": "ai",
+      "itemCount": 7,
+      "sourceCount": 2,
+      "references": [
+        {
+          "id": "S1",
+          "title": "ag-ui-protocol / ag-ui",
+          "url": "https://github.com/ag-ui-protocol/ag-ui"
+        },
+        {
+          "id": "S2",
+          "title": "1jehuang / jcode",
+          "url": "https://github.com/1jehuang/jcode"
+        },
+        {
+          "id": "S3",
+          "title": "google-research / harness2",
+          "url": "https://github.com/google-research/harness2"
+        },
+        {
+          "id": "S4",
+          "title": "SnailSploit / Claude-Red",
+          "url": "https://github.com/SnailSploit/Claude-Red"
+        },
+        {
+          "id": "S5",
+          "title": "openhackai / OpenHack",
+          "url": "https://github.com/openhackai/OpenHack"
+        },
+        {
+          "id": "S6",
+          "title": "debpalash / VoiceStudio",
+          "url": "https://github.com/debpalash/VoiceStudio"
+        },
+        {
+          "id": "S7",
+          "title": "The Web Component (Datasette Advent Day 20)",
+          "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+        }
+      ],
+      "itemIds": [
+        "10a12acb9645adcc",
+        "2a7f0fddd2dac162",
+        "69450150efd0cc61",
+        "260a41dc64951ed4",
+        "da41274a349292f1",
+        "da8ac24508773f98",
+        "13aad096794888b0"
+      ],
+      "title": "AI 日报：Agent 交互协议、多代理开发与本地语音工具",
+      "summary": "本次新增聚焦 Agent 前端接入、多代理开发工具与本地语音应用；另有 Datasette Lite Web Component，简化浏览器内数据工具的嵌入。[S1][S2][S6][S7]",
+      "content": "## Builder 动态\n\n### AG-UI：连接 Agent 与前端应用\nAG-UI 将自身定位为 Agent—用户交互协议，目标是把 Agent 接入前端应用。现有资料未提供协议细节、兼容范围或使用案例，尚不能判断其集成成本。[S1]\n\n### jcode：面向多代理开发的 Rust 工具\njcode 是使用 Rust 编写的 coding agent harness，面向重度多代理开发工作流。项目自述强调高性能，但本次资料没有提供基准测试，不能据此确认性能优势。[S2]\n\n## 开源项目观察\n\n### VoiceStudio：主打完全本地运行的语音工具\nVoiceStudio 自称开源、完全本地运行的 ElevenLabs 替代方案，覆盖声音克隆、声音设计、视频配音、听写、转录和有声书制作，并宣称支持 646 种语言。这些属于项目描述；各功能的语言覆盖、实际效果与硬件要求，现有资料均未说明。[S6]\n\n### 安全领域出现两类 Agent 配套项目\nClaude-Red 定位为 Claude skills 系统的攻击性安全技能库，以结构化 `SKILL.md` 文件组织内容；OpenHack 则自述为开源渗透测试 harness。两者分别侧重技能内容与执行框架，但资料不足以评价其有效性、成熟度或安全边界。[S4][S5]\n\n## 值得阅读\n\n### Datasette Lite 被封装为可复用 Web Component\n12 月 20 日的文章介绍了新的 `datasette-lite` npm 包：它将借助 Pyodide 和 WebAssembly 在浏览器内运行的 Datasette Lite，封装为可复用的 Web Component，可通过 npm 安装或从 CDN 加载。[S7]\n\n配套配置工具提供可视化界面，并生成可复制的 HTML，方便在应用中加载组件、展示自己的数据。对希望嵌入浏览器端数据浏览能力的开发者，这篇文章的具体价值在于部署与集成方式，而非新增 AI 模型能力。[S7]\n\n## 观察与信息边界\n\n从本次条目的定位看，Agent 配套工具覆盖了前端交互、开发编排与领域技能等不同环节；这只是当前样本呈现的方向，不能据此判断行业增速或项目采用程度。[S1][S2][S4][S5]\n\n上述 GitHub 条目均未提供发布时间，不能将本次收录视为今日创建或发布。`google-research/harness2` 也未提供项目描述，因此不对其用途作推断。[S1][S2][S3][S4][S5][S6]"
+    },
     {
       "id": "daily-2026-12-20",
       "date": "2026-12-20",
@@ -3485,6 +3543,102 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "10a12acb9645adcc",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "ag-ui-protocol / ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "excerpt": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-21T05:47:49.088029+00:00",
+      "language": "TypeScript",
+      "stars": "23,481"
+    },
+    {
+      "id": "2a7f0fddd2dac162",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "1jehuang / jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "excerpt": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-21T05:47:49.088257+00:00",
+      "language": "Rust",
+      "stars": "23,172"
+    },
+    {
+      "id": "69450150efd0cc61",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "google-research / harness2",
+      "url": "https://github.com/google-research/harness2",
+      "excerpt": "暂无项目描述",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-21T05:47:49.088855+00:00",
+      "language": "Python",
+      "stars": "31,158"
+    },
+    {
+      "id": "260a41dc64951ed4",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "SnailSploit / Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "excerpt": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-21T05:47:49.089024+00:00",
+      "language": "Python",
+      "stars": "13,086"
+    },
+    {
+      "id": "da41274a349292f1",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "openhackai / OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "excerpt": "The #1 Open Source Pentest Harness",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-21T05:47:49.089559+00:00",
+      "language": "TypeScript",
+      "stars": "3,184"
+    },
+    {
+      "id": "da8ac24508773f98",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "debpalash / VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "excerpt": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-21T05:47:49.089753+00:00",
+      "language": "Python",
+      "stars": "131,856"
+    },
+    {
+      "id": "13aad096794888b0",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "excerpt": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube , datasette , web-components , datasette-lite",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-20T22:50:17+00:00",
+      "collectedAt": "2026-12-21T05:47:48.926149+00:00"
+    },
     {
       "id": "1710ef03dd393d32",
       "sourceId": "builders",
@@ -10357,13 +10511,13 @@
       "kind": "builders",
       "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json",
       "enabled": true,
-      "status": "ok",
-      "count": 4,
-      "lastCheckedAt": "2026-12-20T05:11:33.499153+00:00",
-      "message": "新增 4 条；跳过历史重复 0 条、上期前旧内容 25 条",
+      "status": "empty",
+      "count": 0,
+      "lastCheckedAt": "2026-12-21T05:47:48.844711+00:00",
+      "message": "新增 0 条；跳过历史重复 0 条、上期前旧内容 29 条",
       "fetchedCount": 29,
       "duplicateCount": 0,
-      "olderItemCount": 25
+      "olderItemCount": 29
     },
     {
       "id": "github",
@@ -10372,11 +10526,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 8,
-      "lastCheckedAt": "2026-12-20T05:11:33.650370+00:00",
-      "message": "新增 8 条；跳过历史重复 6 条、上期前旧内容 0 条",
-      "fetchedCount": 14,
-      "duplicateCount": 6,
+      "count": 6,
+      "lastCheckedAt": "2026-12-21T05:47:49.089764+00:00",
+      "message": "新增 6 条；跳过历史重复 7 条、上期前旧内容 0 条",
+      "fetchedCount": 13,
+      "duplicateCount": 7,
       "olderItemCount": 0
     },
     {
@@ -10386,11 +10540,11 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 2,
-      "lastCheckedAt": "2026-12-20T05:11:33.497482+00:00",
-      "message": "新增 2 条；跳过历史重复 10 条、上期前旧内容 0 条",
-      "fetchedCount": 12,
-      "duplicateCount": 10,
+      "count": 1,
+      "lastCheckedAt": "2026-12-21T05:47:48.953389+00:00",
+      "message": "新增 1 条；跳过历史重复 9 条、上期前旧内容 0 条",
+      "fetchedCount": 10,
+      "duplicateCount": 9,
       "olderItemCount": 0
     },
     {
@@ -10401,21 +10555,21 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-12-20T05:11:33.473732+00:00",
-      "message": "新增 0 条；跳过历史重复 3 条、上期前旧内容 1 条",
-      "fetchedCount": 4,
-      "duplicateCount": 3,
-      "olderItemCount": 1
+      "lastCheckedAt": "2026-12-21T05:47:48.947511+00:00",
+      "message": "时间窗口内暂无新内容",
+      "fetchedCount": 0,
+      "duplicateCount": 0,
+      "olderItemCount": 0
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 14 条，跳过历史重复 19 条、上期前旧内容 26 条",
+    "message": "4/4 个来源完成采集；新增 7 条，跳过历史重复 16 条、上期前旧内容 29 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-20T05:11:33.650933+00:00",
-    "date": "2026-12-20",
-    "newItemCount": 14,
-    "duplicateCount": 19,
-    "olderItemCount": 26
+    "lastAttemptAt": "2026-12-21T05:47:49.090280+00:00",
+    "date": "2026-12-21",
+    "newItemCount": 7,
+    "duplicateCount": 16,
+    "olderItemCount": 29
   }
 }
