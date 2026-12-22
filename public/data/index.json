@@ -1,8 +1,174 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T05:47:49.090265+00:00",
+  "updatedAt": "2026-12-22T06:48:36.201898+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-22",
+      "date": "2026-12-22",
+      "createdAt": "2026-12-22T06:49:10.917804+00:00",
+      "collectedAt": "2026-12-22T06:48:35.781353+00:00",
+      "mode": "ai",
+      "itemCount": 25,
+      "sourceCount": 4,
+      "references": [
+        {
+          "id": "S1",
+          "title": "A very, very capable new model.",
+          "url": "https://x.com/sama/status/2135018874408239401"
+        },
+        {
+          "id": "S2",
+          "title": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At",
+          "url": "https://x.com/swyx/status/2135089834607911418"
+        },
+        {
+          "id": "S3",
+          "title": "We've made some updates to Claude's constitution. The new version is shorter and covers topics like autonomous",
+          "url": "https://x.com/AmandaAskell/status/2135103250059989411"
+        },
+        {
+          "id": "S4",
+          "title": "We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 ove",
+          "url": "https://x.com/bcherny/status/2135104183485501802"
+        },
+        {
+          "id": "S5",
+          "title": "Racing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.co/f0BGJHRsRW",
+          "url": "https://x.com/alexalbert__/status/2135115179168072052"
+        },
+        {
+          "id": "S6",
+          "title": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red. https://t.co",
+          "url": "https://x.com/thsottiaux/status/2135116346262430156"
+        },
+        {
+          "id": "S7",
+          "title": "this is something i struggle with a lot",
+          "url": "https://x.com/trq212/status/2135125305446859146"
+        },
+        {
+          "id": "S8",
+          "title": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your",
+          "url": "https://x.com/rauchg/status/2135132422383812937"
+        },
+        {
+          "id": "S9",
+          "title": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Progra",
+          "url": "https://x.com/bcherny/status/2135160262756123032"
+        },
+        {
+          "id": "S10",
+          "title": "Swarms just achieved escape velocity. https://t.co/aAxDc6gwC9 https://t.co/yA37QpfYpK",
+          "url": "https://x.com/amasad/status/2135163067411640469"
+        },
+        {
+          "id": "S11",
+          "title": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography com",
+          "url": "https://x.com/sama/status/2135179055028662577"
+        },
+        {
+          "id": "S12",
+          "title": "Daybreak users, what could we improve? Big or small.",
+          "url": "https://x.com/thsottiaux/status/2135243751832363451"
+        },
+        {
+          "id": "S13",
+          "title": "NVIDIA / garak",
+          "url": "https://github.com/NVIDIA/garak"
+        },
+        {
+          "id": "S14",
+          "title": "scenario-labs / skills",
+          "url": "https://github.com/scenario-labs/skills"
+        },
+        {
+          "id": "S15",
+          "title": "affaan-m / ECC",
+          "url": "https://github.com/affaan-m/ECC"
+        },
+        {
+          "id": "S16",
+          "title": "HuskerMinion / techo5",
+          "url": "https://github.com/HuskerMinion/techo5"
+        },
+        {
+          "id": "S17",
+          "title": "anomalyco / rune",
+          "url": "https://github.com/anomalyco/rune"
+        },
+        {
+          "id": "S18",
+          "title": "deepseek-ai / 3FS",
+          "url": "https://github.com/deepseek-ai/3FS"
+        },
+        {
+          "id": "S19",
+          "title": "ZhuLinsen / daily_stock_analysis",
+          "url": "https://github.com/ZhuLinsen/daily_stock_analysis"
+        },
+        {
+          "id": "S20",
+          "title": "MengTo / Skills",
+          "url": "https://github.com/MengTo/Skills"
+        },
+        {
+          "id": "S21",
+          "title": "Datasette Files (Datasette Advent Day 21)",
+          "url": "https://simonwillison.net/2026/Dec/21/datasette-files/"
+        },
+        {
+          "id": "S22",
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+        },
+        {
+          "id": "S23",
+          "title": "Quoting Artificial Analysis",
+          "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+        },
+        {
+          "id": "S24",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+        },
+        {
+          "id": "S25",
+          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+        }
+      ],
+      "itemIds": [
+        "11edeb2fc40dbe2d",
+        "9ce6c73f88cd30fe",
+        "52b7b4681061e83c",
+        "52624ccdf834a211",
+        "fa7bd17a6badd027",
+        "fb9bbb4ca5ebdc4c",
+        "70c4e2bbb3be9b99",
+        "cfdf79f409242d97",
+        "c71ca41dfe4f7c77",
+        "d8825fcc8d1aaaa8",
+        "32beb7bfdc010185",
+        "c3d1c99454f37217",
+        "de044838cf947b19",
+        "4c4e9e4faa27af44",
+        "edb3a626875732de",
+        "08ae345fa0f53b0e",
+        "b81ea0f95984f901",
+        "3ae556345626a1af",
+        "8703b76429c37137",
+        "1efa03e8f85a6a4f",
+        "a7b0c6bc3d1ffe1c",
+        "96f349ad0804e67b",
+        "8ebce5f7b4b9b227",
+        "52890464b930b8e6",
+        "67626c11204e8ab4"
+      ],
+      "title": "AI 日报｜12月22日：Claude 5.6 升级，模型使用边界引关注",
+      "summary": "Claude Sonnet、Opus 5.6 据报道已发布，评测与使用限制同步引发关注；Claude Code 临时提额，开源新增条目聚焦 Agent 工具链与训练基础设施。[S22][S23][S4][S14][S15][S18]",
+      "content": "## 今日重点\n\n### Claude 5.6：能力、价格与使用边界需要分开看\n\nSimon Willison 的文章称，Anthropic 于 **12月21日发布 Claude Sonnet 5.6 与 Claude Opus 5.6**，定价与各自前代相同。他将两者描述为显著的能力升级，但所给摘录没有完整测试过程。[S22]\n\n评测方面，另一条文章摘录转引 Artificial Analysis：**Opus 5.6（max）在其 Intelligence Index 得分为65**，较此前榜首 Fable 5.2 高3分、较 Opus 5.5 高10分；Opus 5.6（low）得分59，也高于 Opus 5.5（max）的55分。该评测还称，其每任务成本不到 Fable 5.2 的一半。这些结论限于该评测的口径，不能直接等同于所有实际工作负载的表现。[S23]\n\n与能力提升同时受到关注的是使用限制。Willison 的文章转引 Anthropic 联合创始人 Sam McCandlish 的表述：**“从下一款 Opus 模型开始”阻止用于 LLM 预训练研究**，其解释重点涉及模型发现计算效率改进算法所带来的风险。摘录没有给出完整政策、执行细则或适用版本清单，因此不能据此认定 Sonnet 5.6 与 Opus 5.6 已全面执行同一限制。[S22]\n\n### Claude 更新“宪法”，增加自主行为相关内容\n\nAmanda Askell 表示，Claude 的新版“宪法”更短，对自主行为等主题有更多覆盖，并新增反馈表单。当前材料未包含新旧全文，尚不能具体比较条款变化及其对模型行为的影响。[S3]\n\n## Builder 动态\n\n- **Claude Code 临时提高额度**：Boris Cherny 宣布，Claude Code 使用额度最高提升至2倍，持续至1月3日，并提及可使用 Opus 5.6 与 Sonnet 5.6。原帖未列明适用套餐、账户条件与详细计算方式。[S4]\n- **代码生成演示出现，但不等于可靠性验证**：Alex Albert 展示了一个据称由 Opus 5.6 一次生成、完全以代码实现的赛车模拟项目。现有材料只有展示性描述，无法判断其完整度、运行稳定性或可复现性。[S5]\n- **Daybreak Blue & Red 预告能力更新**：Thibault Sottiaux 表示将为其引入新的前沿能力，随后征集用户改进意见；材料未说明具体功能、开放范围或测试结果。[S6][S12]\n\n## 开源趋势\n\n以下为本次新增收录项目；资料均未提供发布时间，**不代表项目于今天创建或发布**。[S13][S14][S15][S18][S20]\n\n| 项目 | 项目描述中的用途 | 关注点 |\n| --- | --- | --- |\n| NVIDIA / garak | LLM 漏洞扫描器 | 面向模型安全检查；摘录未列覆盖范围或检测效果。[S13] |\n| scenario-labs / skills | 通过 Scenario MCP 为 Agent 提供图像、视频、音频及3D生产技能 | 强调模型选择、花费前估价、角色与品牌一致性，以及对多种创作工具的操作能力。[S14] |\n| affaan-m / ECC | Agent harness 性能优化系统 | 将技能、记忆、安全与研究优先的开发流程纳入工具链，描述中列出 Claude Code、Codex、Opencode、Cursor 等适用环境。[S15] |\n| deepseek-ai / 3FS | 面向 AI 训练与推理工作负载的高性能分布式文件系统 | 属于底层数据基础设施；摘录没有提供性能指标。[S18] |\n| MengTo / Skills | 面向设计师与 Builder 的 Agent 技能集合 | 面向 Codex、Claude、Cursor 等 AI 编程工具使用者。[S20] |\n\n**编辑观察**：这批条目中，Agent 相关项目不只关注生成结果，也在覆盖工具编排、成本控制、记忆和工作流管理；但项目描述本身不足以证明这些能力已达到生产要求。[S14][S15][S20]\n\n## 值得阅读\n\n### Datasette Files：把文件管理接入结构化数据\n\nSimon Willison 介绍的 `datasette-files` 插件，为 Datasette 增加文件存储与管理：内容可放入 BLOB 表、文件系统，或通过插件接入对象存储；文件既能附加到既有数据行，也可在批量上传时为每个文件自动建行，并可通过 Datasette Lite 在浏览器中预览。它值得处理附件与结构化记录关联的开发者关注。[S21]\n\n### Agent 做完“最后一公里”后，谁来保留产品意图？\n\n一则产品开发反思指出：Agent 能迅速推进原型，却也可能在细节处加入开发者并不认同的处理；当前模型与工具的交互方式，又使逐项收回控制权不够顺手。这是作者的使用体验，不是普遍实验结论，但提出了一个具体问题：**开发工具如何帮助人区分、保留并修改自己真正有意设计的部分**。[S7]\n\n## 观察\n\n本批材料呈现出一组值得继续追踪的张力：模型评测能力在提升，但能力能否用于特定研究、用户能否精确控制最终产物，是另外两个问题。评估新模型时，除了榜单，也应分别核对使用政策与实际工作流中的可控性；目前资料不足以给出三者之间的完整结论。[S22][S23][S7]"
+    },
     {
       "id": "daily-2026-12-21",
       "date": "2026-12-21",
@@ -3543,6 +3709,346 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "11edeb2fc40dbe2d",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "A very, very capable new model.",
+      "url": "https://x.com/sama/status/2135018874408239401",
+      "excerpt": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.\n\nThe future should be awesome, and broadly distributed.",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-21T14:25:41.000Z",
+      "collectedAt": "2026-12-22T06:48:35.923868+00:00",
+      "likes": 22117,
+      "handle": "sama"
+    },
+    {
+      "id": "9ce6c73f88cd30fe",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At",
+      "url": "https://x.com/swyx/status/2135089834607911418",
+      "excerpt": "this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At",
+      "author": "Swyx",
+      "publishedAt": "2026-12-21T19:07:39.000Z",
+      "collectedAt": "2026-12-22T06:48:35.923147+00:00",
+      "likes": 1375,
+      "handle": "swyx"
+    },
+    {
+      "id": "52b7b4681061e83c",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "We've made some updates to Claude's constitution. The new version is shorter and covers topics like autonomous",
+      "url": "https://x.com/AmandaAskell/status/2135103250059989411",
+      "excerpt": "We've made some updates to Claude's constitution. The new version is shorter and covers topics like autonomous behavior more. The constitution will continue to evolve and we've added a form for people to give feedback, so please share your thoughts!\n\nhttps://t.co/3LYSNhnd6H",
+      "author": "Amanda Askell",
+      "publishedAt": "2026-12-21T20:00:57.000Z",
+      "collectedAt": "2026-12-22T06:48:35.923509+00:00",
+      "likes": 1103,
+      "handle": "AmandaAskell"
+    },
+    {
+      "id": "52624ccdf834a211",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 ove",
+      "url": "https://x.com/bcherny/status/2135104183485501802",
+      "excerpt": "We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break! https://t.co/jziMOVJKLc",
+      "author": "Boris Cherny",
+      "publishedAt": "2026-12-21T20:04:40.000Z",
+      "collectedAt": "2026-12-22T06:48:35.923253+00:00",
+      "likes": 7500,
+      "handle": "bcherny"
+    },
+    {
+      "id": "fa7bd17a6badd027",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Racing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.co/f0BGJHRsRW",
+      "url": "https://x.com/alexalbert__/status/2135115179168072052",
+      "excerpt": "Racing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.co/f0BGJHRsRW",
+      "author": "Alex Albert",
+      "publishedAt": "2026-12-21T20:48:21.000Z",
+      "collectedAt": "2026-12-22T06:48:35.923644+00:00",
+      "likes": 6785,
+      "handle": "alexalbert__"
+    },
+    {
+      "id": "fb9bbb4ca5ebdc4c",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red. https://t.co",
+      "url": "https://x.com/thsottiaux/status/2135116346262430156",
+      "excerpt": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red. https://t.co/OIiE2yNWXz",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-21T20:53:00.000Z",
+      "collectedAt": "2026-12-22T06:48:35.923308+00:00",
+      "likes": 3678,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "70c4e2bbb3be9b99",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "this is something i struggle with a lot",
+      "url": "https://x.com/trq212/status/2135125305446859146",
+      "excerpt": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.\n\nnow, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect.\n\nand it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to.\n\nthe solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don't make this easy, and there's a constant feeling that it would be easier to 'just ship it' as is\n\nstill, I think you can 'smell' intention in products, and it's ultimately what people want, even if it's getting harder to tell at a glance",
+      "author": "Thariq",
+      "publishedAt": "2026-12-21T21:28:36.000Z",
+      "collectedAt": "2026-12-22T06:48:35.923528+00:00",
+      "likes": 2546,
+      "handle": "trq212"
+    },
+    {
+      "id": "cfdf79f409242d97",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your",
+      "url": "https://x.com/rauchg/status/2135132422383812937",
+      "excerpt": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelligence and your ability to own and control it.",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-21T21:56:52.000Z",
+      "collectedAt": "2026-12-22T06:48:35.923594+00:00",
+      "likes": 527,
+      "handle": "rauchg"
+    },
+    {
+      "id": "c71ca41dfe4f7c77",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Progra",
+      "url": "https://x.com/bcherny/status/2135160262756123032",
+      "excerpt": "Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time scales we plan on, and the ambitions we aim for are changing. We all get to decide what's next.\n\nhttps://t.co/71hZVqhROh",
+      "author": "Boris Cherny",
+      "publishedAt": "2026-12-21T23:47:30.000Z",
+      "collectedAt": "2026-12-22T06:48:35.923234+00:00",
+      "likes": 5035,
+      "handle": "bcherny"
+    },
+    {
+      "id": "d8825fcc8d1aaaa8",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Swarms just achieved escape velocity. https://t.co/aAxDc6gwC9 https://t.co/yA37QpfYpK",
+      "url": "https://x.com/amasad/status/2135163067411640469",
+      "excerpt": "Swarms just achieved escape velocity. https://t.co/aAxDc6gwC9 https://t.co/yA37QpfYpK",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-21T23:58:39.000Z",
+      "collectedAt": "2026-12-22T06:48:35.923563+00:00",
+      "likes": 363,
+      "handle": "amasad"
+    },
+    {
+      "id": "32beb7bfdc010185",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography com",
+      "url": "https://x.com/sama/status/2135179055028662577",
+      "excerpt": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that: https://t.co/M0Yvtde1e0",
+      "author": "Sam Altman",
+      "publishedAt": "2026-12-22T01:02:11.000Z",
+      "collectedAt": "2026-12-22T06:48:35.923851+00:00",
+      "likes": 4018,
+      "handle": "sama"
+    },
+    {
+      "id": "c3d1c99454f37217",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Daybreak users, what could we improve? Big or small.",
+      "url": "https://x.com/thsottiaux/status/2135243751832363451",
+      "excerpt": "Daybreak users, what could we improve? Big or small.",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-22T05:19:16.000Z",
+      "collectedAt": "2026-12-22T06:48:35.923287+00:00",
+      "likes": 1352,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "de044838cf947b19",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "NVIDIA / garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "excerpt": "the LLM vulnerability scanner",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-22T06:48:36.174921+00:00",
+      "language": "Python",
+      "stars": "12,096"
+    },
+    {
+      "id": "4c4e9e4faa27af44",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "scenario-labs / skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "excerpt": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-22T06:48:36.175281+00:00",
+      "language": "Python",
+      "stars": "5,845"
+    },
+    {
+      "id": "edb3a626875732de",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "affaan-m / ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "excerpt": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-22T06:48:36.180917+00:00",
+      "language": "JavaScript",
+      "stars": "326,437"
+    },
+    {
+      "id": "08ae345fa0f53b0e",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "HuskerMinion / techo5",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "excerpt": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-22T06:48:36.181862+00:00",
+      "language": "Go",
+      "stars": "1,824"
+    },
+    {
+      "id": "b81ea0f95984f901",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "anomalyco / rune",
+      "url": "https://github.com/anomalyco/rune",
+      "excerpt": "Rune: Native UI framework",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-22T06:48:36.182671+00:00",
+      "language": "Rust",
+      "stars": "13,682"
+    },
+    {
+      "id": "3ae556345626a1af",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "deepseek-ai / 3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "excerpt": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-22T06:48:36.183009+00:00",
+      "language": "C++",
+      "stars": "11,784"
+    },
+    {
+      "id": "8703b76429c37137",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "ZhuLinsen / daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "excerpt": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-22T06:48:36.183393+00:00",
+      "language": "Python",
+      "stars": "78,341"
+    },
+    {
+      "id": "1efa03e8f85a6a4f",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "MengTo / Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "excerpt": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-22T06:48:36.183744+00:00",
+      "language": "HTML",
+      "stars": "12,690"
+    },
+    {
+      "id": "a7b0c6bc3d1ffe1c",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "excerpt": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-21T20:27:51+00:00",
+      "collectedAt": "2026-12-22T06:48:36.178851+00:00"
+    },
+    {
+      "id": "96f349ad0804e67b",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "excerpt": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like ",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-21T23:47:39+00:00",
+      "collectedAt": "2026-12-22T06:48:36.178188+00:00"
+    },
+    {
+      "id": "8ebce5f7b4b9b227",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "excerpt": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-21T23:59:32+00:00",
+      "collectedAt": "2026-12-22T06:48:36.169376+00:00"
+    },
+    {
+      "id": "52890464b930b8e6",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-21T17:08:49+00:00",
+      "collectedAt": "2026-12-22T06:48:36.070230+00:00"
+    },
+    {
+      "id": "67626c11204e8ab4",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "kind": "rss",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "excerpt": "",
+      "author": "Hugging Face Blog",
+      "publishedAt": "2026-12-21T18:12:39+00:00",
+      "collectedAt": "2026-12-22T06:48:36.070191+00:00"
+    },
     {
       "id": "10a12acb9645adcc",
       "sourceId": "github",
@@ -10511,13 +11017,13 @@
       "kind": "builders",
       "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json",
       "enabled": true,
-      "status": "empty",
-      "count": 0,
-      "lastCheckedAt": "2026-12-21T05:47:48.844711+00:00",
-      "message": "新增 0 条；跳过历史重复 0 条、上期前旧内容 29 条",
-      "fetchedCount": 29,
+      "status": "ok",
+      "count": 12,
+      "lastCheckedAt": "2026-12-22T06:48:35.923973+00:00",
+      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
+      "fetchedCount": 39,
       "duplicateCount": 0,
-      "olderItemCount": 29
+      "olderItemCount": 0
     },
     {
       "id": "github",
@@ -10526,11 +11032,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 6,
-      "lastCheckedAt": "2026-12-21T05:47:49.089764+00:00",
-      "message": "新增 6 条；跳过历史重复 7 条、上期前旧内容 0 条",
-      "fetchedCount": 13,
-      "duplicateCount": 7,
+      "count": 8,
+      "lastCheckedAt": "2026-12-22T06:48:36.183758+00:00",
+      "message": "新增 8 条；跳过历史重复 9 条、上期前旧内容 0 条",
+      "fetchedCount": 17,
+      "duplicateCount": 9,
       "olderItemCount": 0
     },
     {
@@ -10540,11 +11046,11 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 1,
-      "lastCheckedAt": "2026-12-21T05:47:48.953389+00:00",
-      "message": "新增 1 条；跳过历史重复 9 条、上期前旧内容 0 条",
-      "fetchedCount": 10,
-      "duplicateCount": 9,
+      "count": 3,
+      "lastCheckedAt": "2026-12-22T06:48:36.201056+00:00",
+      "message": "新增 3 条；跳过历史重复 3 条、上期前旧内容 0 条",
+      "fetchedCount": 6,
+      "duplicateCount": 3,
       "olderItemCount": 0
     },
     {
@@ -10553,23 +11059,23 @@
       "kind": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "enabled": true,
-      "status": "empty",
-      "count": 0,
-      "lastCheckedAt": "2026-12-21T05:47:48.947511+00:00",
-      "message": "时间窗口内暂无新内容",
-      "fetchedCount": 0,
+      "status": "ok",
+      "count": 2,
+      "lastCheckedAt": "2026-12-22T06:48:36.072711+00:00",
+      "message": "新增 2 条；跳过历史重复 0 条、上期前旧内容 0 条",
+      "fetchedCount": 2,
       "duplicateCount": 0,
       "olderItemCount": 0
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 7 条，跳过历史重复 16 条、上期前旧内容 29 条",
+    "message": "4/4 个来源完成采集；新增 25 条，跳过历史重复 12 条、上期前旧内容 0 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-21T05:47:49.090280+00:00",
-    "date": "2026-12-21",
-    "newItemCount": 7,
-    "duplicateCount": 16,
-    "olderItemCount": 29
+    "lastAttemptAt": "2026-12-22T06:48:36.201916+00:00",
+    "date": "2026-12-22",
+    "newItemCount": 25,
+    "duplicateCount": 12,
+    "olderItemCount": 0
   }
 }
