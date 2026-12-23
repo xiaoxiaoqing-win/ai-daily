@@ -1,8 +1,102 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T06:48:36.201898+00:00",
+  "updatedAt": "2026-12-23T06:09:07.051714+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-23",
+      "date": "2026-12-23",
+      "createdAt": "2026-12-23T06:09:30.350754+00:00",
+      "collectedAt": "2026-12-23T06:09:05.661129+00:00",
+      "mode": "ai",
+      "itemCount": 13,
+      "sourceCount": 2,
+      "references": [
+        {
+          "id": "S1",
+          "title": "NVIDIA / NOCA",
+          "url": "https://github.com/NVIDIA/NOCA"
+        },
+        {
+          "id": "S2",
+          "title": "google / skills",
+          "url": "https://github.com/google/skills"
+        },
+        {
+          "id": "S3",
+          "title": "alibaba / open-code-review",
+          "url": "https://github.com/alibaba/open-code-review"
+        },
+        {
+          "id": "S4",
+          "title": "twbs / bootstrap",
+          "url": "https://github.com/twbs/bootstrap"
+        },
+        {
+          "id": "S5",
+          "title": "nextlevelbuilder / ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        },
+        {
+          "id": "S6",
+          "title": "earendil-works / pi",
+          "url": "https://github.com/earendil-works/pi"
+        },
+        {
+          "id": "S7",
+          "title": "Jakubantalik / transitions.dev",
+          "url": "https://github.com/Jakubantalik/transitions.dev"
+        },
+        {
+          "id": "S8",
+          "title": "vitejs / vite",
+          "url": "https://github.com/vitejs/vite"
+        },
+        {
+          "id": "S9",
+          "title": "hacksider / Deep-Live-Cam",
+          "url": "https://github.com/hacksider/Deep-Live-Cam"
+        },
+        {
+          "id": "S10",
+          "title": "asgi-gzip 0.4",
+          "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/"
+        },
+        {
+          "id": "S11",
+          "title": "llm-anthropic 0.32",
+          "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
+        },
+        {
+          "id": "S12",
+          "title": "datasette-export-database 0.3a3",
+          "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+        },
+        {
+          "id": "S13",
+          "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+          "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
+        }
+      ],
+      "itemIds": [
+        "a8aa454524811729",
+        "ad904a51b1769854",
+        "c489e6fb5febf2ab",
+        "8c2fc2f67578bb0d",
+        "845dff761b2978ce",
+        "c133b93b912dffd6",
+        "9131e176ab1cff90",
+        "2b14193563ce6363",
+        "ec2a1fb5129b99e9",
+        "0f2acb62b22c7ce9",
+        "50cf734ff5980a81",
+        "c25c9f08a59442b5",
+        "09e764d8e7ce7bb5"
+      ],
+      "title": "AI 日报：Agent 工具链与代码审查，插件安全修复值得关注",
+      "summary": "本次新增条目覆盖计算机操作 Agent、产品技能与混合式代码审查工具；llm-anthropic 增加模型标识支持，Datasette 插件修复代码执行漏洞，另有慢 SQL 排查案例。",
+      "content": "## 今日重点\n\n### Agent 工具覆盖操作、技能与审查环节\n\n- **NVIDIA NOCA**：项目描述将其定位为计算机操作 Agent 与 CLI，面向隔离目标机器上的桌面、浏览器和终端工作流。资料未提供发布时间，不能据此认定为今日发布。[S1]\n- **Google skills**：提供面向 Google 产品与技术的 Agent Skills；现有资料没有列出具体技能清单、支持范围或使用效果。[S2]\n- **阿里 open-code-review**：采用“确定性流水线 + LLM Agent”的混合架构，提供行级评论，内置空指针、线程安全、XSS、SQL 注入等多语言规则，并标注兼容 OpenAI 与 Anthropic。其安全性、速度及规模化验证属于项目自述，本次资料未提供独立评测。[S3]\n\n**编辑观察**：这些条目分别对应执行环境、产品知识封装和代码质量检查，显示本次新增项目更侧重 Agent 的工作流落地，而非基础模型能力更新；不能据此推断整体行业趋势。[S1][S2][S3]\n\n## Builder 动态\n\n以下版本记录均发表于 **2026 年 12 月 22 日（UTC）**，不应表述为今天发布。[S10][S11][S12]\n\n- **llm-anthropic 0.32**：新增 `claude-opus-5.6` 与 `claude-sonnet-5.6` 模型标识支持。这是插件更新记录，不能单凭该条目确认模型的正式发布日期、能力或可用范围。[S11]\n- **datasette-export-database 0.3a3**：修复恶意数据库文件名可能触发代码执行的问题。作者称，该问题由 Claude Opus 5.6 在其将插件集成到另一项目时发现；资料未提供完整审计过程或影响版本范围。[S12]\n- **asgi-gzip 0.4**：跟进 Starlette 最新 gzip 实现，包括将大响应的压缩任务放入线程执行；Pyodide 因不支持额外线程而例外。作者还介绍了通过抓取方式监测上游实现变化的维护做法。[S10]\n\n## 开源项目观察\n\n以下项目均未提供发布时间，收录本身不代表今天创建或发布。[S5][S6][S7]\n\n- **pi**：AI Agent 工具包，覆盖统一 LLM API、Agent 循环、终端用户界面（TUI）和编程 Agent CLI，适合关注 Agent 基础组件组织方式的开发者进一步查看。[S6]\n- **ui-ux-pro-max-skill**：定位为跨平台专业 UI/UX 构建提供设计智能的 AI 技能；现有资料不足以判断其设计质量或平台覆盖深度。[S5]\n- **transitions.dev**：结合 UI 动效 Agent、包含 43 种以上预制过渡效果的库，以及可融入工作流的技能。它与前一项目共同体现了将设计能力封装为 Agent 技能的方向，但实际效果仍待验证。[S5][S7]\n\n## 值得阅读\n\n### 用 OpenTelemetry 定位慢 SQL，再以索引修复\n\nDatasette Advent 第 22 天的视频展示：Alex Garcia 在包含 **700 万条航班记录**的仪表盘中，使用 OpenTelemetry 追踪慢 SQL，并通过添加索引修复。案例串起了“追踪定位—查询诊断—索引优化”的完整排查路径，适合关注数据应用性能与可观测性的开发者。[S13]\n\n配套工具包括本地查看追踪的 `datasette-otel-viewer`、向 OTLP 端点发送数据的 `datasette-otel-otlp-exporter`，以及将追踪导出为本地或 S3 上 JSON、Parquet 文件的 `datasette-otel-file-exporter`。以上信息来自条目摘要，不代表已观看完整视频。[S13]"
+    },
     {
       "id": "daily-2026-12-22",
       "date": "2026-12-22",
@@ -3709,6 +3803,180 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "a8aa454524811729",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "NVIDIA / NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "excerpt": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-23T06:09:07.046599+00:00",
+      "language": "Python",
+      "stars": "9,419"
+    },
+    {
+      "id": "ad904a51b1769854",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "google / skills",
+      "url": "https://github.com/google/skills",
+      "excerpt": "Agent Skills for Google products and technologies",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-23T06:09:07.047306+00:00",
+      "language": "Python",
+      "stars": "26,829"
+    },
+    {
+      "id": "c489e6fb5febf2ab",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "alibaba / open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "excerpt": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-23T06:09:07.048374+00:00",
+      "language": "Go",
+      "stars": "60,107"
+    },
+    {
+      "id": "8c2fc2f67578bb0d",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "twbs / bootstrap",
+      "url": "https://github.com/twbs/bootstrap",
+      "excerpt": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-23T06:09:07.049219+00:00",
+      "language": "JavaScript",
+      "stars": "175,474"
+    },
+    {
+      "id": "845dff761b2978ce",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "nextlevelbuilder / ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "excerpt": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-23T06:09:07.049412+00:00",
+      "language": "Python",
+      "stars": "167,619"
+    },
+    {
+      "id": "c133b93b912dffd6",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "earendil-works / pi",
+      "url": "https://github.com/earendil-works/pi",
+      "excerpt": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-23T06:09:07.049836+00:00",
+      "language": "TypeScript",
+      "stars": "128,650"
+    },
+    {
+      "id": "9131e176ab1cff90",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "Jakubantalik / transitions.dev",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "excerpt": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-23T06:09:07.050031+00:00",
+      "language": "HTML",
+      "stars": "7,595"
+    },
+    {
+      "id": "2b14193563ce6363",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "vitejs / vite",
+      "url": "https://github.com/vitejs/vite",
+      "excerpt": "Next generation frontend tooling. It's fast!",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-23T06:09:07.050252+00:00",
+      "language": "TypeScript",
+      "stars": "84,860"
+    },
+    {
+      "id": "ec2a1fb5129b99e9",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "hacksider / Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "excerpt": "real time face swap and one-click video deepfake with only a single image",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-23T06:09:07.050721+00:00",
+      "language": "Python",
+      "stars": "100,890"
+    },
+    {
+      "id": "0f2acb62b22c7ce9",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "excerpt": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-22T23:49:26+00:00",
+      "collectedAt": "2026-12-23T06:09:05.858168+00:00"
+    },
+    {
+      "id": "50cf734ff5980a81",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "excerpt": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-22T23:53:09+00:00",
+      "collectedAt": "2026-12-23T06:09:05.857692+00:00"
+    },
+    {
+      "id": "c25c9f08a59442b5",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "excerpt": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-22T23:57:20+00:00",
+      "collectedAt": "2026-12-23T06:09:05.857357+00:00"
+    },
+    {
+      "id": "09e764d8e7ce7bb5",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "excerpt": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-22T23:58:27+00:00",
+      "collectedAt": "2026-12-23T06:09:05.857087+00:00"
+    },
     {
       "id": "11edeb2fc40dbe2d",
       "sourceId": "builders",
@@ -11017,13 +11285,13 @@
       "kind": "builders",
       "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json",
       "enabled": true,
-      "status": "ok",
-      "count": 12,
-      "lastCheckedAt": "2026-12-22T06:48:35.923973+00:00",
-      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
+      "status": "empty",
+      "count": 0,
+      "lastCheckedAt": "2026-12-23T06:09:05.705154+00:00",
+      "message": "新增 0 条；跳过历史重复 12 条、上期前旧内容 27 条",
       "fetchedCount": 39,
-      "duplicateCount": 0,
-      "olderItemCount": 0
+      "duplicateCount": 12,
+      "olderItemCount": 27
     },
     {
       "id": "github",
@@ -11032,11 +11300,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 8,
-      "lastCheckedAt": "2026-12-22T06:48:36.183758+00:00",
-      "message": "新增 8 条；跳过历史重复 9 条、上期前旧内容 0 条",
-      "fetchedCount": 17,
-      "duplicateCount": 9,
+      "count": 9,
+      "lastCheckedAt": "2026-12-23T06:09:07.050742+00:00",
+      "message": "新增 9 条；跳过历史重复 11 条、上期前旧内容 0 条",
+      "fetchedCount": 20,
+      "duplicateCount": 11,
       "olderItemCount": 0
     },
     {
@@ -11046,12 +11314,12 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 3,
-      "lastCheckedAt": "2026-12-22T06:48:36.201056+00:00",
-      "message": "新增 3 条；跳过历史重复 3 条、上期前旧内容 0 条",
-      "fetchedCount": 6,
-      "duplicateCount": 3,
-      "olderItemCount": 0
+      "count": 4,
+      "lastCheckedAt": "2026-12-23T06:09:05.882898+00:00",
+      "message": "新增 4 条；跳过历史重复 4 条、上期前旧内容 1 条",
+      "fetchedCount": 9,
+      "duplicateCount": 4,
+      "olderItemCount": 1
     },
     {
       "id": "huggingface",
@@ -11059,23 +11327,23 @@
       "kind": "rss",
       "url": "https://huggingface.co/blog/feed.xml",
       "enabled": true,
-      "status": "ok",
-      "count": 2,
-      "lastCheckedAt": "2026-12-22T06:48:36.072711+00:00",
-      "message": "新增 2 条；跳过历史重复 0 条、上期前旧内容 0 条",
+      "status": "empty",
+      "count": 0,
+      "lastCheckedAt": "2026-12-23T06:09:05.800432+00:00",
+      "message": "新增 0 条；跳过历史重复 2 条、上期前旧内容 0 条",
       "fetchedCount": 2,
-      "duplicateCount": 0,
+      "duplicateCount": 2,
       "olderItemCount": 0
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 25 条，跳过历史重复 12 条、上期前旧内容 0 条",
+    "message": "4/4 个来源完成采集；新增 13 条，跳过历史重复 29 条、上期前旧内容 28 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-22T06:48:36.201916+00:00",
-    "date": "2026-12-22",
-    "newItemCount": 25,
-    "duplicateCount": 12,
-    "olderItemCount": 0
+    "lastAttemptAt": "2026-12-23T06:09:07.051762+00:00",
+    "date": "2026-12-23",
+    "newItemCount": 13,
+    "duplicateCount": 29,
+    "olderItemCount": 28
   }
 }
