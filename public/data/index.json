@@ -1,8 +1,114 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T06:09:07.051714+00:00",
+  "updatedAt": "2026-12-24T06:15:29.149910+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-24",
+      "date": "2026-12-24",
+      "createdAt": "2026-12-24T06:16:00.353167+00:00",
+      "collectedAt": "2026-12-24T06:15:28.914649+00:00",
+      "mode": "ai",
+      "itemCount": 15,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "If you wrote a sci-fi story for what the future would be like in an organization, it would basically be this.",
+          "url": "https://x.com/levie/status/2135623135399653613"
+        },
+        {
+          "id": "S2",
+          "title": "mlflow / mlflow",
+          "url": "https://github.com/mlflow/mlflow"
+        },
+        {
+          "id": "S3",
+          "title": "pydantic / pydantic",
+          "url": "https://github.com/pydantic/pydantic"
+        },
+        {
+          "id": "S4",
+          "title": "apache / kafka",
+          "url": "https://github.com/apache/kafka"
+        },
+        {
+          "id": "S5",
+          "title": "solidjs / solid",
+          "url": "https://github.com/solidjs/solid"
+        },
+        {
+          "id": "S6",
+          "title": "sveltejs / svelte",
+          "url": "https://github.com/sveltejs/svelte"
+        },
+        {
+          "id": "S7",
+          "title": "golang / go",
+          "url": "https://github.com/golang/go"
+        },
+        {
+          "id": "S8",
+          "title": "dmlc / xgboost",
+          "url": "https://github.com/dmlc/xgboost"
+        },
+        {
+          "id": "S9",
+          "title": "vllm-project / vllm",
+          "url": "https://github.com/vllm-project/vllm"
+        },
+        {
+          "id": "S10",
+          "title": "n8n-io / n8n",
+          "url": "https://github.com/n8n-io/n8n"
+        },
+        {
+          "id": "S11",
+          "title": "electron / electron",
+          "url": "https://github.com/electron/electron"
+        },
+        {
+          "id": "S12",
+          "title": "eslint / eslint",
+          "url": "https://github.com/eslint/eslint"
+        },
+        {
+          "id": "S13",
+          "title": "ruvnet / RuView",
+          "url": "https://github.com/ruvnet/RuView"
+        },
+        {
+          "id": "S14",
+          "title": "Quoting Boris Cherny",
+          "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+        },
+        {
+          "id": "S15",
+          "title": "Datasette Edit (Datasette Advent Day 23)",
+          "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+        }
+      ],
+      "itemIds": [
+        "41ed2374bb152f72",
+        "569f39c39ba7dbe7",
+        "6249314697cb9c14",
+        "6b26dc924771c4c1",
+        "f24914ddc22b6791",
+        "43d3ef9bd32addf2",
+        "9e3c81a59fa48cec",
+        "97805822503e1723",
+        "e8ba7172314e48e9",
+        "c37165a31cd3fc39",
+        "9910c84915e969d8",
+        "1ce554b3198255e9",
+        "b303b1e4141446e6",
+        "fde318c80e4b4db0",
+        "61805c940f9adc71"
+      ],
+      "title": "AI 日报：编码代理重塑迭代节奏，Datasette 推出浏览器数据库编辑工具",
+      "summary": "Anthropic 编码代理使用比例与路线图变化引发关注；Datasette Edit 支持浏览器内编辑 SQLite，并可选接入 AI。新增项目资料覆盖评估、推理与工作流工具，但不代表当日发布。[S14][S15][S2][S9][S10]",
+      "content": "## 今日重点\n\n### 编码代理的影响，从代码生成延伸至产品迭代\n\nSimon Willison 于 12 月 23 日摘引 Boris Cherny 的说法：Claude Code 在 2025 年 2 月推出时，Claude 编写的代码占 Anthropic 合入代码的低个位数百分比；引文所述当前比例已接近 100%。Cherny 还表示，自己已一年多没有手写代码。**这些是当事人陈述，所给资料未提供统计口径或独立核验。**[S14]\n\n比代码占比更值得关注的是规划方式的变化：Cherny 称，Claude Code 团队最初的六个月路线图用 4—6 个月完成，之后缩短至 2—3 个月、再到一个月；团队随后放弃长期路线图，转向改进迭代过程与判断下一步做什么。[S14]\n\n**编辑观察：**这段经验提示，采用编码代理可能不仅改变开发执行，也要求团队调整需求发现和规划节奏；但单一团队的自述不足以证明这一模式已普遍成立。[S14]\n\n## Builder 动态\n\n### Datasette Edit：在浏览器内创建、修改与清理 SQLite 文件\n\n12 月 23 日的介绍文章展示了 Datasette Edit。它由 Datasette Lite 演进而来，基于 WebAssembly 和 Pyodide，目标是通过完全在浏览器中运行的编辑工具，支持私有文件操作。[S15]\n\n- **基础能力：**创建、修改和清理 SQLite 数据库文件。[S15]\n- **可选 AI 能力：**通过 Datasette Agent 后端，使用用户已有的 OpenRouter 账户进行探索和清理操作。[S15]\n- **使用边界：**浏览器内编辑与可选 AI 后端是不同路径；资料不足以据此认定，启用 AI 后数据仍完全不离开浏览器。[S15]\n\n## 开源与工具观察\n\n以下是本次新增收录的项目资料，**均未提供发布时间，不能据此称为今日新建、新发布或刚完成升级，也无法判断热度变化。**[S2][S3][S8][S9][S10]\n\n| 项目 | 资料明确的定位 | 关注用途 |\n| --- | --- | --- |\n| MLflow | 面向代理、LLM 和机器学习模型的开源 AI 工程平台，涵盖调试、评估、监控、优化，以及成本和访问管理 | AI 应用工程化与运行管理。[S2] |\n| vLLM | 高吞吐、内存高效的大模型推理与服务引擎 | 大模型推理部署。[S9] |\n| n8n | 具有原生 AI 能力的 fair-code 工作流自动化平台，支持可视化与自定义代码、自托管或云端，以及 400 多项集成 | 工作流连接与自动化；不应将 fair-code 直接等同于通常意义上的开源许可。[S10] |\n| Pydantic | 使用 Python 类型提示进行数据验证 | Python 数据校验；条目未描述 AI 专属能力。[S3] |\n| XGBoost | 可扩展、可移植、分布式的梯度提升库，支持多种语言与计算环境 | 非 LLM 的机器学习工具链。[S8] |\n\n## 值得阅读与观察\n\n### “影子代理公司”是组织预测，不是已验证的行业现状\n\nAaron Levie 在 12 月 23 日的帖子中，引用了将 Anthropic 描述为“数千名人类管理规模约十倍、工作更快的 AI 代理影子公司”的说法，并预测信息密集型企业未来也需要采用类似方式。他提出的五至十年普及判断属于个人预测，所给资料没有提供支撑这一时间表的数据。[S1]\n\n将这篇评论与 Cherny 的团队经验并读，可以提出一个后续观察问题：**当代码生成越来越自动化，组织如何安排任务分配、成果验收与产品决策？**现有材料提供了个案和观点，尚不能回答这一变化在行业中有多普遍。[S1][S14]"
+    },
     {
       "id": "daily-2026-12-23",
       "date": "2026-12-23",
@@ -3803,6 +3909,212 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "41ed2374bb152f72",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "If you wrote a sci-fi story for what the future would be like in an organization, it would basically be this.",
+      "url": "https://x.com/levie/status/2135623135399653613",
+      "excerpt": "If you wrote a sci-fi story for what the future would be like in an organization, it would basically be this. But it’s real, and really happening in 2026. And probably provides a brief glimpse into the future.\n\n“When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.”\n\nAny organization whose value proposition is tied to the delivery of value tied to information (code, games, media, research, IP, and so on) will inevitably need to operate on some way similar to this in the future to stay competitive.\n\nWe’re in for a complete rewrite of how companies are organized, how they collaborate, how they produce and process knowledge, and more. Right now this is basically how the top .01% of AI-pilled companies operate, but it’s not inconceivable that it’s what any information-heavy business will be doing in 5-10 years.",
+      "author": "Aaron Levie",
+      "publishedAt": "2026-12-23T06:26:48.000Z",
+      "collectedAt": "2026-12-24T06:15:28.940880+00:00",
+      "likes": 2,
+      "handle": "levie"
+    },
+    {
+      "id": "569f39c39ba7dbe7",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "mlflow / mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "excerpt": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-24T06:15:29.090922+00:00",
+      "language": "Python",
+      "stars": "29,730"
+    },
+    {
+      "id": "6249314697cb9c14",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "pydantic / pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "excerpt": "Data validation using Python type hints",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-24T06:15:29.091175+00:00",
+      "language": "Python",
+      "stars": "30,284"
+    },
+    {
+      "id": "6b26dc924771c4c1",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "apache / kafka",
+      "url": "https://github.com/apache/kafka",
+      "excerpt": "Apache Kafka - A distributed event streaming platform",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-24T06:15:29.091377+00:00",
+      "language": "Java",
+      "stars": "34,495"
+    },
+    {
+      "id": "f24914ddc22b6791",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "solidjs / solid",
+      "url": "https://github.com/solidjs/solid",
+      "excerpt": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-24T06:15:29.091598+00:00",
+      "language": "TypeScript",
+      "stars": "37,236"
+    },
+    {
+      "id": "43d3ef9bd32addf2",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "sveltejs / svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "excerpt": "web development for the rest of us",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-24T06:15:29.091819+00:00",
+      "language": "JavaScript",
+      "stars": "90,278"
+    },
+    {
+      "id": "9e3c81a59fa48cec",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "golang / go",
+      "url": "https://github.com/golang/go",
+      "excerpt": "The Go programming language",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-24T06:15:29.092013+00:00",
+      "language": "Go",
+      "stars": "138,444"
+    },
+    {
+      "id": "97805822503e1723",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "dmlc / xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "excerpt": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-24T06:15:29.092201+00:00",
+      "language": "C++",
+      "stars": "29,202"
+    },
+    {
+      "id": "e8ba7172314e48e9",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "vllm-project / vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "excerpt": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-24T06:15:29.092424+00:00",
+      "language": "Python",
+      "stars": "99,461"
+    },
+    {
+      "id": "c37165a31cd3fc39",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "n8n-io / n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "excerpt": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-24T06:15:29.092637+00:00",
+      "language": "TypeScript",
+      "stars": "215,240"
+    },
+    {
+      "id": "9910c84915e969d8",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "electron / electron",
+      "url": "https://github.com/electron/electron",
+      "excerpt": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-24T06:15:29.092834+00:00",
+      "language": "C++",
+      "stars": "124,564"
+    },
+    {
+      "id": "1ce554b3198255e9",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "eslint / eslint",
+      "url": "https://github.com/eslint/eslint",
+      "excerpt": "Find and fix problems in your JavaScript code.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-24T06:15:29.093048+00:00",
+      "language": "JavaScript",
+      "stars": "27,794"
+    },
+    {
+      "id": "b303b1e4141446e6",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "ruvnet / RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "excerpt": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-24T06:15:29.093237+00:00",
+      "language": "Rust",
+      "stars": "110,198"
+    },
+    {
+      "id": "fde318c80e4b4db0",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "excerpt": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. — Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-23T10:29:47+00:00",
+      "collectedAt": "2026-12-24T06:15:29.137347+00:00"
+    },
+    {
+      "id": "61805c940f9adc71",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "excerpt": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-23T23:55:15+00:00",
+      "collectedAt": "2026-12-24T06:15:29.136887+00:00"
+    },
     {
       "id": "a8aa454524811729",
       "sourceId": "github",
@@ -11285,13 +11597,13 @@
       "kind": "builders",
       "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json",
       "enabled": true,
-      "status": "empty",
-      "count": 0,
-      "lastCheckedAt": "2026-12-23T06:09:05.705154+00:00",
-      "message": "新增 0 条；跳过历史重复 12 条、上期前旧内容 27 条",
-      "fetchedCount": 39,
-      "duplicateCount": 12,
-      "olderItemCount": 27
+      "status": "ok",
+      "count": 1,
+      "lastCheckedAt": "2026-12-24T06:15:28.941039+00:00",
+      "message": "新增 1 条；跳过历史重复 0 条、上期前旧内容 28 条",
+      "fetchedCount": 29,
+      "duplicateCount": 0,
+      "olderItemCount": 28
     },
     {
       "id": "github",
@@ -11300,11 +11612,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 9,
-      "lastCheckedAt": "2026-12-23T06:09:07.050742+00:00",
-      "message": "新增 9 条；跳过历史重复 11 条、上期前旧内容 0 条",
-      "fetchedCount": 20,
-      "duplicateCount": 11,
+      "count": 12,
+      "lastCheckedAt": "2026-12-24T06:15:29.095466+00:00",
+      "message": "新增 12 条；跳过历史重复 4 条、上期前旧内容 0 条",
+      "fetchedCount": 23,
+      "duplicateCount": 4,
       "olderItemCount": 0
     },
     {
@@ -11314,12 +11626,12 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 4,
-      "lastCheckedAt": "2026-12-23T06:09:05.882898+00:00",
-      "message": "新增 4 条；跳过历史重复 4 条、上期前旧内容 1 条",
+      "count": 2,
+      "lastCheckedAt": "2026-12-24T06:15:29.149301+00:00",
+      "message": "新增 2 条；跳过历史重复 7 条、上期前旧内容 0 条",
       "fetchedCount": 9,
-      "duplicateCount": 4,
-      "olderItemCount": 1
+      "duplicateCount": 7,
+      "olderItemCount": 0
     },
     {
       "id": "huggingface",
@@ -11329,7 +11641,7 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-12-23T06:09:05.800432+00:00",
+      "lastCheckedAt": "2026-12-24T06:15:29.109860+00:00",
       "message": "新增 0 条；跳过历史重复 2 条、上期前旧内容 0 条",
       "fetchedCount": 2,
       "duplicateCount": 2,
@@ -11338,12 +11650,12 @@
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 13 条，跳过历史重复 29 条、上期前旧内容 28 条",
+    "message": "4/4 个来源完成采集；新增 15 条，跳过历史重复 13 条、上期前旧内容 28 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-23T06:09:07.051762+00:00",
-    "date": "2026-12-23",
-    "newItemCount": 13,
-    "duplicateCount": 29,
+    "lastAttemptAt": "2026-12-24T06:15:29.149927+00:00",
+    "date": "2026-12-24",
+    "newItemCount": 15,
+    "duplicateCount": 13,
     "olderItemCount": 28
   }
 }
