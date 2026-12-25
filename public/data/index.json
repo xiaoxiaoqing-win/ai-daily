@@ -1,8 +1,102 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T06:15:29.149910+00:00",
+  "updatedAt": "2026-12-25T06:14:20.382806+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-25",
+      "date": "2026-12-25",
+      "createdAt": "2026-12-25T06:14:47.548477+00:00",
+      "collectedAt": "2026-12-25T06:14:20.042455+00:00",
+      "mode": "ai",
+      "itemCount": 13,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "this makes a few assumptions, some of which were never true and some no longer true.",
+          "url": "https://x.com/realmadhuguru/status/2135985067834876224"
+        },
+        {
+          "id": "S2",
+          "title": "google-gemini / demolab",
+          "url": "https://github.com/google-gemini/demolab"
+        },
+        {
+          "id": "S3",
+          "title": "stablyai / orca",
+          "url": "https://github.com/stablyai/orca"
+        },
+        {
+          "id": "S4",
+          "title": "kalil0321 / reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer"
+        },
+        {
+          "id": "S5",
+          "title": "f / prompts.chat",
+          "url": "https://github.com/f/prompts.chat"
+        },
+        {
+          "id": "S6",
+          "title": "BerriAI / litellm",
+          "url": "https://github.com/BerriAI/litellm"
+        },
+        {
+          "id": "S7",
+          "title": "anthropics / skills",
+          "url": "https://github.com/anthropics/skills"
+        },
+        {
+          "id": "S8",
+          "title": "pingdotgg / t3code",
+          "url": "https://github.com/pingdotgg/t3code"
+        },
+        {
+          "id": "S9",
+          "title": "anthropics / sandbox-runtime",
+          "url": "https://github.com/anthropics/sandbox-runtime"
+        },
+        {
+          "id": "S10",
+          "title": "pydantic / monty",
+          "url": "https://github.com/pydantic/monty"
+        },
+        {
+          "id": "S11",
+          "title": "Thysrael / Horizon",
+          "url": "https://github.com/Thysrael/Horizon"
+        },
+        {
+          "id": "S12",
+          "title": "x119 / OpenIHU",
+          "url": "https://github.com/x119/OpenIHU"
+        },
+        {
+          "id": "S13",
+          "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+          "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+        }
+      ],
+      "itemIds": [
+        "330b6a2b0d9b2bb1",
+        "f24acf4da159a53a",
+        "0a8884baa5f55aa6",
+        "7c297d14c8b362d9",
+        "1643157b768c76e7",
+        "dab892839df45099",
+        "82a901da1b9bedec",
+        "553e1cc54ebc8182",
+        "deec1081721e2a55",
+        "1fd729751fd7a243",
+        "eeed1c410282f5ab",
+        "e94298b6e2b3e93e",
+        "8fa5dc6547451b69"
+      ],
+      "title": "AI 日报：Agent 工具链、运行隔离与软件自建讨论",
+      "summary": "本批新增涵盖 Agent 技能、远程控制、模型网关与运行隔离工具。[S2][S3][S6][S9] 另有 SQLite 分享实践，以及 AI 自建软件对 SaaS 的影响讨论。[S13][S1]",
+      "content": "> 本期仅整理本次新增资料。仓库条目均未提供发布时间，下文不将收录视为今日创建、发布或更新。\n\n## 今日重点：AI 代码执行的隔离工具\n\n- **anthropics/sandbox-runtime**：仓库介绍称，它可在操作系统层面对任意进程施加文件系统与网络限制，无需容器。其关注点是进程运行权限的约束。[S9]\n- **pydantic/monty**：定位为面向 AI 生成代码的 Python 沙箱，使用 Rust 编写。[S10]\n\n**观察**：两者分别从进程权限与 Python 执行环境切入隔离问题；但现有材料只有项目简介，不足以判断其安全保证、兼容范围或生产可用性。[S9][S10]\n\n## Builder 动态\n\n### 技能与演示复现\n\n- **google-gemini/demolab**：收录用于构建、复现 Gemini 模型演示的技能、提示词与脚本。对希望了解演示如何搭建的开发者，这是本批资料中直接相关的入口。[S2]\n- **anthropics/skills**：Agent Skills 的公开仓库；当前材料未提供具体技能清单或版本变更，不能据此判断新增能力。[S7]\n\n### 多工具控制与访问\n\n- **stablyai/orca**：介绍称可使用自己的订阅运行一组机器人，列举 Claude Code、Grok、Agy、Codex，并提供桌面、移动端与远程运行环境。[S3]\n- **pingdotgg/t3code**：定位于从电脑或手机控制 Claude Code、Codex 等工具。与 Orca 相比，两者简介都强调跨设备使用，但现有证据不足以比较功能深度。[S8][S3]\n- **kalil0321/reverse-api-engineer**：目标是将网站逆向整理为带类型的 API 客户端，标注支持 Claude Code、Codex、Cursor 和 OpenCode。对“任意网站”的适用范围，本批材料没有提供验证。[S4]\n\n### 模型接入与工作流资源\n\n- **BerriAI/litellm**：AI Gateway，介绍包含 Rust 核心、Python SDK，以及通过 OpenAI 或原生格式调用 100 多个 LLM API 的能力；同时列出成本追踪、护栏、负载均衡和日志功能。其性能宣传未附测试数据。[S6]\n- **f/prompts.chat**：原名 Awesome ChatGPT Prompts，支持社区分享、发现和收藏提示词，并提供组织自托管选项。简介宣称的“完整隐私”不等同于经过验证的部署安全保证。[S5]\n- **Thysrael/Horizon**：定位为个人 AI 新闻雷达，可生成中英文每日简报；本批材料没有披露其信息筛选、核验或摘要质量评估方式。[S11]\n\n## 值得阅读\n\n### SQLite 分享：借助 AT Protocol 分发数据库\n\nSimon Willison 于 **12 月 24 日**介绍 Alex Garcia 的 **dbshare.town**：该项目使用支撑 Bluesky 的 AT Protocol 发布 SQLite 数据库，并与 Datasette Lite 集成。来源还指出，借助这一架构，运营 dbshare.town 的 Alex 无需自行托管被分享的文件。[S13]\n\n**阅读价值**：这是一则关于数据库发布、浏览工具集成，以及服务运营与文件托管分离的具体案例，而非模型发布新闻。[S13]\n\n### AI 自建软件会如何影响 SaaS？\n\n一则 **12 月 24 日**的讨论提出：AI 可能让更小的内部团队持续迭代自建软件，而非只能依赖 SaaS 厂商的统一产品路线。作者并不认为 SaaS 会突然消失，而是预测弱势产品先退出，随后出现 AI 原生的专业软件或 Agent。[S1]\n\n**需区分观点与事实**：其中“软件可在极少人工监督下自我改进”“个性化软件的安全问题很快会解决”均属于作者判断，材料未提供验证依据。值得继续观察的是自建软件的维护成本、安全责任与持续迭代能力，而非据此认定 SaaS 已被替代。[S1]"
+    },
     {
       "id": "daily-2026-12-24",
       "date": "2026-12-24",
@@ -3909,6 +4003,186 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "330b6a2b0d9b2bb1",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "this makes a few assumptions, some of which were never true and some no longer true.",
+      "url": "https://x.com/realmadhuguru/status/2135985067834876224",
+      "excerpt": "this makes a few assumptions, some of which were never true and some no longer true. \n1/ iteration with care and collective focus - most saas company iteration has historically focused on winning their next target customer segment while retaining existing customers. the result has been atrocious UX for all, with customers staying cos they’re stuck with the product.\n\nWith AI, much smaller in house teams can actually iterate with care, focus and velocity on their home grown software.\n\n2/ if you build with AI, it will be static while saas companies’ version rapidly iterates: not quite cos it will be trivial to build self improving software with minimal human supervision.\nYes, saas companies can do this too but there far too much baggage for them to move to this way of operating - I just don’t see it happening with the incumbents.\n\n3/ security will be a challenge in personalized software - I think this is true with what we know today, but suspect this will be solved soon as well.\n\nI don’t think saas dies a sudden death - there will still be room for specialization … first there will be a period where the weak fall off, and then AI native versions of specialized software / agents emerge.",
+      "author": "Madhu Guru",
+      "publishedAt": "2026-12-24T06:24:59.000Z",
+      "collectedAt": "2026-12-25T06:14:20.091853+00:00",
+      "likes": 0,
+      "handle": "realmadhuguru"
+    },
+    {
+      "id": "f24acf4da159a53a",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "google-gemini / demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "excerpt": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-25T06:14:20.294985+00:00",
+      "language": "JavaScript",
+      "stars": "9,593"
+    },
+    {
+      "id": "0a8884baa5f55aa6",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "stablyai / orca",
+      "url": "https://github.com/stablyai/orca",
+      "excerpt": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-25T06:14:20.296162+00:00",
+      "language": "TypeScript",
+      "stars": "211,658"
+    },
+    {
+      "id": "7c297d14c8b362d9",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "kalil0321 / reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "excerpt": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-25T06:14:20.296432+00:00",
+      "language": "Python",
+      "stars": "10,415"
+    },
+    {
+      "id": "1643157b768c76e7",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "f / prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "excerpt": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-25T06:14:20.296735+00:00",
+      "language": "MDX",
+      "stars": "181,311"
+    },
+    {
+      "id": "dab892839df45099",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "BerriAI / litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "excerpt": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-25T06:14:20.297651+00:00",
+      "language": "Python",
+      "stars": "65,839"
+    },
+    {
+      "id": "82a901da1b9bedec",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "anthropics / skills",
+      "url": "https://github.com/anthropics/skills",
+      "excerpt": "Public repository for Agent Skills",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-25T06:14:20.298298+00:00",
+      "language": "Python",
+      "stars": "212,012"
+    },
+    {
+      "id": "553e1cc54ebc8182",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "pingdotgg / t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "excerpt": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-25T06:14:20.298569+00:00",
+      "language": "TypeScript",
+      "stars": "111,281"
+    },
+    {
+      "id": "deec1081721e2a55",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "anthropics / sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "excerpt": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-25T06:14:20.298872+00:00",
+      "language": "TypeScript",
+      "stars": "8,477"
+    },
+    {
+      "id": "1fd729751fd7a243",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "pydantic / monty",
+      "url": "https://github.com/pydantic/monty",
+      "excerpt": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-25T06:14:20.299214+00:00",
+      "language": "Rust",
+      "stars": "9,936"
+    },
+    {
+      "id": "eeed1c410282f5ab",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "Thysrael / Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "excerpt": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-25T06:14:20.299475+00:00",
+      "language": "Python",
+      "stars": "17,212"
+    },
+    {
+      "id": "e94298b6e2b3e93e",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "x119 / OpenIHU",
+      "url": "https://github.com/x119/OpenIHU",
+      "excerpt": "Take control of your Volvo.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-25T06:14:20.299726+00:00",
+      "language": "Python",
+      "stars": "262"
+    },
+    {
+      "id": "8fa5dc6547451b69",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "excerpt": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , bluesky",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-24T22:58:15+00:00",
+      "collectedAt": "2026-12-25T06:14:20.364064+00:00"
+    },
     {
       "id": "41ed2374bb152f72",
       "sourceId": "builders",
@@ -11599,11 +11873,11 @@
       "enabled": true,
       "status": "ok",
       "count": 1,
-      "lastCheckedAt": "2026-12-24T06:15:28.941039+00:00",
-      "message": "新增 1 条；跳过历史重复 0 条、上期前旧内容 28 条",
-      "fetchedCount": 29,
+      "lastCheckedAt": "2026-12-25T06:14:20.092209+00:00",
+      "message": "新增 1 条；跳过历史重复 0 条、上期前旧内容 33 条",
+      "fetchedCount": 34,
       "duplicateCount": 0,
-      "olderItemCount": 28
+      "olderItemCount": 33
     },
     {
       "id": "github",
@@ -11612,11 +11886,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 12,
-      "lastCheckedAt": "2026-12-24T06:15:29.095466+00:00",
-      "message": "新增 12 条；跳过历史重复 4 条、上期前旧内容 0 条",
-      "fetchedCount": 23,
-      "duplicateCount": 4,
+      "count": 11,
+      "lastCheckedAt": "2026-12-25T06:14:20.299743+00:00",
+      "message": "新增 11 条；跳过历史重复 7 条、上期前旧内容 0 条",
+      "fetchedCount": 18,
+      "duplicateCount": 7,
       "olderItemCount": 0
     },
     {
@@ -11626,11 +11900,11 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 2,
-      "lastCheckedAt": "2026-12-24T06:15:29.149301+00:00",
-      "message": "新增 2 条；跳过历史重复 7 条、上期前旧内容 0 条",
-      "fetchedCount": 9,
-      "duplicateCount": 7,
+      "count": 1,
+      "lastCheckedAt": "2026-12-25T06:14:20.382124+00:00",
+      "message": "新增 1 条；跳过历史重复 6 条、上期前旧内容 0 条",
+      "fetchedCount": 7,
+      "duplicateCount": 6,
       "olderItemCount": 0
     },
     {
@@ -11641,21 +11915,21 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-12-24T06:15:29.109860+00:00",
-      "message": "新增 0 条；跳过历史重复 2 条、上期前旧内容 0 条",
-      "fetchedCount": 2,
-      "duplicateCount": 2,
+      "lastCheckedAt": "2026-12-25T06:14:20.342536+00:00",
+      "message": "时间窗口内暂无新内容",
+      "fetchedCount": 0,
+      "duplicateCount": 0,
       "olderItemCount": 0
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 15 条，跳过历史重复 13 条、上期前旧内容 28 条",
+    "message": "4/4 个来源完成采集；新增 13 条，跳过历史重复 13 条、上期前旧内容 33 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-24T06:15:29.149927+00:00",
-    "date": "2026-12-24",
-    "newItemCount": 15,
+    "lastAttemptAt": "2026-12-25T06:14:20.382830+00:00",
+    "date": "2026-12-25",
+    "newItemCount": 13,
     "duplicateCount": 13,
-    "olderItemCount": 28
+    "olderItemCount": 33
   }
 }
