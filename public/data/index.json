@@ -1,8 +1,72 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T06:14:20.382806+00:00",
+  "updatedAt": "2026-12-26T06:01:54.485786+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-26",
+      "date": "2026-12-26",
+      "createdAt": "2026-12-26T06:01:55.779838+00:00",
+      "collectedAt": "2026-12-26T06:01:54.197391+00:00",
+      "mode": "collection",
+      "itemCount": 8,
+      "sourceCount": 2,
+      "references": [
+        {
+          "id": "S1",
+          "title": "ccch1mneyyy / dsh-Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go"
+        },
+        {
+          "id": "S2",
+          "title": "Gamer92000 / echo-dot-assist",
+          "url": "https://github.com/Gamer92000/echo-dot-assist"
+        },
+        {
+          "id": "S3",
+          "title": "ccch1mneyyy / dsh-TUI",
+          "url": "https://github.com/ccch1mneyyy/dsh-TUI"
+        },
+        {
+          "id": "S4",
+          "title": "armanlife / arman-vpn-client",
+          "url": "https://github.com/armanlife/arman-vpn-client"
+        },
+        {
+          "id": "S5",
+          "title": "0x0funky / agent-sprite-forge",
+          "url": "https://github.com/0x0funky/agent-sprite-forge"
+        },
+        {
+          "id": "S6",
+          "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+        },
+        {
+          "id": "S7",
+          "title": "Pelican brass band Christmas carols",
+          "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
+        },
+        {
+          "id": "S8",
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+        }
+      ],
+      "itemIds": [
+        "52ed5fcd54e4c7b1",
+        "7bd5a2b570efc0f6",
+        "960c278c839eccc6",
+        "e313ccc559046a7e",
+        "359808d7ce0b692e",
+        "ab31e03bd1d23021",
+        "6808078777b57734",
+        "6cd86eead6df6077"
+      ],
+      "title": "AI 信息速递 · 原文汇编",
+      "summary": "汇集 8 条 Builder 动态、开源项目与订阅更新。尚未进行 AI 分析。",
+      "content": "## ccch1mneyyy / dsh-Go\n\ndsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。\n\n来源：GitHub Trending [S1]\n\n## Gamer92000 / echo-dot-assist\n\nTurn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.\n\n来源：GitHub Trending [S2]\n\n## ccch1mneyyy / dsh-TUI\n\nDSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装\n\n来源：GitHub Trending [S3]\n\n## armanlife / arman-vpn-client\n\nUnofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.\n\n来源：GitHub Trending [S4]\n\n## 0x0funky / agent-sprite-forge\n\nAgent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.\n\n来源：GitHub Trending [S5]\n\n## How I build and release Datasette plugins (Datasette Advent Day 25)\n\nHow I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette\n\n来源：Simon Willison [S6]\n\n## Pelican brass band Christmas carols\n\nFor Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude\n\n来源：Simon Willison [S7]\n\n## Quoting Sholto Douglas, Anthropic\n\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" Tags: ai-ethics , anthropic , claude , generative-ai , ai , llms\n\n来源：Simon Willison [S8]"
+    },
     {
       "id": "daily-2026-12-25",
       "date": "2026-12-25",
@@ -4003,6 +4067,112 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "52ed5fcd54e4c7b1",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "ccch1mneyyy / dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "excerpt": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-26T06:01:54.423044+00:00",
+      "language": "Dart",
+      "stars": "78,252"
+    },
+    {
+      "id": "7bd5a2b570efc0f6",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "Gamer92000 / echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "excerpt": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-26T06:01:54.424408+00:00",
+      "language": "C",
+      "stars": "3,838"
+    },
+    {
+      "id": "960c278c839eccc6",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "ccch1mneyyy / dsh-TUI",
+      "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+      "excerpt": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-26T06:01:54.424615+00:00",
+      "language": "TypeScript",
+      "stars": "9,730"
+    },
+    {
+      "id": "e313ccc559046a7e",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "armanlife / arman-vpn-client",
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "excerpt": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-26T06:01:54.425065+00:00",
+      "language": "Go",
+      "stars": "2,586"
+    },
+    {
+      "id": "359808d7ce0b692e",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "0x0funky / agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "excerpt": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-26T06:01:54.425725+00:00",
+      "language": "Python",
+      "stars": "7,538"
+    },
+    {
+      "id": "ab31e03bd1d23021",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "excerpt": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-25T11:31:54+00:00",
+      "collectedAt": "2026-12-26T06:01:54.472428+00:00"
+    },
+    {
+      "id": "6808078777b57734",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "excerpt": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-25T15:45:33+00:00",
+      "collectedAt": "2026-12-26T06:01:54.472038+00:00"
+    },
+    {
+      "id": "6cd86eead6df6077",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "excerpt": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\" Tags: ai-ethics , anthropic , claude , generative-ai , ai , llms",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-26T05:10:47+00:00",
+      "collectedAt": "2026-12-26T06:01:54.471732+00:00"
+    },
     {
       "id": "330b6a2b0d9b2bb1",
       "sourceId": "builders",
@@ -11871,13 +12041,13 @@
       "kind": "builders",
       "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json",
       "enabled": true,
-      "status": "ok",
-      "count": 1,
-      "lastCheckedAt": "2026-12-25T06:14:20.092209+00:00",
-      "message": "新增 1 条；跳过历史重复 0 条、上期前旧内容 33 条",
-      "fetchedCount": 34,
+      "status": "empty",
+      "count": 0,
+      "lastCheckedAt": "2026-12-26T06:01:54.258936+00:00",
+      "message": "新增 0 条；跳过历史重复 0 条、上期前旧内容 26 条",
+      "fetchedCount": 26,
       "duplicateCount": 0,
-      "olderItemCount": 33
+      "olderItemCount": 26
     },
     {
       "id": "github",
@@ -11886,11 +12056,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 11,
-      "lastCheckedAt": "2026-12-25T06:14:20.299743+00:00",
-      "message": "新增 11 条；跳过历史重复 7 条、上期前旧内容 0 条",
-      "fetchedCount": 18,
-      "duplicateCount": 7,
+      "count": 5,
+      "lastCheckedAt": "2026-12-26T06:01:54.425939+00:00",
+      "message": "新增 5 条；跳过历史重复 9 条、上期前旧内容 0 条",
+      "fetchedCount": 14,
+      "duplicateCount": 9,
       "olderItemCount": 0
     },
     {
@@ -11900,11 +12070,11 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 1,
-      "lastCheckedAt": "2026-12-25T06:14:20.382124+00:00",
-      "message": "新增 1 条；跳过历史重复 6 条、上期前旧内容 0 条",
-      "fetchedCount": 7,
-      "duplicateCount": 6,
+      "count": 3,
+      "lastCheckedAt": "2026-12-26T06:01:54.485286+00:00",
+      "message": "新增 3 条；跳过历史重复 3 条、上期前旧内容 0 条",
+      "fetchedCount": 6,
+      "duplicateCount": 3,
       "olderItemCount": 0
     },
     {
@@ -11915,7 +12085,7 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-12-25T06:14:20.342536+00:00",
+      "lastCheckedAt": "2026-12-26T06:01:54.456300+00:00",
       "message": "时间窗口内暂无新内容",
       "fetchedCount": 0,
       "duplicateCount": 0,
@@ -11924,12 +12094,13 @@
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 13 条，跳过历史重复 13 条、上期前旧内容 33 条",
+    "message": "4/4 个来源完成采集；新增 8 条，跳过历史重复 12 条、上期前旧内容 26 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-25T06:14:20.382830+00:00",
-    "date": "2026-12-25",
-    "newItemCount": 13,
-    "duplicateCount": 13,
-    "olderItemCount": 33
+    "lastAttemptAt": "2026-12-26T06:01:54.485802+00:00",
+    "date": "2026-12-26",
+    "newItemCount": 8,
+    "duplicateCount": 12,
+    "olderItemCount": 26,
+    "aiError": "AI 接口返回 HTTP 429，请检查密钥、模型及接口地址"
   }
 }
