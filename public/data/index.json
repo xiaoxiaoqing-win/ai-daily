@@ -1,8 +1,150 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T05:53:34.121198+00:00",
+  "updatedAt": "2026-12-28T06:47:46.536082+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-28",
+      "date": "2026-12-28",
+      "createdAt": "2026-12-28T06:47:47.669129+00:00",
+      "collectedAt": "2026-12-28T06:47:46.257679+00:00",
+      "mode": "collection",
+      "itemCount": 21,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "as a 90s kid this is how the actors in the new Harry Potter look to me https://t.co/sEkB7pNv5Y",
+          "url": "https://x.com/danshipper/status/2137112234497323150"
+        },
+        {
+          "id": "S2",
+          "title": "Bro created a virtual H1-B body shop 😭 https://t.co/wKGpjnOzTQ",
+          "url": "https://x.com/amasad/status/2137255081410220336"
+        },
+        {
+          "id": "S3",
+          "title": "If you’re working on updating your portfolio over the holidays, here’s a complete walkthrough of how I did min",
+          "url": "https://x.com/zarazhangrui/status/2137260966073315378"
+        },
+        {
+          "id": "S4",
+          "title": "seeking 200m to buy a hotel",
+          "url": "https://x.com/swyx/status/2137264037499129965"
+        },
+        {
+          "id": "S5",
+          "title": "HN's single box architecture is completely unchanged in the last 10 years, now handling 70M visits/day from hu",
+          "url": "https://x.com/swyx/status/2137315027711643712"
+        },
+        {
+          "id": "S6",
+          "title": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+          "url": "https://x.com/thsottiaux/status/2137338978378641753"
+        },
+        {
+          "id": "S7",
+          "title": "Nothing makes me roll my eyes more than seeing all the gamers on Reddit say AI can't create anything good. How",
+          "url": "https://x.com/petergyang/status/2137339572547883505"
+        },
+        {
+          "id": "S8",
+          "title": "Mountain Dew solved P vs NP. This must be the zk-SNARK of their Lean proof https://t.co/fTE6mCveTX",
+          "url": "https://x.com/rauchg/status/2137359316642562251"
+        },
+        {
+          "id": "S9",
+          "title": "Claude Projects is great for coding apps and games because it lets you work on multiple features at once.",
+          "url": "https://x.com/petergyang/status/2137393998381953215"
+        },
+        {
+          "id": "S10",
+          "title": "The agent bitter lesson is a very real thing. The half-life on the scaffolding you build to make your agents e",
+          "url": "https://x.com/levie/status/2137398295471509893"
+        },
+        {
+          "id": "S11",
+          "title": "https://t.co/mW6XdffqHk",
+          "url": "https://x.com/zarazhangrui/status/2137427358621786331"
+        },
+        {
+          "id": "S12",
+          "title": "Vercel’s 2027 product lineup is mouth-watering. Some things you’ve been longing for, some that will surprise y",
+          "url": "https://x.com/rauchg/status/2137429404385182045"
+        },
+        {
+          "id": "S13",
+          "title": "Panniantong / Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach"
+        },
+        {
+          "id": "S14",
+          "title": "openai / whisper",
+          "url": "https://github.com/openai/whisper"
+        },
+        {
+          "id": "S15",
+          "title": "yushui2022 / Moltskin-Browser",
+          "url": "https://github.com/yushui2022/Moltskin-Browser"
+        },
+        {
+          "id": "S16",
+          "title": "HeyPuter / everything",
+          "url": "https://github.com/HeyPuter/everything"
+        },
+        {
+          "id": "S17",
+          "title": "lusor-ai / lusor",
+          "url": "https://github.com/lusor-ai/lusor"
+        },
+        {
+          "id": "S18",
+          "title": "NVIDIA / warp",
+          "url": "https://github.com/NVIDIA/warp"
+        },
+        {
+          "id": "S19",
+          "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+          "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+        },
+        {
+          "id": "S20",
+          "title": "Endings and Beginnings",
+          "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+        },
+        {
+          "id": "S21",
+          "title": "Publishing Git repos with a static site generator",
+          "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
+        }
+      ],
+      "itemIds": [
+        "a54116303f8f8587",
+        "8fc7d2643679f87a",
+        "960570e31ad720cb",
+        "891b396a6a519c18",
+        "74c3dfa510aca06c",
+        "333d3db88144cd3c",
+        "bb4dabbc8361c4d1",
+        "b9655e509c3ceecf",
+        "d5f21baf007e9916",
+        "965ac1a5890575db",
+        "d67e0eda2df22dd5",
+        "a56134de15cf007e",
+        "b6bb9341088f0954",
+        "24d2ebb24ff35b75",
+        "24298949f1e6504f",
+        "b63ec4ca9baf12ed",
+        "29f89b369e4af1e0",
+        "bec68bd795809b5e",
+        "57aa2403c8e75b79",
+        "e47576676425218a",
+        "bd28c6e529969bc7"
+      ],
+      "title": "AI 信息速递 · 原文汇编",
+      "summary": "汇集 21 条 Builder 动态、开源项目与订阅更新。尚未进行 AI 分析。",
+      "content": "## as a 90s kid this is how the actors in the new Harry Potter look to me https://t.co/sEkB7pNv5Y\n\nas a 90s kid this is how the actors in the new Harry Potter look to me https://t.co/sEkB7pNv5Y\n\n来源：Follow Builders [S1]\n\n## Bro created a virtual H1-B body shop 😭 https://t.co/wKGpjnOzTQ\n\nBro created a virtual H1-B body shop 😭 https://t.co/wKGpjnOzTQ\n\n来源：Follow Builders [S2]\n\n## If you’re working on updating your portfolio over the holidays, here’s a complete walkthrough of how I did min\n\nIf you’re working on updating your portfolio over the holidays, here’s a complete walkthrough of how I did mine… (https://t.co/8UwBYBxLHn) https://t.co/rgsna7WnkV\n\n来源：Follow Builders [S3]\n\n## seeking 200m to buy a hotel\n\nseeking 200m to buy a hotel\n\n(i have a very specific hotel in mind, want to start high end) https://t.co/te6co46mQa https://t.co/V1n2CgJvdm\n\n来源：Follow Builders [S4]\n\n## HN's single box architecture is completely unchanged in the last 10 years, now handling 70M visits/day from hu\n\nHN's single box architecture is completely unchanged in the last 10 years, now handling 70M visits/day from humans and agents.\n\nCPU: Intel(R) Xeon(R) CPU E5-2637 v4 @ 3.50GHz (3500.07-MHz K8-class CPU)\n\nFreeBSD/SMP: 2 package(s) x 4 core(s) x 2 hardware threads\n \nMirrored SSDs for data, mirrored magnetic for logs (UFS)\n\n来源：Follow Builders [S5]\n\n## At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.\n\nAt 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.\n\n来源：Follow Builders [S6]\n\n## Nothing makes me roll my eyes more than seeing all the gamers on Reddit say AI can't create anything good. How\n\nNothing makes me roll my eyes more than seeing all the gamers on Reddit say AI can't create anything good. How much of a luddite do you have to be to be so in denial.\n\n来源：Follow Builders [S7]\n\n## Mountain Dew solved P vs NP. This must be the zk-SNARK of their Lean proof https://t.co/fTE6mCveTX\n\nMountain Dew solved P vs NP. This must be the zk-SNARK of their Lean proof https://t.co/fTE6mCveTX\n\n来源：Follow Builders [S8]\n\n## Claude Projects is great for coding apps and games because it lets you work on multiple features at once.\n\nClaude Projects is great for coding apps and games because it lets you work on multiple features at once. \n\nI’m not sure I like it for knowledge work though as I often want to go deep on an individual thread there.\n\n来源：Follow Builders [S9]\n\n## The agent bitter lesson is a very real thing. The half-life on the scaffolding you build to make your agents e\n\nThe agent bitter lesson is a very real thing. The half-life on the scaffolding you build to make your agents effective is nothing like anything we’ve seen in tech before. \n\nYour agent architecture is probably changing in very fundamental ways every 3-6 months because the latest capabilities of models obliterate the need for many of the crutches you put in place to make agents effective. \n\n2 years ago you spent most of your time constraining agents to do precisely what you wanted, successfully. But based on model progress today, right now the exact opposite is generally the goal. Dramatically expanding what an agent can do safely generally is the new project for most agent teams.\n\nThe best solution is to have a highly flexible architecture and absolutely no sentimentality around prior design choices. You need to drop things you’ve spent quarters or years building the second a model makes them unnecessary. Keeping them around will almost always hinder the performance of your agents.\n\n来源：Follow Builders [S10]\n\n## https://t.co/mW6XdffqHk\n\nhttps://t.co/mW6XdffqHk\n\n来源：Follow Builders [S11]\n\n## Vercel’s 2027 product lineup is mouth-watering. Some things you’ve been longing for, some that will surprise y\n\nVercel’s 2027 product lineup is mouth-watering. Some things you’ve been longing for, some that will surprise you. Let’s ship ▲\n\n来源：Follow Builders [S12]\n\n## Panniantong / Agent-Reach\n\nGive your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\n\n来源：GitHub Trending [S13]\n\n## openai / whisper\n\nRobust Speech Recognition via Large-Scale Weak Supervision\n\n来源：GitHub Trending [S14]\n\n## yushui2022 / Moltskin-Browser\n\nOpen-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).\n\n来源：GitHub Trending [S15]\n\n## HeyPuter / everything\n\nWe're rebuilding and open-sourcing the world’s software from scratch.\n\n来源：GitHub Trending [S16]\n\n## lusor-ai / lusor\n\nBring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.\n\n来源：GitHub Trending [S17]\n\n## NVIDIA / warp\n\nA Python framework for GPU-accelerated simulation, robotics, and machine learning.\n\n来源：GitHub Trending [S18]\n\n## You Can't Force People to Fix Things: An Interview with Colin Percival\n\nMy comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents\n\n来源：Simon Willison [S19]\n\n## Endings and Beginnings\n\nEndings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first. Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place. And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it. Tags: armin-ronacher , open-source , ai , generative-ai , llms , coding-agents\n\n来源：Simon Willison [S20]\n\n## Publishing Git repos with a static site generator\n\nPublishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source\n\n来源：Simon Willison [S21]"
+    },
     {
       "id": "daily-2026-12-27",
       "date": "2026-12-27",
@@ -4131,6 +4273,294 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "a54116303f8f8587",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "as a 90s kid this is how the actors in the new Harry Potter look to me https://t.co/sEkB7pNv5Y",
+      "url": "https://x.com/danshipper/status/2137112234497323150",
+      "excerpt": "as a 90s kid this is how the actors in the new Harry Potter look to me https://t.co/sEkB7pNv5Y",
+      "author": "Dan Shipper",
+      "publishedAt": "2026-12-27T09:03:56.000Z",
+      "collectedAt": "2026-12-28T06:47:46.290891+00:00",
+      "likes": 61,
+      "handle": "danshipper"
+    },
+    {
+      "id": "8fc7d2643679f87a",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Bro created a virtual H1-B body shop 😭 https://t.co/wKGpjnOzTQ",
+      "url": "https://x.com/amasad/status/2137255081410220336",
+      "excerpt": "Bro created a virtual H1-B body shop 😭 https://t.co/wKGpjnOzTQ",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-27T18:31:34.000Z",
+      "collectedAt": "2026-12-28T06:47:46.290814+00:00",
+      "likes": 1653,
+      "handle": "amasad"
+    },
+    {
+      "id": "960570e31ad720cb",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "If you’re working on updating your portfolio over the holidays, here’s a complete walkthrough of how I did min",
+      "url": "https://x.com/zarazhangrui/status/2137260966073315378",
+      "excerpt": "If you’re working on updating your portfolio over the holidays, here’s a complete walkthrough of how I did mine… (https://t.co/8UwBYBxLHn) https://t.co/rgsna7WnkV",
+      "author": "Zara Zhang",
+      "publishedAt": "2026-12-27T18:54:57.000Z",
+      "collectedAt": "2026-12-28T06:47:46.290882+00:00",
+      "likes": 80,
+      "handle": "zarazhangrui"
+    },
+    {
+      "id": "891b396a6a519c18",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "seeking 200m to buy a hotel",
+      "url": "https://x.com/swyx/status/2137264037499129965",
+      "excerpt": "seeking 200m to buy a hotel\n\n(i have a very specific hotel in mind, want to start high end) https://t.co/te6co46mQa https://t.co/V1n2CgJvdm",
+      "author": "Swyx",
+      "publishedAt": "2026-12-27T19:07:09.000Z",
+      "collectedAt": "2026-12-28T06:47:46.290755+00:00",
+      "likes": 166,
+      "handle": "swyx"
+    },
+    {
+      "id": "74c3dfa510aca06c",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "HN's single box architecture is completely unchanged in the last 10 years, now handling 70M visits/day from hu",
+      "url": "https://x.com/swyx/status/2137315027711643712",
+      "excerpt": "HN's single box architecture is completely unchanged in the last 10 years, now handling 70M visits/day from humans and agents.\n\nCPU: Intel(R) Xeon(R) CPU E5-2637 v4 @ 3.50GHz (3500.07-MHz K8-class CPU)\n\nFreeBSD/SMP: 2 package(s) x 4 core(s) x 2 hardware threads\n \nMirrored SSDs for data, mirrored magnetic for logs (UFS)",
+      "author": "Swyx",
+      "publishedAt": "2026-12-27T22:29:46.000Z",
+      "collectedAt": "2026-12-28T06:47:46.290712+00:00",
+      "likes": 153,
+      "handle": "swyx"
+    },
+    {
+      "id": "333d3db88144cd3c",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "url": "https://x.com/thsottiaux/status/2137338978378641753",
+      "excerpt": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-28T00:04:56.000Z",
+      "collectedAt": "2026-12-28T06:47:46.290768+00:00",
+      "likes": 22716,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "bb4dabbc8361c4d1",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Nothing makes me roll my eyes more than seeing all the gamers on Reddit say AI can't create anything good. How",
+      "url": "https://x.com/petergyang/status/2137339572547883505",
+      "excerpt": "Nothing makes me roll my eyes more than seeing all the gamers on Reddit say AI can't create anything good. How much of a luddite do you have to be to be so in denial.",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-28T00:07:18.000Z",
+      "collectedAt": "2026-12-28T06:47:46.290802+00:00",
+      "likes": 172,
+      "handle": "petergyang"
+    },
+    {
+      "id": "b9655e509c3ceecf",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Mountain Dew solved P vs NP. This must be the zk-SNARK of their Lean proof https://t.co/fTE6mCveTX",
+      "url": "https://x.com/rauchg/status/2137359316642562251",
+      "excerpt": "Mountain Dew solved P vs NP. This must be the zk-SNARK of their Lean proof https://t.co/fTE6mCveTX",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-28T01:25:45.000Z",
+      "collectedAt": "2026-12-28T06:47:46.290835+00:00",
+      "likes": 689,
+      "handle": "rauchg"
+    },
+    {
+      "id": "d5f21baf007e9916",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Claude Projects is great for coding apps and games because it lets you work on multiple features at once.",
+      "url": "https://x.com/petergyang/status/2137393998381953215",
+      "excerpt": "Claude Projects is great for coding apps and games because it lets you work on multiple features at once. \n\nI’m not sure I like it for knowledge work though as I often want to go deep on an individual thread there.",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-28T03:43:34.000Z",
+      "collectedAt": "2026-12-28T06:47:46.290791+00:00",
+      "likes": 81,
+      "handle": "petergyang"
+    },
+    {
+      "id": "965ac1a5890575db",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "The agent bitter lesson is a very real thing. The half-life on the scaffolding you build to make your agents e",
+      "url": "https://x.com/levie/status/2137398295471509893",
+      "excerpt": "The agent bitter lesson is a very real thing. The half-life on the scaffolding you build to make your agents effective is nothing like anything we’ve seen in tech before. \n\nYour agent architecture is probably changing in very fundamental ways every 3-6 months because the latest capabilities of models obliterate the need for many of the crutches you put in place to make agents effective. \n\n2 years ago you spent most of your time constraining agents to do precisely what you wanted, successfully. But based on model progress today, right now the exact opposite is generally the goal. Dramatically expanding what an agent can do safely generally is the new project for most agent teams.\n\nThe best solution is to have a highly flexible architecture and absolutely no sentimentality around prior design choices. You need to drop things you’ve spent quarters or years building the second a model makes them unnecessary. Keeping them around will almost always hinder the performance of your agents.",
+      "author": "Aaron Levie",
+      "publishedAt": "2026-12-28T04:00:39.000Z",
+      "collectedAt": "2026-12-28T06:47:46.290847+00:00",
+      "likes": 337,
+      "handle": "levie"
+    },
+    {
+      "id": "d67e0eda2df22dd5",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "https://t.co/mW6XdffqHk",
+      "url": "https://x.com/zarazhangrui/status/2137427358621786331",
+      "excerpt": "https://t.co/mW6XdffqHk",
+      "author": "Zara Zhang",
+      "publishedAt": "2026-12-28T05:56:08.000Z",
+      "collectedAt": "2026-12-28T06:47:46.290858+00:00",
+      "likes": 25,
+      "handle": "zarazhangrui"
+    },
+    {
+      "id": "a56134de15cf007e",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Vercel’s 2027 product lineup is mouth-watering. Some things you’ve been longing for, some that will surprise y",
+      "url": "https://x.com/rauchg/status/2137429404385182045",
+      "excerpt": "Vercel’s 2027 product lineup is mouth-watering. Some things you’ve been longing for, some that will surprise you. Let’s ship ▲",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-28T06:04:16.000Z",
+      "collectedAt": "2026-12-28T06:47:46.290825+00:00",
+      "likes": 107,
+      "handle": "rauchg"
+    },
+    {
+      "id": "b6bb9341088f0954",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "Panniantong / Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "excerpt": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-28T06:47:46.455435+00:00",
+      "language": "Python",
+      "stars": "127,436"
+    },
+    {
+      "id": "24d2ebb24ff35b75",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "openai / whisper",
+      "url": "https://github.com/openai/whisper",
+      "excerpt": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-28T06:47:46.456505+00:00",
+      "language": "Python",
+      "stars": "116,512"
+    },
+    {
+      "id": "24298949f1e6504f",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "yushui2022 / Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "excerpt": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-28T06:47:46.456738+00:00",
+      "language": "Python",
+      "stars": "1,393"
+    },
+    {
+      "id": "b63ec4ca9baf12ed",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "HeyPuter / everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "excerpt": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-28T06:47:46.456947+00:00",
+      "language": "JavaScript",
+      "stars": "15,212"
+    },
+    {
+      "id": "29f89b369e4af1e0",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "lusor-ai / lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "excerpt": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-28T06:47:46.457360+00:00",
+      "language": "TypeScript",
+      "stars": "1,998"
+    },
+    {
+      "id": "bec68bd795809b5e",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "NVIDIA / warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "excerpt": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-28T06:47:46.457573+00:00",
+      "language": "Python",
+      "stars": "8,231"
+    },
+    {
+      "id": "57aa2403c8e75b79",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "excerpt": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-27T10:05:56+00:00",
+      "collectedAt": "2026-12-28T06:47:46.507622+00:00"
+    },
+    {
+      "id": "e47576676425218a",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "excerpt": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first. Many of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place. And precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it. Tags: armin-ronacher , open-source , ai , generative-ai , llms , coding-agents",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-27T11:54:04+00:00",
+      "collectedAt": "2026-12-28T06:47:46.507236+00:00"
+    },
+    {
+      "id": "bd28c6e529969bc7",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "excerpt": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-27T12:25:25+00:00",
+      "collectedAt": "2026-12-28T06:47:46.506704+00:00"
+    },
     {
       "id": "a399f1ed2269feb5",
       "sourceId": "github",
@@ -12217,13 +12647,13 @@
       "kind": "builders",
       "url": "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main/feed-x.json",
       "enabled": true,
-      "status": "empty",
-      "count": 0,
-      "lastCheckedAt": "2026-12-27T05:53:33.977121+00:00",
-      "message": "新增 0 条；跳过历史重复 0 条、上期前旧内容 18 条",
-      "fetchedCount": 18,
+      "status": "ok",
+      "count": 12,
+      "lastCheckedAt": "2026-12-28T06:47:46.290917+00:00",
+      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
+      "fetchedCount": 15,
       "duplicateCount": 0,
-      "olderItemCount": 18
+      "olderItemCount": 0
     },
     {
       "id": "github",
@@ -12232,10 +12662,10 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 8,
-      "lastCheckedAt": "2026-12-27T05:53:34.049797+00:00",
-      "message": "新增 8 条；跳过历史重复 7 条、上期前旧内容 0 条",
-      "fetchedCount": 15,
+      "count": 6,
+      "lastCheckedAt": "2026-12-28T06:47:46.457586+00:00",
+      "message": "新增 6 条；跳过历史重复 7 条、上期前旧内容 0 条",
+      "fetchedCount": 13,
       "duplicateCount": 7,
       "olderItemCount": 0
     },
@@ -12245,12 +12675,12 @@
       "kind": "rss",
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
-      "status": "empty",
-      "count": 0,
-      "lastCheckedAt": "2026-12-27T05:53:34.112323+00:00",
-      "message": "新增 0 条；跳过历史重复 4 条、上期前旧内容 1 条",
-      "fetchedCount": 5,
-      "duplicateCount": 4,
+      "status": "ok",
+      "count": 3,
+      "lastCheckedAt": "2026-12-28T06:47:46.526525+00:00",
+      "message": "新增 3 条；跳过历史重复 3 条、上期前旧内容 1 条",
+      "fetchedCount": 7,
+      "duplicateCount": 3,
       "olderItemCount": 1
     },
     {
@@ -12261,7 +12691,7 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-12-27T05:53:34.120771+00:00",
+      "lastCheckedAt": "2026-12-28T06:47:46.535481+00:00",
       "message": "时间窗口内暂无新内容",
       "fetchedCount": 0,
       "duplicateCount": 0,
@@ -12270,13 +12700,13 @@
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 8 条，跳过历史重复 11 条、上期前旧内容 19 条",
+    "message": "4/4 个来源完成采集；新增 21 条，跳过历史重复 10 条、上期前旧内容 1 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-27T05:53:34.121213+00:00",
-    "date": "2026-12-27",
-    "newItemCount": 8,
-    "duplicateCount": 11,
-    "olderItemCount": 19,
+    "lastAttemptAt": "2026-12-28T06:47:46.536096+00:00",
+    "date": "2026-12-28",
+    "newItemCount": 21,
+    "duplicateCount": 10,
+    "olderItemCount": 1,
     "aiError": "AI 接口返回 HTTP 429，请检查密钥、模型及接口地址"
   }
 }
