@@ -1,8 +1,102 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T06:47:46.536082+00:00",
+  "updatedAt": "2026-12-29T07:16:33.019601+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-29",
+      "date": "2026-12-29",
+      "createdAt": "2026-12-29T07:16:34.004120+00:00",
+      "collectedAt": "2026-12-29T07:16:31.961168+00:00",
+      "mode": "collection",
+      "itemCount": 13,
+      "sourceCount": 2,
+      "references": [
+        {
+          "id": "S1",
+          "title": "At least the last generation of Big Tech spied on you but gave you the product for free.",
+          "url": "https://x.com/amasad/status/2137584473013453165"
+        },
+        {
+          "id": "S2",
+          "title": "Auto routing that actually works 😎 https://t.co/TYeqOHZ7yE",
+          "url": "https://x.com/rauchg/status/2137596984689316162"
+        },
+        {
+          "id": "S3",
+          "title": "I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin",
+          "url": "https://x.com/trq212/status/2137611137617400167"
+        },
+        {
+          "id": "S4",
+          "title": "japanese vibe coders are on another level https://t.co/yiNgz1y92q",
+          "url": "https://x.com/trq212/status/2137625432123936808"
+        },
+        {
+          "id": "S5",
+          "title": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm",
+          "url": "https://x.com/thsottiaux/status/2137685978311720999"
+        },
+        {
+          "id": "S6",
+          "title": "anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decad",
+          "url": "https://x.com/swyx/status/2137692204474978510"
+        },
+        {
+          "id": "S7",
+          "title": "Soon https://t.co/fr51RjO1VD https://t.co/uClFur2T5D",
+          "url": "https://x.com/thenanyu/status/2137715369255334260"
+        },
+        {
+          "id": "S8",
+          "title": "I think the Anthropic leaders in charge of shipping this change should listen to folks like @addyosmani and @e",
+          "url": "https://x.com/petergyang/status/2137716606306504907"
+        },
+        {
+          "id": "S9",
+          "title": "Ranakpur 🙏 https://t.co/zITxMgCRyi",
+          "url": "https://x.com/nikunj/status/2137720917497397300"
+        },
+        {
+          "id": "S10",
+          "title": "Show me your best ship of 2026",
+          "url": "https://x.com/rauchg/status/2137739150040383817"
+        },
+        {
+          "id": "S11",
+          "title": "Last meal in Japan depressed to go back to chicken breasts soon 🥲 https://t.co/fRFpJAb72e",
+          "url": "https://x.com/petergyang/status/2137745702688370805"
+        },
+        {
+          "id": "S12",
+          "title": "this uses an iOS-compatible runtime for the browser, so you don't need to use xcode- kind of nuts https://t.co",
+          "url": "https://x.com/trq212/status/2137766204886409402"
+        },
+        {
+          "id": "S13",
+          "title": "thisnick / agent-wechat",
+          "url": "https://github.com/thisnick/agent-wechat"
+        }
+      ],
+      "itemIds": [
+        "a6bded6ca58a1714",
+        "90d3491890ee79e2",
+        "2fbe80f39273748e",
+        "a3701d61c43eb19d",
+        "5d394de558361b14",
+        "8b4df94dded5c842",
+        "a14ca1572726c2ae",
+        "927414ebff6719a7",
+        "a483f3d547b7af4b",
+        "ebd3d7da2c040dbc",
+        "0f8db388f31459d3",
+        "73fba7812c27bfad",
+        "3732e2c296062702"
+      ],
+      "title": "AI 信息速递 · 原文汇编",
+      "summary": "汇集 13 条 Builder 动态、开源项目与订阅更新。尚未进行 AI 分析。",
+      "content": "## At least the last generation of Big Tech spied on you but gave you the product for free.\n\nAt least the last generation of Big Tech spied on you but gave you the product for free.\n\nThis new Big Tech will spy on you AND make you pay for it.\n\nYou’d have to have no self-respect to be okay with such a deal. https://t.co/gqws5zF4kb\n\n来源：Follow Builders [S1]\n\n## Auto routing that actually works 😎 https://t.co/TYeqOHZ7yE\n\nAuto routing that actually works 😎 https://t.co/TYeqOHZ7yE\n\n来源：Follow Builders [S2]\n\n## I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin\n\nI have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin off work or write notes when I’m done.\n\n来源：Follow Builders [S3]\n\n## japanese vibe coders are on another level https://t.co/yiNgz1y92q\n\njapanese vibe coders are on another level https://t.co/yiNgz1y92q\n\n来源：Follow Builders [S4]\n\n## We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm\n\nWe thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.\n\n来源：Follow Builders [S5]\n\n## anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decad\n\nanthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decade\n\n(for the record i think some of this is overreacting but the sentiment is what it is and some of these are def own goals as @lulumeservey has pointed out) https://t.co/eCQCATaYmS https://t.co/O0cEuZNeYP\n\n来源：Follow Builders [S6]\n\n## Soon https://t.co/fr51RjO1VD https://t.co/uClFur2T5D\n\nSoon https://t.co/fr51RjO1VD https://t.co/uClFur2T5D\n\n来源：Follow Builders [S7]\n\n## I think the Anthropic leaders in charge of shipping this change should listen to folks like @addyosmani and @e\n\nI think the Anthropic leaders in charge of shipping this change should listen to folks like @addyosmani and @edwinarbus who have built their whole careers on being developer first.\n\nI hope they can understand that they've lost alot of trust with devs (and not just devs on X) and should be careful shipping stuff that damages it further.\n\nBrand is a really important asset to protect and that starts with  humility and just listening and responding, no matter how smart you think you are.\n\nhttps://t.co/0ZHtNhG4gd\n\n来源：Follow Builders [S8]\n\n## Ranakpur 🙏 https://t.co/zITxMgCRyi\n\nRanakpur 🙏 https://t.co/zITxMgCRyi\n\n来源：Follow Builders [S9]\n\n## Show me your best ship of 2026\n\nShow me your best ship of 2026\n\n来源：Follow Builders [S10]\n\n## Last meal in Japan depressed to go back to chicken breasts soon 🥲 https://t.co/fRFpJAb72e\n\nLast meal in Japan depressed to go back to chicken breasts soon 🥲 https://t.co/fRFpJAb72e\n\n来源：Follow Builders [S11]\n\n## this uses an iOS-compatible runtime for the browser, so you don't need to use xcode- kind of nuts https://t.co\n\nthis uses an iOS-compatible runtime for the browser, so you don't need to use xcode- kind of nuts https://t.co/QWb6GJ0Lsd\n\n来源：Follow Builders [S12]\n\n## thisnick / agent-wechat\n\nOpen source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端\n\n来源：GitHub Trending [S13]"
+    },
     {
       "id": "daily-2026-12-28",
       "date": "2026-12-28",
@@ -4273,6 +4367,188 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "a6bded6ca58a1714",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "At least the last generation of Big Tech spied on you but gave you the product for free.",
+      "url": "https://x.com/amasad/status/2137584473013453165",
+      "excerpt": "At least the last generation of Big Tech spied on you but gave you the product for free.\n\nThis new Big Tech will spy on you AND make you pay for it.\n\nYou’d have to have no self-respect to be okay with such a deal. https://t.co/gqws5zF4kb",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-28T16:20:27.000Z",
+      "collectedAt": "2026-12-29T07:16:32.063975+00:00",
+      "likes": 1860,
+      "handle": "amasad"
+    },
+    {
+      "id": "90d3491890ee79e2",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Auto routing that actually works 😎 https://t.co/TYeqOHZ7yE",
+      "url": "https://x.com/rauchg/status/2137596984689316162",
+      "excerpt": "Auto routing that actually works 😎 https://t.co/TYeqOHZ7yE",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-28T17:10:10.000Z",
+      "collectedAt": "2026-12-29T07:16:32.064003+00:00",
+      "likes": 180,
+      "handle": "rauchg"
+    },
+    {
+      "id": "2fbe80f39273748e",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin",
+      "url": "https://x.com/trq212/status/2137611137617400167",
+      "excerpt": "I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin off work or write notes when I’m done.",
+      "author": "Thariq",
+      "publishedAt": "2026-12-28T18:06:24.000Z",
+      "collectedAt": "2026-12-29T07:16:32.063960+00:00",
+      "likes": 2246,
+      "handle": "trq212"
+    },
+    {
+      "id": "a3701d61c43eb19d",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "japanese vibe coders are on another level https://t.co/yiNgz1y92q",
+      "url": "https://x.com/trq212/status/2137625432123936808",
+      "excerpt": "japanese vibe coders are on another level https://t.co/yiNgz1y92q",
+      "author": "Thariq",
+      "publishedAt": "2026-12-28T19:03:12.000Z",
+      "collectedAt": "2026-12-29T07:16:32.063946+00:00",
+      "likes": 1929,
+      "handle": "trq212"
+    },
+    {
+      "id": "5d394de558361b14",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "excerpt": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-28T23:03:48.000Z",
+      "collectedAt": "2026-12-29T07:16:32.063815+00:00",
+      "likes": 52342,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "8b4df94dded5c842",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decad",
+      "url": "https://x.com/swyx/status/2137692204474978510",
+      "excerpt": "anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decade\n\n(for the record i think some of this is overreacting but the sentiment is what it is and some of these are def own goals as @lulumeservey has pointed out) https://t.co/eCQCATaYmS https://t.co/O0cEuZNeYP",
+      "author": "Swyx",
+      "publishedAt": "2026-12-28T23:28:32.000Z",
+      "collectedAt": "2026-12-29T07:16:32.063797+00:00",
+      "likes": 262,
+      "handle": "swyx"
+    },
+    {
+      "id": "a14ca1572726c2ae",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Soon https://t.co/fr51RjO1VD https://t.co/uClFur2T5D",
+      "url": "https://x.com/thenanyu/status/2137715369255334260",
+      "excerpt": "Soon https://t.co/fr51RjO1VD https://t.co/uClFur2T5D",
+      "author": "Nan Yu",
+      "publishedAt": "2026-12-29T01:00:35.000Z",
+      "collectedAt": "2026-12-29T07:16:32.063913+00:00",
+      "likes": 130,
+      "handle": "thenanyu"
+    },
+    {
+      "id": "927414ebff6719a7",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I think the Anthropic leaders in charge of shipping this change should listen to folks like @addyosmani and @e",
+      "url": "https://x.com/petergyang/status/2137716606306504907",
+      "excerpt": "I think the Anthropic leaders in charge of shipping this change should listen to folks like @addyosmani and @edwinarbus who have built their whole careers on being developer first.\n\nI hope they can understand that they've lost alot of trust with devs (and not just devs on X) and should be careful shipping stuff that damages it further.\n\nBrand is a really important asset to protect and that starts with  humility and just listening and responding, no matter how smart you think you are.\n\nhttps://t.co/0ZHtNhG4gd",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-29T01:05:30.000Z",
+      "collectedAt": "2026-12-29T07:16:32.063853+00:00",
+      "likes": 201,
+      "handle": "petergyang"
+    },
+    {
+      "id": "a483f3d547b7af4b",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Ranakpur 🙏 https://t.co/zITxMgCRyi",
+      "url": "https://x.com/nikunj/status/2137720917497397300",
+      "excerpt": "Ranakpur 🙏 https://t.co/zITxMgCRyi",
+      "author": "Nikunj Kothari",
+      "publishedAt": "2026-12-29T01:22:38.000Z",
+      "collectedAt": "2026-12-29T07:16:32.064087+00:00",
+      "likes": 308,
+      "handle": "nikunj"
+    },
+    {
+      "id": "ebd3d7da2c040dbc",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Show me your best ship of 2026",
+      "url": "https://x.com/rauchg/status/2137739150040383817",
+      "excerpt": "Show me your best ship of 2026",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-29T02:35:05.000Z",
+      "collectedAt": "2026-12-29T07:16:32.063988+00:00",
+      "likes": 462,
+      "handle": "rauchg"
+    },
+    {
+      "id": "0f8db388f31459d3",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Last meal in Japan depressed to go back to chicken breasts soon 🥲 https://t.co/fRFpJAb72e",
+      "url": "https://x.com/petergyang/status/2137745702688370805",
+      "excerpt": "Last meal in Japan depressed to go back to chicken breasts soon 🥲 https://t.co/fRFpJAb72e",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-29T03:01:07.000Z",
+      "collectedAt": "2026-12-29T07:16:32.063835+00:00",
+      "likes": 185,
+      "handle": "petergyang"
+    },
+    {
+      "id": "73fba7812c27bfad",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "this uses an iOS-compatible runtime for the browser, so you don't need to use xcode- kind of nuts https://t.co",
+      "url": "https://x.com/trq212/status/2137766204886409402",
+      "excerpt": "this uses an iOS-compatible runtime for the browser, so you don't need to use xcode- kind of nuts https://t.co/QWb6GJ0Lsd",
+      "author": "Thariq",
+      "publishedAt": "2026-12-29T04:22:35.000Z",
+      "collectedAt": "2026-12-29T07:16:32.063931+00:00",
+      "likes": 849,
+      "handle": "trq212"
+    },
+    {
+      "id": "3732e2c296062702",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "thisnick / agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "excerpt": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-29T07:16:33.016213+00:00",
+      "language": "Rust",
+      "stars": "4,312"
+    },
     {
       "id": "a54116303f8f8587",
       "sourceId": "builders",
@@ -12649,9 +12925,9 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-28T06:47:46.290917+00:00",
+      "lastCheckedAt": "2026-12-29T07:16:32.064171+00:00",
       "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
-      "fetchedCount": 15,
+      "fetchedCount": 24,
       "duplicateCount": 0,
       "olderItemCount": 0
     },
@@ -12662,11 +12938,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 6,
-      "lastCheckedAt": "2026-12-28T06:47:46.457586+00:00",
-      "message": "新增 6 条；跳过历史重复 7 条、上期前旧内容 0 条",
-      "fetchedCount": 13,
-      "duplicateCount": 7,
+      "count": 1,
+      "lastCheckedAt": "2026-12-29T07:16:33.018951+00:00",
+      "message": "新增 1 条；跳过历史重复 10 条、上期前旧内容 0 条",
+      "fetchedCount": 11,
+      "duplicateCount": 10,
       "olderItemCount": 0
     },
     {
@@ -12675,13 +12951,13 @@
       "kind": "rss",
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
-      "status": "ok",
-      "count": 3,
-      "lastCheckedAt": "2026-12-28T06:47:46.526525+00:00",
-      "message": "新增 3 条；跳过历史重复 3 条、上期前旧内容 1 条",
-      "fetchedCount": 7,
+      "status": "empty",
+      "count": 0,
+      "lastCheckedAt": "2026-12-29T07:16:32.200482+00:00",
+      "message": "新增 0 条；跳过历史重复 3 条、上期前旧内容 0 条",
+      "fetchedCount": 3,
       "duplicateCount": 3,
-      "olderItemCount": 1
+      "olderItemCount": 0
     },
     {
       "id": "huggingface",
@@ -12691,7 +12967,7 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-12-28T06:47:46.535481+00:00",
+      "lastCheckedAt": "2026-12-29T07:16:32.137158+00:00",
       "message": "时间窗口内暂无新内容",
       "fetchedCount": 0,
       "duplicateCount": 0,
@@ -12700,13 +12976,13 @@
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 21 条，跳过历史重复 10 条、上期前旧内容 1 条",
+    "message": "4/4 个来源完成采集；新增 13 条，跳过历史重复 13 条、上期前旧内容 0 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-28T06:47:46.536096+00:00",
-    "date": "2026-12-28",
-    "newItemCount": 21,
-    "duplicateCount": 10,
-    "olderItemCount": 1,
+    "lastAttemptAt": "2026-12-29T07:16:33.019618+00:00",
+    "date": "2026-12-29",
+    "newItemCount": 13,
+    "duplicateCount": 13,
+    "olderItemCount": 0,
     "aiError": "AI 接口返回 HTTP 429，请检查密钥、模型及接口地址"
   }
 }
