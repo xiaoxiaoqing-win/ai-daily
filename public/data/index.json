@@ -1,8 +1,132 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T07:16:33.019601+00:00",
+  "updatedAt": "2026-12-30T06:40:09.430284+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-30",
+      "date": "2026-12-30",
+      "createdAt": "2026-12-30T06:40:10.783596+00:00",
+      "collectedAt": "2026-12-30T06:40:08.953528+00:00",
+      "mode": "collection",
+      "itemCount": 18,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "Impt thing to grok in this era:",
+          "url": "https://x.com/danshipper/status/2137837529751494941"
+        },
+        {
+          "id": "S2",
+          "title": "France has the best marketing strategy. The amount of time people on X spend disparaging it, praising it, ridi",
+          "url": "https://x.com/mattturck/status/2137916819474419864"
+        },
+        {
+          "id": "S3",
+          "title": "https://t.co/ddG8A3KRIK",
+          "url": "https://x.com/adityaag/status/2137973938475147596"
+        },
+        {
+          "id": "S4",
+          "title": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working",
+          "url": "https://x.com/thsottiaux/status/2137980066672112019"
+        },
+        {
+          "id": "S5",
+          "title": "I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them.",
+          "url": "https://x.com/rauchg/status/2138007487752372594"
+        },
+        {
+          "id": "S6",
+          "title": "My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud.",
+          "url": "https://x.com/garrytan/status/2138036358736392320"
+        },
+        {
+          "id": "S7",
+          "title": "AI will be better than us at a lot of the work of building a company. That's why there will be more founders.",
+          "url": "https://x.com/garrytan/status/2138039505995419876"
+        },
+        {
+          "id": "S8",
+          "title": "3D slop era.",
+          "url": "https://x.com/amasad/status/2138050687787221395"
+        },
+        {
+          "id": "S9",
+          "title": "When is a good time?",
+          "url": "https://x.com/thsottiaux/status/2138064766333804799"
+        },
+        {
+          "id": "S10",
+          "title": "AI alignment with theft and genocide. https://t.co/x9Bro7MMi2",
+          "url": "https://x.com/amasad/status/2138072611011621004"
+        },
+        {
+          "id": "S11",
+          "title": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you al",
+          "url": "https://x.com/thsottiaux/status/2138086935554113935"
+        },
+        {
+          "id": "S12",
+          "title": "20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.",
+          "url": "https://x.com/rauchg/status/2138091180613398757"
+        },
+        {
+          "id": "S13",
+          "title": "shinyobjectz / raea",
+          "url": "https://github.com/shinyobjectz/raea"
+        },
+        {
+          "id": "S14",
+          "title": "infiniflow / ragflow",
+          "url": "https://github.com/infiniflow/ragflow"
+        },
+        {
+          "id": "S15",
+          "title": "pbakaus / impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "id": "S16",
+          "title": "Datasette video advent calendar retrospective",
+          "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+        },
+        {
+          "id": "S17",
+          "title": "Quoting Amos Wenger",
+          "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/"
+        },
+        {
+          "id": "S18",
+          "title": "Jarvis",
+          "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+        }
+      ],
+      "itemIds": [
+        "2c06cace83e387ed",
+        "59d7aeb88f8cf43e",
+        "c5ef02af3025cfc5",
+        "e70b35772d20be96",
+        "af34bf2d3de68794",
+        "7c578172a35f679e",
+        "4e96602d812d5e03",
+        "c1436268508ccd23",
+        "c84f03206f5102e2",
+        "49a8a1488ae69eb2",
+        "355c5acee776f7a3",
+        "2587591b5b2e779b",
+        "63f784d06acc8e23",
+        "5ff4bf30ae94874f",
+        "ec673bd7694d3a65",
+        "b43fb694a8894f07",
+        "2e3587f8971567ad",
+        "7576effde48e3952"
+      ],
+      "title": "AI 信息速递 · 原文汇编",
+      "summary": "汇集 18 条 Builder 动态、开源项目与订阅更新。尚未进行 AI 分析。",
+      "content": "## Impt thing to grok in this era:\n\nImpt thing to grok in this era:\n\nTaste is not a “thing”. Once it becomes a thing it is no longer taste.\n\n来源：Follow Builders [S1]\n\n## France has the best marketing strategy. The amount of time people on X spend disparaging it, praising it, ridi\n\nFrance has the best marketing strategy. The amount of time people on X spend disparaging it, praising it, ridiculing it, hating it, loving it, vacationing to it, and otherwise reacting to and interacting with it is wild, for a country that represents <1% of the world population.\n\n来源：Follow Builders [S2]\n\n## https://t.co/ddG8A3KRIK\n\nhttps://t.co/ddG8A3KRIK\n\n来源：Follow Builders [S3]\n\n## Morning. What should we improve first thing next year? Anything that is more complicated or not quite working\n\nMorning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?\n\n来源：Follow Builders [S4]\n\n## I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them.\n\nI keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them.\n\nI think 100% of the time it’s been expert and seasoned engineers who spend every day and night thinking about software. From systems engineering breakthroughs, to cybersecurity discoveries.\n\nThere’s probably a carve out for games, where the artistic component shines through. But I’ve noticed non-experts struggle with the last mile of what makes something truly great, like performance and product usability.\n\nMaybe the tldr is that AI has a “rich get richer” effect for experts, they produce more and higher quality stuff. It’s worth becoming great!\n\n来源：Follow Builders [S5]\n\n## My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud.\n\nMy friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud.\n\nThe quote is \"We're such retards.\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. \n\nI disagree that AI makes founders obsolete. I think it makes way more of them.\n\n来源：Follow Builders [S6]\n\n## AI will be better than us at a lot of the work of building a company. That's why there will be more founders.\n\nAI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news.\n\nThe scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. \n\nIf you care about a problem enough to start, you are suddenly so close to having it be fixed. And that's a hop skip from fixing it for others. That's a startup.\n\n来源：Follow Builders [S7]\n\n## 3D slop era.\n\n3D slop era.\n\n来源：Follow Builders [S8]\n\n## When is a good time?\n\nWhen is a good time?\n\n来源：Follow Builders [S9]\n\n## AI alignment with theft and genocide. https://t.co/x9Bro7MMi2\n\nAI alignment with theft and genocide. https://t.co/x9Bro7MMi2\n\n来源：Follow Builders [S10]\n\n## OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you al\n\nOK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw\n\n来源：Follow Builders [S11]\n\n## 20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.\n\n20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.\n\nThe pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Portage to compile everything from source.\n\nIn return you got architecture-optimized programs and you got to feel hardcore 😂\n\nI think Gentoo never fully took off beyond a niche of early adopters, because the time spent literally compiling your entire operating system + all applications was not tenable. I went back to Debian.\n\nFast forward, it does feel like we're headed to (already in?) a Gentoo-esque era of personal computing. This time, all software personalized to you, secured, built and verified by coding agents.\n\nI suspect this won't just be 'cool', but necessary. Foundational building blocks will come from open source, and not every wheel will be reinvented. But there'll be a last mile of software composition that'll continuously make your computer ultra-fast, ultra-custom and more secure than trusting opaque third-party binaries.\n\n来源：Follow Builders [S12]\n\n## shinyobjectz / raea\n\nRender Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.\n\n来源：GitHub Trending [S13]\n\n## infiniflow / ragflow\n\nRAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.\n\n来源：GitHub Trending [S14]\n\n## pbakaus / impeccable\n\nThe design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.\n\n来源：GitHub Trending [S15]\n\n## Datasette video advent calendar retrospective\n\nFrom December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to take on this project. The first was to fill a sizable gap in Datasette's documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you've built and video demos are an excellent platform that we had mostly ignored. The second was more personal: I still drag my heels at the thought of releasing a video, and I'd like to be a lot more proactive in producing this kind of content. Forcing myself to make one per day felt like a great way to get some reps in, build up my skills, and reduce the overall friction for producing videos in the future. That's absolutely worked. I have a great flow now for putting together a usable edited video, taking as little as half an hour for five minutes of content. I expect to be producing a whole lot more screencast style video content as a result. Big feature launches In December 2024 OpenAI ran a promotion they called the 12 days of OpenAI . It was a mixed bag: they combined major launches (o1, Sora, o3 preview, ChatGPT Pro) with relatively minor updates (ChatGPT Search, Santa mode, ChatGPT in Apple Intelligence). As a re\n\n来源：Simon Willison [S16]\n\n## Quoting Amos Wenger\n\nI did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai\n\n来源：Simon Willison [S17]\n\n## Jarvis\n\nUsing OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms\n\n来源：Simon Willison [S18]"
+    },
     {
       "id": "daily-2026-12-29",
       "date": "2026-12-29",
@@ -4367,6 +4491,252 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "2c06cace83e387ed",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Impt thing to grok in this era:",
+      "url": "https://x.com/danshipper/status/2137837529751494941",
+      "excerpt": "Impt thing to grok in this era:\n\nTaste is not a “thing”. Once it becomes a thing it is no longer taste.",
+      "author": "Dan Shipper",
+      "publishedAt": "2026-12-29T09:06:00.000Z",
+      "collectedAt": "2026-12-30T06:40:09.097895+00:00",
+      "likes": 87,
+      "handle": "danshipper"
+    },
+    {
+      "id": "59d7aeb88f8cf43e",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "France has the best marketing strategy. The amount of time people on X spend disparaging it, praising it, ridi",
+      "url": "https://x.com/mattturck/status/2137916819474419864",
+      "excerpt": "France has the best marketing strategy. The amount of time people on X spend disparaging it, praising it, ridiculing it, hating it, loving it, vacationing to it, and otherwise reacting to and interacting with it is wild, for a country that represents <1% of the world population.",
+      "author": "Matt Turck",
+      "publishedAt": "2026-12-29T14:21:04.000Z",
+      "collectedAt": "2026-12-30T06:40:09.097825+00:00",
+      "likes": 984,
+      "handle": "mattturck"
+    },
+    {
+      "id": "c5ef02af3025cfc5",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "https://t.co/ddG8A3KRIK",
+      "url": "https://x.com/adityaag/status/2137973938475147596",
+      "excerpt": "https://t.co/ddG8A3KRIK",
+      "author": "Aditya Agarwal",
+      "publishedAt": "2026-12-29T18:08:03.000Z",
+      "collectedAt": "2026-12-30T06:40:09.097907+00:00",
+      "likes": 187,
+      "handle": "adityaag"
+    },
+    {
+      "id": "e70b35772d20be96",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working",
+      "url": "https://x.com/thsottiaux/status/2137980066672112019",
+      "excerpt": "Morning. What should we improve first thing next year? Anything that is more complicated or not quite working as it should?",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-29T18:32:24.000Z",
+      "collectedAt": "2026-12-30T06:40:09.097670+00:00",
+      "likes": 14054,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "af34bf2d3de68794",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them.",
+      "url": "https://x.com/rauchg/status/2138007487752372594",
+      "excerpt": "I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them.\n\nI think 100% of the time it’s been expert and seasoned engineers who spend every day and night thinking about software. From systems engineering breakthroughs, to cybersecurity discoveries.\n\nThere’s probably a carve out for games, where the artistic component shines through. But I’ve noticed non-experts struggle with the last mile of what makes something truly great, like performance and product usability.\n\nMaybe the tldr is that AI has a “rich get richer” effect for experts, they produce more and higher quality stuff. It’s worth becoming great!",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-29T20:21:21.000Z",
+      "collectedAt": "2026-12-30T06:40:09.097780+00:00",
+      "likes": 651,
+      "handle": "rauchg"
+    },
+    {
+      "id": "7c578172a35f679e",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud.",
+      "url": "https://x.com/garrytan/status/2138036358736392320",
+      "excerpt": "My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud.\n\nThe quote is \"We're such retards.\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. \n\nI disagree that AI makes founders obsolete. I think it makes way more of them.",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-29T22:16:05.000Z",
+      "collectedAt": "2026-12-30T06:40:09.097807+00:00",
+      "likes": 1949,
+      "handle": "garrytan"
+    },
+    {
+      "id": "4e96602d812d5e03",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "AI will be better than us at a lot of the work of building a company. That's why there will be more founders.",
+      "url": "https://x.com/garrytan/status/2138039505995419876",
+      "excerpt": "AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news.\n\nThe scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. \n\nIf you care about a problem enough to start, you are suddenly so close to having it be fixed. And that's a hop skip from fixing it for others. That's a startup.",
+      "author": "Garry Tan",
+      "publishedAt": "2026-12-29T22:28:35.000Z",
+      "collectedAt": "2026-12-30T06:40:09.097795+00:00",
+      "likes": 830,
+      "handle": "garrytan"
+    },
+    {
+      "id": "c1436268508ccd23",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "3D slop era.",
+      "url": "https://x.com/amasad/status/2138050687787221395",
+      "excerpt": "3D slop era.",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-29T23:13:01.000Z",
+      "collectedAt": "2026-12-30T06:40:09.097734+00:00",
+      "likes": 869,
+      "handle": "amasad"
+    },
+    {
+      "id": "c84f03206f5102e2",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "When is a good time?",
+      "url": "https://x.com/thsottiaux/status/2138064766333804799",
+      "excerpt": "When is a good time?",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-30T00:08:58.000Z",
+      "collectedAt": "2026-12-30T06:40:09.097656+00:00",
+      "likes": 12884,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "49a8a1488ae69eb2",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "AI alignment with theft and genocide. https://t.co/x9Bro7MMi2",
+      "url": "https://x.com/amasad/status/2138072611011621004",
+      "excerpt": "AI alignment with theft and genocide. https://t.co/x9Bro7MMi2",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-30T00:40:08.000Z",
+      "collectedAt": "2026-12-30T06:40:09.097722+00:00",
+      "likes": 1769,
+      "handle": "amasad"
+    },
+    {
+      "id": "355c5acee776f7a3",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you al",
+      "url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "excerpt": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https://t.co/y5lmYA8Vbw",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-30T01:37:03.000Z",
+      "collectedAt": "2026-12-30T06:40:09.097640+00:00",
+      "likes": 16399,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "2587591b5b2e779b",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.",
+      "url": "https://x.com/rauchg/status/2138091180613398757",
+      "excerpt": "20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.\n\nThe pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Portage to compile everything from source.\n\nIn return you got architecture-optimized programs and you got to feel hardcore 😂\n\nI think Gentoo never fully took off beyond a niche of early adopters, because the time spent literally compiling your entire operating system + all applications was not tenable. I went back to Debian.\n\nFast forward, it does feel like we're headed to (already in?) a Gentoo-esque era of personal computing. This time, all software personalized to you, secured, built and verified by coding agents.\n\nI suspect this won't just be 'cool', but necessary. Foundational building blocks will come from open source, and not every wheel will be reinvented. But there'll be a last mile of software composition that'll continuously make your computer ultra-fast, ultra-custom and more secure than trusting opaque third-party binaries.",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-30T01:53:55.000Z",
+      "collectedAt": "2026-12-30T06:40:09.097764+00:00",
+      "likes": 420,
+      "handle": "rauchg"
+    },
+    {
+      "id": "63f784d06acc8e23",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "shinyobjectz / raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "excerpt": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-30T06:40:09.427528+00:00",
+      "language": "TypeScript",
+      "stars": "8,247"
+    },
+    {
+      "id": "5ff4bf30ae94874f",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "infiniflow / ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "excerpt": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-30T06:40:09.427811+00:00",
+      "language": "Go",
+      "stars": "96,841"
+    },
+    {
+      "id": "ec673bd7694d3a65",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "pbakaus / impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "excerpt": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-30T06:40:09.428698+00:00",
+      "language": "Rust",
+      "stars": "133,266"
+    },
+    {
+      "id": "b43fb694a8894f07",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "excerpt": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to take on this project. The first was to fill a sizable gap in Datasette's documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you've built and video demos are an excellent platform that we had mostly ignored. The second was more personal: I still drag my heels at the thought of releasing a video, and I'd like to be a lot more proactive in producing this kind of content. Forcing myself to make one per day felt like a great way to get some reps in, build up my skills, and reduce the overall friction for producing videos in the future. That's absolutely worked. I have a great flow now for putting together a usable edited video, taking as little as half an hour for five minutes of content. I expect to be producing a whole lot more screencast style video content as a result. Big feature launches In December 2024 OpenAI ran a promotion they called the 12 days of OpenAI . It was a mixed bag: they combined major launches (o1, Sora, o3 preview, ChatGPT Pro) with relatively minor updates (ChatGPT Search, Santa mode, ChatGPT in Apple Intelligence). As a re",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-29T20:24:35+00:00",
+      "collectedAt": "2026-12-30T06:40:09.193972+00:00"
+    },
+    {
+      "id": "2e3587f8971567ad",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "excerpt": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-30T01:19:23+00:00",
+      "collectedAt": "2026-12-30T06:40:09.188446+00:00"
+    },
+    {
+      "id": "7576effde48e3952",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "excerpt": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-30T01:28:11+00:00",
+      "collectedAt": "2026-12-30T06:40:09.170296+00:00"
+    },
     {
       "id": "a6bded6ca58a1714",
       "sourceId": "builders",
@@ -12925,11 +13295,11 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-29T07:16:32.064171+00:00",
-      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
-      "fetchedCount": 24,
+      "lastCheckedAt": "2026-12-30T06:40:09.097948+00:00",
+      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 1 条",
+      "fetchedCount": 23,
       "duplicateCount": 0,
-      "olderItemCount": 0
+      "olderItemCount": 1
     },
     {
       "id": "github",
@@ -12938,11 +13308,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 1,
-      "lastCheckedAt": "2026-12-29T07:16:33.018951+00:00",
-      "message": "新增 1 条；跳过历史重复 10 条、上期前旧内容 0 条",
+      "count": 3,
+      "lastCheckedAt": "2026-12-30T06:40:09.429273+00:00",
+      "message": "新增 3 条；跳过历史重复 8 条、上期前旧内容 0 条",
       "fetchedCount": 11,
-      "duplicateCount": 10,
+      "duplicateCount": 8,
       "olderItemCount": 0
     },
     {
@@ -12951,11 +13321,11 @@
       "kind": "rss",
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
-      "status": "empty",
-      "count": 0,
-      "lastCheckedAt": "2026-12-29T07:16:32.200482+00:00",
-      "message": "新增 0 条；跳过历史重复 3 条、上期前旧内容 0 条",
-      "fetchedCount": 3,
+      "status": "ok",
+      "count": 3,
+      "lastCheckedAt": "2026-12-30T06:40:09.210938+00:00",
+      "message": "新增 3 条；跳过历史重复 3 条、上期前旧内容 0 条",
+      "fetchedCount": 6,
       "duplicateCount": 3,
       "olderItemCount": 0
     },
@@ -12967,7 +13337,7 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-12-29T07:16:32.137158+00:00",
+      "lastCheckedAt": "2026-12-30T06:40:09.124572+00:00",
       "message": "时间窗口内暂无新内容",
       "fetchedCount": 0,
       "duplicateCount": 0,
@@ -12976,13 +13346,13 @@
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 13 条，跳过历史重复 13 条、上期前旧内容 0 条",
+    "message": "4/4 个来源完成采集；新增 18 条，跳过历史重复 11 条、上期前旧内容 1 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-29T07:16:33.019618+00:00",
-    "date": "2026-12-29",
-    "newItemCount": 13,
-    "duplicateCount": 13,
-    "olderItemCount": 0,
+    "lastAttemptAt": "2026-12-30T06:40:09.430306+00:00",
+    "date": "2026-12-30",
+    "newItemCount": 18,
+    "duplicateCount": 11,
+    "olderItemCount": 1,
     "aiError": "AI 接口返回 HTTP 429，请检查密钥、模型及接口地址"
   }
 }
