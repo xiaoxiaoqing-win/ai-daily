@@ -1,8 +1,126 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T06:40:09.430284+00:00",
+  "updatedAt": "2026-12-31T06:35:29.893439+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2026-12-31",
+      "date": "2026-12-31",
+      "createdAt": "2026-12-31T06:35:31.187000+00:00",
+      "collectedAt": "2026-12-31T06:35:29.543870+00:00",
+      "mode": "collection",
+      "itemCount": 17,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "It shouldn’t be any surprise that many working on AI are expressly misanthropic and want to destroy everything",
+          "url": "https://x.com/amasad/status/2138187559565971732"
+        },
+        {
+          "id": "S2",
+          "title": "One year ago, I made a bunch of predictions for 2026 in AI.",
+          "url": "https://x.com/danshipper/status/2138273921585774879"
+        },
+        {
+          "id": "S3",
+          "title": "See you next time Udaipur. Thankful to get the chance to have the four generations together  👋 https://t.co/zb",
+          "url": "https://x.com/nikunj/status/2138301538154291267"
+        },
+        {
+          "id": "S4",
+          "title": "The self-reinforcing loop of top institutions:",
+          "url": "https://x.com/mattturck/status/2138332816811450601"
+        },
+        {
+          "id": "S5",
+          "title": "Made some cute printable calendars for 2027! https://t.co/GKXQEaC0iN",
+          "url": "https://x.com/zarazhangrui/status/2138401350375633297"
+        },
+        {
+          "id": "S6",
+          "title": "track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, covering:",
+          "url": "https://x.com/swyx/status/2138431656059109403"
+        },
+        {
+          "id": "S7",
+          "title": "For most normal people, I don't think intelligence is actually as important a model attribute as folks think.",
+          "url": "https://x.com/petergyang/status/2138443332359700723"
+        },
+        {
+          "id": "S8",
+          "title": "Each grain of sand is a merged PR.",
+          "url": "https://x.com/rauchg/status/2138451554386813098"
+        },
+        {
+          "id": "S9",
+          "title": "Vercel’s got your back 🔒 https://t.co/iJljdYiky5",
+          "url": "https://x.com/rauchg/status/2138454083388518872"
+        },
+        {
+          "id": "S10",
+          "title": "guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do y",
+          "url": "https://x.com/swyx/status/2138456364330443216"
+        },
+        {
+          "id": "S11",
+          "title": "I predict that the new Harry Potter on HBO will be more popular than Game of Thrones when it's all finished (a",
+          "url": "https://x.com/petergyang/status/2138460521330598397"
+        },
+        {
+          "id": "S12",
+          "title": "I want to say that we’re sorry.",
+          "url": "https://x.com/thsottiaux/status/2138488687654748540"
+        },
+        {
+          "id": "S13",
+          "title": "OpenBMB / VoxCPM",
+          "url": "https://github.com/OpenBMB/VoxCPM"
+        },
+        {
+          "id": "S14",
+          "title": "coreyhaines31 / marketingskills",
+          "url": "https://github.com/coreyhaines31/marketingskills"
+        },
+        {
+          "id": "S15",
+          "title": "physicsdolphin / nv-uefi-unlocker",
+          "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+        },
+        {
+          "id": "S16",
+          "title": "togg53192-cmd / jailbreaks",
+          "url": "https://github.com/togg53192-cmd/jailbreaks"
+        },
+        {
+          "id": "S17",
+          "title": "Quoting Helen Toner",
+          "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+        }
+      ],
+      "itemIds": [
+        "82b4adc00a8703ae",
+        "d4082d323b321b0f",
+        "8d1d8fd36aff3949",
+        "8c1b972eaddd6da9",
+        "be2669d956db0e80",
+        "3a473c7000b42417",
+        "6a87a3f59c932477",
+        "6aca67b9fb8ada22",
+        "bb0fcddece2e62d6",
+        "b6d167c3460f9914",
+        "d2cfcda1c1b60be9",
+        "a00d15f1d3257204",
+        "8cf5140931d8ef20",
+        "8bf41c2345f4ad80",
+        "4919f8c84c8b3ace",
+        "8a65a0a78a368085",
+        "a9672faeed382c7e"
+      ],
+      "title": "AI 信息速递 · 原文汇编",
+      "summary": "汇集 17 条 Builder 动态、开源项目与订阅更新。尚未进行 AI 分析。",
+      "content": "## It shouldn’t be any surprise that many working on AI are expressly misanthropic and want to destroy everything\n\nIt shouldn’t be any surprise that many working on AI are expressly misanthropic and want to destroy everything you hold dear.\n\nThis is partly why I came to the defense of Jensen Huang. Strikes me as one of the few leaders that believes that AI can and should be a tool under human control, accessible to everyone. And that AI safety is a solvable technical problem. Especially if you didn’t wake up a loser.\n\nIt’s also no surprise that he’s the one who was scapegoated because the political establishment is also misanthropically aligned.\n\n来源：Follow Builders [S1]\n\n## One year ago, I made a bunch of predictions for 2026 in AI.\n\nOne year ago, I made a bunch of predictions for 2026 in AI. \n\nWe graded what I got right and what I got wrong:\n\n0:00 Introduction\n1:32 Dan's case for 2026 as the year of agent-native software\n9:22 AI subscriptions as the new phone data plan\n11:24 The Cursor prediction Dan got wrong\n15:49 Knowledge workers leave the terminal behind\n22:33 Proof goes viral, crashes, and becomes an Every benchmark\n30:09 The two-slice team: one pirate and one architect\n34:13 One company agent beats a personal agent for everyone\n38:54 AI creates more work, not mass unemployment\n44:06 The occasions where Dan would rather read AI writing\n\n来源：Follow Builders [S2]\n\n## See you next time Udaipur. Thankful to get the chance to have the four generations together  👋 https://t.co/zb\n\nSee you next time Udaipur. Thankful to get the chance to have the four generations together  👋 https://t.co/zbgFGA1UGT\n\n来源：Follow Builders [S3]\n\n## The self-reinforcing loop of top institutions:\n\nThe self-reinforcing loop of top institutions:\n\n* Ivy league schools admit the most pre-validated kids\n\n* Top VCs pick the most legible founders\n\n* Top investment banks select the companies most likely to be acquired\n\nPre-ordained success reinforces the brand\n\nRinse & repeat\n\n来源：Follow Builders [S4]\n\n## Made some cute printable calendars for 2027! https://t.co/GKXQEaC0iN\n\nMade some cute printable calendars for 2027! https://t.co/GKXQEaC0iN\n\n来源：Follow Builders [S5]\n\n## track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, covering:\n\ntrack themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, covering:\n\n• Evals\n• Graphs\n• Security\n• Frontier AI\n• Sovereign AI\n• Context (MCP)\n• Outcome Engines\n• Verifiable Systems\n• System One models\n• Product Engineering\n• Technical Leadership\n\nCFP closes TOMORROW.\nlast min discounts for subscribers within\n\nsee you in London!\n\n来源：Follow Builders [S6]\n\n## For most normal people, I don't think intelligence is actually as important a model attribute as folks think.\n\nFor most normal people, I don't think intelligence is actually as important a model attribute as folks think. \n\nI think most people prefer an AI with good enough intelligence and an amazing personality.\n\n来源：Follow Builders [S7]\n\n## Each grain of sand is a merged PR.\n\nEach grain of sand is a merged PR.\n2026 saw a massive acceleration.\n2027 will be even faster. https://t.co/iB97ZKO3Ls\n\n来源：Follow Builders [S8]\n\n## Vercel’s got your back 🔒 https://t.co/iJljdYiky5\n\nVercel’s got your back 🔒 https://t.co/iJljdYiky5\n\n来源：Follow Builders [S9]\n\n## guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do y\n\nguys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you need to accumulate to have a \"100%\" confidence its written by ai*?\n\ni can't believe you guys want to believe so hard that you buy that bullshit and bully this poor man into submission over a faulty** tool. Have you considered that some people write so much that AI SOUNDS LIKE THEM rather than other way around?\n\nyes, there's ways to Write Like A Human, which I have taught in my writing retreat. but many don't, and thats fine. Back the fuck off and address the actual harms done, don't nitpick messaging like a bunch of peanut gallerians.\n\n*and that's IF you know the model in advance\n\n**it's probably a good business as a16z thinks, and it may even be SOTA. but you guys are buying the marketing way way too much man\n\n来源：Follow Builders [S10]\n\n## I predict that the new Harry Potter on HBO will be more popular than Game of Thrones when it's all finished (a\n\nI predict that the new Harry Potter on HBO will be more popular than Game of Thrones when it's all finished (and they can't screw up the ending either since it's written already).\n\nIt's also great to have an HBO show that I can watch with my kids.\n\n来源：Follow Builders [S11]\n\n## I want to say that we’re sorry.\n\nI want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.\n\n来源：Follow Builders [S12]\n\n## OpenBMB / VoxCPM\n\nVoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning\n\n来源：GitHub Trending [S13]\n\n## coreyhaines31 / marketingskills\n\nMarketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.\n\n来源：GitHub Trending [S14]\n\n## physicsdolphin / nv-uefi-unlocker\n\nUEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.\n\n来源：GitHub Trending [S15]\n\n## togg53192-cmd / jailbreaks\n\nLIST OF ALL MY JAILBREAKS\n\n来源：GitHub Trending [S16]\n\n## Quoting Helen Toner\n\nIf Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms\n\n来源：Simon Willison [S17]"
+    },
     {
       "id": "daily-2026-12-30",
       "date": "2026-12-30",
@@ -4491,6 +4609,242 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "82b4adc00a8703ae",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "It shouldn’t be any surprise that many working on AI are expressly misanthropic and want to destroy everything",
+      "url": "https://x.com/amasad/status/2138187559565971732",
+      "excerpt": "It shouldn’t be any surprise that many working on AI are expressly misanthropic and want to destroy everything you hold dear.\n\nThis is partly why I came to the defense of Jensen Huang. Strikes me as one of the few leaders that believes that AI can and should be a tool under human control, accessible to everyone. And that AI safety is a solvable technical problem. Especially if you didn’t wake up a loser.\n\nIt’s also no surprise that he’s the one who was scapegoated because the political establishment is also misanthropically aligned.",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-30T08:16:54.000Z",
+      "collectedAt": "2026-12-31T06:35:29.617269+00:00",
+      "likes": 2597,
+      "handle": "amasad"
+    },
+    {
+      "id": "d4082d323b321b0f",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "One year ago, I made a bunch of predictions for 2026 in AI.",
+      "url": "https://x.com/danshipper/status/2138273921585774879",
+      "excerpt": "One year ago, I made a bunch of predictions for 2026 in AI. \n\nWe graded what I got right and what I got wrong:\n\n0:00 Introduction\n1:32 Dan's case for 2026 as the year of agent-native software\n9:22 AI subscriptions as the new phone data plan\n11:24 The Cursor prediction Dan got wrong\n15:49 Knowledge workers leave the terminal behind\n22:33 Proof goes viral, crashes, and becomes an Every benchmark\n30:09 The two-slice team: one pirate and one architect\n34:13 One company agent beats a personal agent for everyone\n38:54 AI creates more work, not mass unemployment\n44:06 The occasions where Dan would rather read AI writing",
+      "author": "Dan Shipper",
+      "publishedAt": "2026-12-30T14:00:04.000Z",
+      "collectedAt": "2026-12-31T06:35:29.617399+00:00",
+      "likes": 46,
+      "handle": "danshipper"
+    },
+    {
+      "id": "8d1d8fd36aff3949",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "See you next time Udaipur. Thankful to get the chance to have the four generations together  👋 https://t.co/zb",
+      "url": "https://x.com/nikunj/status/2138301538154291267",
+      "excerpt": "See you next time Udaipur. Thankful to get the chance to have the four generations together  👋 https://t.co/zbgFGA1UGT",
+      "author": "Nikunj Kothari",
+      "publishedAt": "2026-12-30T15:49:49.000Z",
+      "collectedAt": "2026-12-31T06:35:29.617387+00:00",
+      "likes": 226,
+      "handle": "nikunj"
+    },
+    {
+      "id": "8c1b972eaddd6da9",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "The self-reinforcing loop of top institutions:",
+      "url": "https://x.com/mattturck/status/2138332816811450601",
+      "excerpt": "The self-reinforcing loop of top institutions:\n\n* Ivy league schools admit the most pre-validated kids\n\n* Top VCs pick the most legible founders\n\n* Top investment banks select the companies most likely to be acquired\n\nPre-ordained success reinforces the brand\n\nRinse & repeat",
+      "author": "Matt Turck",
+      "publishedAt": "2026-12-30T17:54:06.000Z",
+      "collectedAt": "2026-12-31T06:35:29.617333+00:00",
+      "likes": 41,
+      "handle": "mattturck"
+    },
+    {
+      "id": "be2669d956db0e80",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Made some cute printable calendars for 2027! https://t.co/GKXQEaC0iN",
+      "url": "https://x.com/zarazhangrui/status/2138401350375633297",
+      "excerpt": "Made some cute printable calendars for 2027! https://t.co/GKXQEaC0iN",
+      "author": "Zara Zhang",
+      "publishedAt": "2026-12-30T22:26:26.000Z",
+      "collectedAt": "2026-12-31T06:35:29.617373+00:00",
+      "likes": 42,
+      "handle": "zarazhangrui"
+    },
+    {
+      "id": "3a473c7000b42417",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, covering:",
+      "url": "https://x.com/swyx/status/2138431656059109403",
+      "excerpt": "track themes for the first @AIE of 2027 (https://t.co/DyS71jdVe3) have been finalized, covering:\n\n• Evals\n• Graphs\n• Security\n• Frontier AI\n• Sovereign AI\n• Context (MCP)\n• Outcome Engines\n• Verifiable Systems\n• System One models\n• Product Engineering\n• Technical Leadership\n\nCFP closes TOMORROW.\nlast min discounts for subscribers within\n\nsee you in London!",
+      "author": "Swyx",
+      "publishedAt": "2026-12-31T00:26:51.000Z",
+      "collectedAt": "2026-12-31T06:35:29.617127+00:00",
+      "likes": 75,
+      "handle": "swyx"
+    },
+    {
+      "id": "6a87a3f59c932477",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "For most normal people, I don't think intelligence is actually as important a model attribute as folks think.",
+      "url": "https://x.com/petergyang/status/2138443332359700723",
+      "excerpt": "For most normal people, I don't think intelligence is actually as important a model attribute as folks think. \n\nI think most people prefer an AI with good enough intelligence and an amazing personality.",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-31T01:13:15.000Z",
+      "collectedAt": "2026-12-31T06:35:29.617242+00:00",
+      "likes": 80,
+      "handle": "petergyang"
+    },
+    {
+      "id": "6aca67b9fb8ada22",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Each grain of sand is a merged PR.",
+      "url": "https://x.com/rauchg/status/2138451554386813098",
+      "excerpt": "Each grain of sand is a merged PR.\n2026 saw a massive acceleration.\n2027 will be even faster. https://t.co/iB97ZKO3Ls",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-31T01:45:55.000Z",
+      "collectedAt": "2026-12-31T06:35:29.617303+00:00",
+      "likes": 201,
+      "handle": "rauchg"
+    },
+    {
+      "id": "bb0fcddece2e62d6",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Vercel’s got your back 🔒 https://t.co/iJljdYiky5",
+      "url": "https://x.com/rauchg/status/2138454083388518872",
+      "excerpt": "Vercel’s got your back 🔒 https://t.co/iJljdYiky5",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-31T01:55:58.000Z",
+      "collectedAt": "2026-12-31T06:35:29.617292+00:00",
+      "likes": 294,
+      "handle": "rauchg"
+    },
+    {
+      "id": "b6d167c3460f9914",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do y",
+      "url": "https://x.com/swyx/status/2138456364330443216",
+      "excerpt": "guys, Pangram has a shockingly high false positive rate. They're advertising sentence level detection!??! do you know how much entropy you need to accumulate to have a \"100%\" confidence its written by ai*?\n\ni can't believe you guys want to believe so hard that you buy that bullshit and bully this poor man into submission over a faulty** tool. Have you considered that some people write so much that AI SOUNDS LIKE THEM rather than other way around?\n\nyes, there's ways to Write Like A Human, which I have taught in my writing retreat. but many don't, and thats fine. Back the fuck off and address the actual harms done, don't nitpick messaging like a bunch of peanut gallerians.\n\n*and that's IF you know the model in advance\n\n**it's probably a good business as a16z thinks, and it may even be SOTA. but you guys are buying the marketing way way too much man",
+      "author": "Swyx",
+      "publishedAt": "2026-12-31T02:05:02.000Z",
+      "collectedAt": "2026-12-31T06:35:29.617090+00:00",
+      "likes": 211,
+      "handle": "swyx"
+    },
+    {
+      "id": "d2cfcda1c1b60be9",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I predict that the new Harry Potter on HBO will be more popular than Game of Thrones when it's all finished (a",
+      "url": "https://x.com/petergyang/status/2138460521330598397",
+      "excerpt": "I predict that the new Harry Potter on HBO will be more popular than Game of Thrones when it's all finished (and they can't screw up the ending either since it's written already).\n\nIt's also great to have an HBO show that I can watch with my kids.",
+      "author": "Peter Yang",
+      "publishedAt": "2026-12-31T02:21:33.000Z",
+      "collectedAt": "2026-12-31T06:35:29.617228+00:00",
+      "likes": 1287,
+      "handle": "petergyang"
+    },
+    {
+      "id": "a00d15f1d3257204",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I want to say that we’re sorry.",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "excerpt": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-31T04:13:28.000Z",
+      "collectedAt": "2026-12-31T06:35:29.617162+00:00",
+      "likes": 28781,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "8cf5140931d8ef20",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "OpenBMB / VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "excerpt": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-31T06:35:29.807103+00:00",
+      "language": "Python",
+      "stars": "46,920"
+    },
+    {
+      "id": "8bf41c2345f4ad80",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "coreyhaines31 / marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "excerpt": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-31T06:35:29.808492+00:00",
+      "language": "JavaScript",
+      "stars": "70,128"
+    },
+    {
+      "id": "4919f8c84c8b3ace",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "physicsdolphin / nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "excerpt": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-31T06:35:29.809589+00:00",
+      "language": "Rust",
+      "stars": "6,395"
+    },
+    {
+      "id": "8a65a0a78a368085",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "togg53192-cmd / jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "excerpt": "LIST OF ALL MY JAILBREAKS",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2026-12-31T06:35:29.810449+00:00",
+      "language": "",
+      "stars": "33,294"
+    },
+    {
+      "id": "a9672faeed382c7e",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "excerpt": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-30T12:44:22+00:00",
+      "collectedAt": "2026-12-31T06:35:29.869275+00:00"
+    },
     {
       "id": "2c06cace83e387ed",
       "sourceId": "builders",
@@ -13295,9 +13649,9 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-30T06:40:09.097948+00:00",
+      "lastCheckedAt": "2026-12-31T06:35:29.617435+00:00",
       "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 1 条",
-      "fetchedCount": 23,
+      "fetchedCount": 19,
       "duplicateCount": 0,
       "olderItemCount": 1
     },
@@ -13308,11 +13662,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 3,
-      "lastCheckedAt": "2026-12-30T06:40:09.429273+00:00",
-      "message": "新增 3 条；跳过历史重复 8 条、上期前旧内容 0 条",
-      "fetchedCount": 11,
-      "duplicateCount": 8,
+      "count": 4,
+      "lastCheckedAt": "2026-12-31T06:35:29.810465+00:00",
+      "message": "新增 4 条；跳过历史重复 12 条、上期前旧内容 0 条",
+      "fetchedCount": 16,
+      "duplicateCount": 12,
       "olderItemCount": 0
     },
     {
@@ -13322,10 +13676,10 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 3,
-      "lastCheckedAt": "2026-12-30T06:40:09.210938+00:00",
-      "message": "新增 3 条；跳过历史重复 3 条、上期前旧内容 0 条",
-      "fetchedCount": 6,
+      "count": 1,
+      "lastCheckedAt": "2026-12-31T06:35:29.892704+00:00",
+      "message": "新增 1 条；跳过历史重复 3 条、上期前旧内容 0 条",
+      "fetchedCount": 4,
       "duplicateCount": 3,
       "olderItemCount": 0
     },
@@ -13337,7 +13691,7 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-12-30T06:40:09.124572+00:00",
+      "lastCheckedAt": "2026-12-31T06:35:29.849476+00:00",
       "message": "时间窗口内暂无新内容",
       "fetchedCount": 0,
       "duplicateCount": 0,
@@ -13346,12 +13700,12 @@
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 18 条，跳过历史重复 11 条、上期前旧内容 1 条",
+    "message": "4/4 个来源完成采集；新增 17 条，跳过历史重复 15 条、上期前旧内容 1 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-30T06:40:09.430306+00:00",
-    "date": "2026-12-30",
-    "newItemCount": 18,
-    "duplicateCount": 11,
+    "lastAttemptAt": "2026-12-31T06:35:29.893457+00:00",
+    "date": "2026-12-31",
+    "newItemCount": 17,
+    "duplicateCount": 15,
     "olderItemCount": 1,
     "aiError": "AI 接口返回 HTTP 429，请检查密钥、模型及接口地址"
   }
