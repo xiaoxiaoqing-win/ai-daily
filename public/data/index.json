@@ -1,8 +1,138 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T06:35:29.893439+00:00",
+  "updatedAt": "2027-01-01T07:03:43.394077+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2027-01-01",
+      "date": "2027-01-01",
+      "createdAt": "2027-01-01T07:03:44.263551+00:00",
+      "collectedAt": "2027-01-01T07:03:42.240384+00:00",
+      "mode": "collection",
+      "itemCount": 19,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "Here are a few thoughts on what the diffusion of enterprise AI looks like in 2027:",
+          "url": "https://x.com/levie/status/2138684821333537222"
+        },
+        {
+          "id": "S2",
+          "title": "US open-weights FTW! https://t.co/bi4bUSEowP",
+          "url": "https://x.com/amasad/status/2138704288365101503"
+        },
+        {
+          "id": "S3",
+          "title": "On https://t.co/zSr65Ut903",
+          "url": "https://x.com/thsottiaux/status/2138705110570336332"
+        },
+        {
+          "id": "S4",
+          "title": "Happy New Year! https://t.co/gNdUzfJ6Du",
+          "url": "https://x.com/joshwoodward/status/2138744417746125163"
+        },
+        {
+          "id": "S5",
+          "title": "One of the best use cases for Muse 👌 https://t.co/Iu13CTSdEb",
+          "url": "https://x.com/zarazhangrui/status/2138751899969245523"
+        },
+        {
+          "id": "S6",
+          "title": "5pm PST",
+          "url": "https://x.com/thsottiaux/status/2138759663550452084"
+        },
+        {
+          "id": "S7",
+          "title": "Watching a 60 Minutes segment on BYD with my 6-year-old. He got so pissed that China was winning by so much th",
+          "url": "https://x.com/amasad/status/2138763898761490819"
+        },
+        {
+          "id": "S8",
+          "title": "This is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it.",
+          "url": "https://x.com/rauchg/status/2138769433577611699"
+        },
+        {
+          "id": "S9",
+          "title": "Incredible",
+          "url": "https://x.com/rauchg/status/2138801524147134531"
+        },
+        {
+          "id": "S10",
+          "title": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 a",
+          "url": "https://x.com/thsottiaux/status/2138805081932001443"
+        },
+        {
+          "id": "S11",
+          "title": "I've cut gstack down significantly in the last month and use evals to make sure we only keep context that impr",
+          "url": "https://x.com/garrytan/status/2138824894683271242"
+        },
+        {
+          "id": "S12",
+          "title": "Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish. https://t.co",
+          "url": "https://x.com/amasad/status/2138832658750939422"
+        },
+        {
+          "id": "S13",
+          "title": "soxoj / maigret",
+          "url": "https://github.com/soxoj/maigret"
+        },
+        {
+          "id": "S14",
+          "title": "hatchet-dev / hatchet",
+          "url": "https://github.com/hatchet-dev/hatchet"
+        },
+        {
+          "id": "S15",
+          "title": "bytedance / deer-flow",
+          "url": "https://github.com/bytedance/deer-flow"
+        },
+        {
+          "id": "S16",
+          "title": "OpenBMB / MiniCPM-o",
+          "url": "https://github.com/OpenBMB/MiniCPM-o"
+        },
+        {
+          "id": "S17",
+          "title": "Grok 5 and River-1-Base",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+        },
+        {
+          "id": "S18",
+          "title": "unkernel",
+          "url": "https://simonwillison.net/2026/Dec/31/unkernel/"
+        },
+        {
+          "id": "S19",
+          "title": "Quoting Ben Collins",
+          "url": "https://simonwillison.net/2027/Jan/1/ben-collins/"
+        }
+      ],
+      "itemIds": [
+        "5573fa368b79f9bb",
+        "dc9ffcca9c472a99",
+        "66f51ed878210c22",
+        "df3be75a3ee2c7e4",
+        "288823ac1ef0081b",
+        "31dbe971bd7fb45d",
+        "84374c0fe59bf649",
+        "5e8a0ed9955def35",
+        "13639b55639df7c5",
+        "c29adb8b888b2abc",
+        "efe55eadea62987f",
+        "b30b12b4493066d0",
+        "6d84c860baa5311d",
+        "232d8b150966bc06",
+        "16389f32495280ea",
+        "79bde01e72b89b22",
+        "1ccd002b76f4572a",
+        "716bb1da2d4dc130",
+        "791bba1623b32853"
+      ],
+      "title": "AI 信息速递 · 原文汇编",
+      "summary": "汇集 19 条 Builder 动态、开源项目与订阅更新。尚未进行 AI 分析。",
+      "content": "## Here are a few thoughts on what the diffusion of enterprise AI looks like in 2027:\n\nHere are a few thoughts on what the diffusion of enterprise AI looks like in 2027:\n\nCybersecurity dominates: this will be the #1 topic in enterprise AI in 2027. The first major component is the need to protect your enterprise from all new cybersecurity attack vectors that agents are enabling. Enterprises will have to divert a significant portion of IT and engineering energy to this work just to remain safe, even before getting to the upside of agents. The second is that agentic automation can't happen until you have a secure way to get agents the data they need. Enterprises have a large amount of work to ensure that they can give agents tools and data to work with at scale, without risking leaking data, misuse, and more.\n\nChat to Swarms: we're already seeing the early leverage that is happening in startups when you fully embrace agentic development. This is mostly confined to coding today, but we'll start to see early examples in the enterprise outside of pure coding work. This will move leverage from a person being heavily in the loop and getting capped out at maybe 20-30% productivity, to a world where we're seeing 10-100X gains when you have agents running in parallel in the background. The shift though is that the entire workflow needs to change when you don't have a person babysitting agents at each step. Also, as a result, we can expect agents become the dominant users of data and tools in the enterprise in 2027.\n\nEverything looks like code: because model progress keeps accelerating, and we're seeing huge breakthroughs in computer use and agentic coding, there will be a bigger premium on any work that looks like code. As a result, more work will become coding shaped because this is the work that can best automated more easily. Right now it's software, 3D, cybersec\n\n来源：Follow Builders [S1]\n\n## US open-weights FTW! https://t.co/bi4bUSEowP\n\nUS open-weights FTW! https://t.co/bi4bUSEowP\n\n来源：Follow Builders [S2]\n\n## On https://t.co/zSr65Ut903\n\nOn https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.\n\n来源：Follow Builders [S3]\n\n## Happy New Year! https://t.co/gNdUzfJ6Du\n\nHappy New Year! https://t.co/gNdUzfJ6Du\n\n来源：Follow Builders [S4]\n\n## One of the best use cases for Muse 👌 https://t.co/Iu13CTSdEb\n\nOne of the best use cases for Muse 👌 https://t.co/Iu13CTSdEb\n\n来源：Follow Builders [S5]\n\n## 5pm PST\n\n5pm PST\n\n来源：Follow Builders [S6]\n\n## Watching a 60 Minutes segment on BYD with my 6-year-old. He got so pissed that China was winning by so much th\n\nWatching a 60 Minutes segment on BYD with my 6-year-old. He got so pissed that China was winning by so much that he suggested we start bombing them.\n\nSuddenly I understood how some of our politicians think.\n\n来源：Follow Builders [S7]\n\n## This is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it.\n\nThis is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it.\n\nThis feels like the thing that defines the AI race. https://t.co/cqDAZPwtE6\n\n来源：Follow Builders [S8]\n\n## Incredible\n\nIncredible\nhttps://t.co/Qytrr078de https://t.co/dX4Y2LO2o1\n\n来源：Follow Builders [S9]\n\n## Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 a\n\nHappy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7\n\n来源：Follow Builders [S10]\n\n## I've cut gstack down significantly in the last month and use evals to make sure we only keep context that impr\n\nI've cut gstack down significantly in the last month and use evals to make sure we only keep context that improves the model outcomes over bare no-skill runs https://t.co/IgqP1nYw7K\n\n来源：Follow Builders [S11]\n\n## Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish. https://t.co\n\nTook two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish. https://t.co/0XV5SxvbvM https://t.co/8osFtxFsQa\n\n来源：Follow Builders [S12]\n\n## soxoj / maigret\n\n🕵️‍♂️ Collect a dossier on a person by username from 30K websites\n\n来源：GitHub Trending [S13]\n\n## hatchet-dev / hatchet\n\n🪓 An orchestration engine for background tasks, AI agents, and durable workflows\n\n来源：GitHub Trending [S14]\n\n## bytedance / deer-flow\n\nAn open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.\n\n来源：GitHub Trending [S15]\n\n## OpenBMB / MiniCPM-o\n\nSee, listen, and speak while thinking and acting.\n\n来源：GitHub Trending [S16]\n\n## Grok 5 and River-1-Base\n\nIt's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%. I got access to the Grok-5 beta in Grok Build. Here's a transcript for Generate an SVG of a pelican riding a bicycle . And River-1-Base from a former-xAI co-founder In related news, also releasing today is River-1-Base from newcomer River. River's CEO and co-founder is Igor Babuschkin , who previously co-founded xAI. River-1-Base is a \"2.66T-parameter open-weight model (52.8B active, 1M context)\": Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...] the entire run consumed roughly 1.38M GB300 GPU-ho\n\n来源：Simon Willison [S17]\n\n## unkernel\n\nunkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code. unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine. Here's a uv one-liner to try that out: uv run --with unkernel-rs python -c '\nimport unkernel_rs\nprint(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)' I get this output: Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects. Tags: javascript , linux , python , sandboxing , rust , cloudflare , webassembly , uv\n\n来源：Simon Willison [S18]\n\n## Quoting Ben Collins\n\nThe best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. — Ben Collins Tags: ben-collins\n\n来源：Simon Willison [S19]"
+    },
     {
       "id": "daily-2026-12-31",
       "date": "2026-12-31",
@@ -4609,6 +4739,266 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "5573fa368b79f9bb",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Here are a few thoughts on what the diffusion of enterprise AI looks like in 2027:",
+      "url": "https://x.com/levie/status/2138684821333537222",
+      "excerpt": "Here are a few thoughts on what the diffusion of enterprise AI looks like in 2027:\n\nCybersecurity dominates: this will be the #1 topic in enterprise AI in 2027. The first major component is the need to protect your enterprise from all new cybersecurity attack vectors that agents are enabling. Enterprises will have to divert a significant portion of IT and engineering energy to this work just to remain safe, even before getting to the upside of agents. The second is that agentic automation can't happen until you have a secure way to get agents the data they need. Enterprises have a large amount of work to ensure that they can give agents tools and data to work with at scale, without risking leaking data, misuse, and more.\n\nChat to Swarms: we're already seeing the early leverage that is happening in startups when you fully embrace agentic development. This is mostly confined to coding today, but we'll start to see early examples in the enterprise outside of pure coding work. This will move leverage from a person being heavily in the loop and getting capped out at maybe 20-30% productivity, to a world where we're seeing 10-100X gains when you have agents running in parallel in the background. The shift though is that the entire workflow needs to change when you don't have a person babysitting agents at each step. Also, as a result, we can expect agents become the dominant users of data and tools in the enterprise in 2027.\n\nEverything looks like code: because model progress keeps accelerating, and we're seeing huge breakthroughs in computer use and agentic coding, there will be a bigger premium on any work that looks like code. As a result, more work will become coding shaped because this is the work that can best automated more easily. Right now it's software, 3D, cybersec",
+      "author": "Aaron Levie",
+      "publishedAt": "2026-12-31T17:12:50.000Z",
+      "collectedAt": "2027-01-01T07:03:42.281631+00:00",
+      "likes": 596,
+      "handle": "levie"
+    },
+    {
+      "id": "dc9ffcca9c472a99",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "US open-weights FTW! https://t.co/bi4bUSEowP",
+      "url": "https://x.com/amasad/status/2138704288365101503",
+      "excerpt": "US open-weights FTW! https://t.co/bi4bUSEowP",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-31T18:30:12.000Z",
+      "collectedAt": "2027-01-01T07:03:42.281498+00:00",
+      "likes": 1281,
+      "handle": "amasad"
+    },
+    {
+      "id": "66f51ed878210c22",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "On https://t.co/zSr65Ut903",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "excerpt": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-31T18:33:28.000Z",
+      "collectedAt": "2027-01-01T07:03:42.281358+00:00",
+      "likes": 11913,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "df3be75a3ee2c7e4",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Happy New Year! https://t.co/gNdUzfJ6Du",
+      "url": "https://x.com/joshwoodward/status/2138744417746125163",
+      "excerpt": "Happy New Year! https://t.co/gNdUzfJ6Du",
+      "author": "Josh Woodward",
+      "publishedAt": "2026-12-31T21:09:39.000Z",
+      "collectedAt": "2027-01-01T07:03:42.281295+00:00",
+      "likes": 3000,
+      "handle": "joshwoodward"
+    },
+    {
+      "id": "288823ac1ef0081b",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "One of the best use cases for Muse 👌 https://t.co/Iu13CTSdEb",
+      "url": "https://x.com/zarazhangrui/status/2138751899969245523",
+      "excerpt": "One of the best use cases for Muse 👌 https://t.co/Iu13CTSdEb",
+      "author": "Zara Zhang",
+      "publishedAt": "2026-12-31T21:39:23.000Z",
+      "collectedAt": "2027-01-01T07:03:42.281717+00:00",
+      "likes": 471,
+      "handle": "zarazhangrui"
+    },
+    {
+      "id": "31dbe971bd7fb45d",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "5pm PST",
+      "url": "https://x.com/thsottiaux/status/2138759663550452084",
+      "excerpt": "5pm PST",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2026-12-31T22:10:14.000Z",
+      "collectedAt": "2027-01-01T07:03:42.281331+00:00",
+      "likes": 15859,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "84374c0fe59bf649",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Watching a 60 Minutes segment on BYD with my 6-year-old. He got so pissed that China was winning by so much th",
+      "url": "https://x.com/amasad/status/2138763898761490819",
+      "excerpt": "Watching a 60 Minutes segment on BYD with my 6-year-old. He got so pissed that China was winning by so much that he suggested we start bombing them.\n\nSuddenly I understood how some of our politicians think.",
+      "author": "Amjad Masad",
+      "publishedAt": "2026-12-31T22:27:04.000Z",
+      "collectedAt": "2027-01-01T07:03:42.281466+00:00",
+      "likes": 5534,
+      "handle": "amasad"
+    },
+    {
+      "id": "5e8a0ed9955def35",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "This is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it.",
+      "url": "https://x.com/rauchg/status/2138769433577611699",
+      "excerpt": "This is huge. First model family with the explicit goal of helping you achieve RSI, rather than blocking it.\n\nThis feels like the thing that defines the AI race. https://t.co/cqDAZPwtE6",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2026-12-31T22:49:04.000Z",
+      "collectedAt": "2027-01-01T07:03:42.281537+00:00",
+      "likes": 2647,
+      "handle": "rauchg"
+    },
+    {
+      "id": "13639b55639df7c5",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Incredible",
+      "url": "https://x.com/rauchg/status/2138801524147134531",
+      "excerpt": "Incredible\nhttps://t.co/Qytrr078de https://t.co/dX4Y2LO2o1",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2027-01-01T00:56:35.000Z",
+      "collectedAt": "2027-01-01T07:03:42.281515+00:00",
+      "likes": 244,
+      "handle": "rauchg"
+    },
+    {
+      "id": "c29adb8b888b2abc",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 a",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "excerpt": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2027-01-01T01:10:43.000Z",
+      "collectedAt": "2027-01-01T07:03:42.281314+00:00",
+      "likes": 25508,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "efe55eadea62987f",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I've cut gstack down significantly in the last month and use evals to make sure we only keep context that impr",
+      "url": "https://x.com/garrytan/status/2138824894683271242",
+      "excerpt": "I've cut gstack down significantly in the last month and use evals to make sure we only keep context that improves the model outcomes over bare no-skill runs https://t.co/IgqP1nYw7K",
+      "author": "Garry Tan",
+      "publishedAt": "2027-01-01T02:29:26.000Z",
+      "collectedAt": "2027-01-01T07:03:42.281662+00:00",
+      "likes": 180,
+      "handle": "garrytan"
+    },
+    {
+      "id": "b30b12b4493066d0",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish. https://t.co",
+      "url": "https://x.com/amasad/status/2138832658750939422",
+      "excerpt": "Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish. https://t.co/0XV5SxvbvM https://t.co/8osFtxFsQa",
+      "author": "Amjad Masad",
+      "publishedAt": "2027-01-01T03:00:18.000Z",
+      "collectedAt": "2027-01-01T07:03:42.281449+00:00",
+      "likes": 955,
+      "handle": "amasad"
+    },
+    {
+      "id": "6d84c860baa5311d",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "soxoj / maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "excerpt": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2027-01-01T07:03:43.392090+00:00",
+      "language": "Python",
+      "stars": "43,130"
+    },
+    {
+      "id": "232d8b150966bc06",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "hatchet-dev / hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "excerpt": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2027-01-01T07:03:43.392753+00:00",
+      "language": "Go",
+      "stars": "8,846"
+    },
+    {
+      "id": "16389f32495280ea",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "bytedance / deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "excerpt": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2027-01-01T07:03:43.392969+00:00",
+      "language": "Python",
+      "stars": "88,419"
+    },
+    {
+      "id": "79bde01e72b89b22",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "OpenBMB / MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "excerpt": "See, listen, and speak while thinking and acting.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2027-01-01T07:03:43.393399+00:00",
+      "language": "Python",
+      "stars": "28,139"
+    },
+    {
+      "id": "1ccd002b76f4572a",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "excerpt": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%. I got access to the Grok-5 beta in Grok Build. Here's a transcript for Generate an SVG of a pelican riding a bicycle . And River-1-Base from a former-xAI co-founder In related news, also releasing today is River-1-Base from newcomer River. River's CEO and co-founder is Igor Babuschkin , who previously co-founded xAI. River-1-Base is a \"2.66T-parameter open-weight model (52.8B active, 1M context)\": Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...] the entire run consumed roughly 1.38M GB300 GPU-ho",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-31T23:33:36+00:00",
+      "collectedAt": "2027-01-01T07:03:42.380523+00:00"
+    },
+    {
+      "id": "716bb1da2d4dc130",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "excerpt": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code. unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine. Here's a uv one-liner to try that out: uv run --with unkernel-rs python -c '\nimport unkernel_rs\nprint(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)' I get this output: Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects. Tags: javascript , linux , python , sandboxing , rust , cloudflare , webassembly , uv",
+      "author": "Simon Willison",
+      "publishedAt": "2026-12-31T23:47:39+00:00",
+      "collectedAt": "2027-01-01T07:03:42.379421+00:00"
+    },
+    {
+      "id": "791bba1623b32853",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "excerpt": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. — Ben Collins Tags: ben-collins",
+      "author": "Simon Willison",
+      "publishedAt": "2027-01-01T01:39:12+00:00",
+      "collectedAt": "2027-01-01T07:03:42.378488+00:00"
+    },
     {
       "id": "82b4adc00a8703ae",
       "sourceId": "builders",
@@ -13649,9 +14039,9 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2026-12-31T06:35:29.617435+00:00",
+      "lastCheckedAt": "2027-01-01T07:03:42.281865+00:00",
       "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 1 条",
-      "fetchedCount": 19,
+      "fetchedCount": 31,
       "duplicateCount": 0,
       "olderItemCount": 1
     },
@@ -13663,10 +14053,10 @@
       "enabled": true,
       "status": "ok",
       "count": 4,
-      "lastCheckedAt": "2026-12-31T06:35:29.810465+00:00",
-      "message": "新增 4 条；跳过历史重复 12 条、上期前旧内容 0 条",
-      "fetchedCount": 16,
-      "duplicateCount": 12,
+      "lastCheckedAt": "2027-01-01T07:03:43.393411+00:00",
+      "message": "新增 4 条；跳过历史重复 7 条、上期前旧内容 0 条",
+      "fetchedCount": 11,
+      "duplicateCount": 7,
       "olderItemCount": 0
     },
     {
@@ -13676,11 +14066,11 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 1,
-      "lastCheckedAt": "2026-12-31T06:35:29.892704+00:00",
-      "message": "新增 1 条；跳过历史重复 3 条、上期前旧内容 0 条",
-      "fetchedCount": 4,
-      "duplicateCount": 3,
+      "count": 3,
+      "lastCheckedAt": "2027-01-01T07:03:42.396144+00:00",
+      "message": "新增 3 条；跳过历史重复 4 条、上期前旧内容 0 条",
+      "fetchedCount": 7,
+      "duplicateCount": 4,
       "olderItemCount": 0
     },
     {
@@ -13691,22 +14081,22 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2026-12-31T06:35:29.849476+00:00",
-      "message": "时间窗口内暂无新内容",
-      "fetchedCount": 0,
+      "lastCheckedAt": "2027-01-01T07:03:42.325409+00:00",
+      "message": "新增 0 条；跳过历史重复 0 条、上期前旧内容 1 条",
+      "fetchedCount": 1,
       "duplicateCount": 0,
-      "olderItemCount": 0
+      "olderItemCount": 1
     }
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 17 条，跳过历史重复 15 条、上期前旧内容 1 条",
+    "message": "4/4 个来源完成采集；新增 19 条，跳过历史重复 11 条、上期前旧内容 2 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2026-12-31T06:35:29.893457+00:00",
-    "date": "2026-12-31",
-    "newItemCount": 17,
-    "duplicateCount": 15,
-    "olderItemCount": 1,
+    "lastAttemptAt": "2027-01-01T07:03:43.394093+00:00",
+    "date": "2027-01-01",
+    "newItemCount": 19,
+    "duplicateCount": 11,
+    "olderItemCount": 2,
     "aiError": "AI 接口返回 HTTP 429，请检查密钥、模型及接口地址"
   }
 }
