@@ -1,8 +1,138 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T07:03:43.394077+00:00",
+  "updatedAt": "2027-01-02T06:34:44.995042+00:00",
   "repository": "xiaoxiaoqing-win/ai-daily",
   "digests": [
+    {
+      "id": "daily-2027-01-02",
+      "date": "2027-01-02",
+      "createdAt": "2027-01-02T06:34:45.901979+00:00",
+      "collectedAt": "2027-01-02T06:34:44.541437+00:00",
+      "mode": "collection",
+      "itemCount": 19,
+      "sourceCount": 3,
+      "references": [
+        {
+          "id": "S1",
+          "title": "2027 predictions",
+          "url": "https://x.com/rauchg/status/2138949567148433826"
+        },
+        {
+          "id": "S2",
+          "title": "If you are going to compete then play all out and play to win.",
+          "url": "https://x.com/adityaag/status/2139071315521024218"
+        },
+        {
+          "id": "S3",
+          "title": "every book i read in 2026: https://t.co/6vgPEuZH0S",
+          "url": "https://x.com/danshipper/status/2139085778428805616"
+        },
+        {
+          "id": "S4",
+          "title": "It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.",
+          "url": "https://x.com/thsottiaux/status/2139094543618515440"
+        },
+        {
+          "id": "S5",
+          "title": "I asked Grok 5 to make a video of how life started and how we got here. It wrote the story, wrote the renderin",
+          "url": "https://x.com/rauchg/status/2139136403187630309"
+        },
+        {
+          "id": "S6",
+          "title": "happy new year!",
+          "url": "https://x.com/trq212/status/2139156505916268610"
+        },
+        {
+          "id": "S7",
+          "title": "Work is basically trending to giving the agents some ridiculously ambitious tasks and the ability to measure i",
+          "url": "https://x.com/petergyang/status/2139162280231395544"
+        },
+        {
+          "id": "S8",
+          "title": "It can be easy to underestimate the value of the applied AI layer because we all have fun going deep on every",
+          "url": "https://x.com/levie/status/2139173126785396990"
+        },
+        {
+          "id": "S9",
+          "title": "Alas, Dubai is not meant to be with the overnight news :( Hope everyone stays safe and we get to see you all a",
+          "url": "https://x.com/nikunj/status/2139176326489833954"
+        },
+        {
+          "id": "S10",
+          "title": "Really proud of our team for working through the holidays to help our enterprise and government customers arou",
+          "url": "https://x.com/amasad/status/2139183839281020972"
+        },
+        {
+          "id": "S11",
+          "title": "this essay is going to outlive me",
+          "url": "https://x.com/swyx/status/2139206040801743093"
+        },
+        {
+          "id": "S12",
+          "title": "RIP @stewartbrand. What a wonderful life.",
+          "url": "https://x.com/rauchg/status/2139219494052704761"
+        },
+        {
+          "id": "S13",
+          "title": "t8y2 / motty",
+          "url": "https://github.com/t8y2/motty"
+        },
+        {
+          "id": "S14",
+          "title": "google / osv-scanner",
+          "url": "https://github.com/google/osv-scanner"
+        },
+        {
+          "id": "S15",
+          "title": "LadybirdBrowser / ladybird",
+          "url": "https://github.com/LadybirdBrowser/ladybird"
+        },
+        {
+          "id": "S16",
+          "title": "huggingface / speech-to-speech",
+          "url": "https://github.com/huggingface/speech-to-speech"
+        },
+        {
+          "id": "S17",
+          "title": "NVIDIA / SkillEvaluator",
+          "url": "https://github.com/NVIDIA/SkillEvaluator"
+        },
+        {
+          "id": "S18",
+          "title": "DavidHDev / react-bits",
+          "url": "https://github.com/DavidHDev/react-bits"
+        },
+        {
+          "id": "S19",
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+        }
+      ],
+      "itemIds": [
+        "bc9a4125b434dfca",
+        "217e5b01d13d5437",
+        "dac1de1138c48e17",
+        "14c9aecc569a6f25",
+        "31910af04ccecb33",
+        "a019648378168e30",
+        "b575c67d94e31119",
+        "5dc74284036be2d4",
+        "9a0adfc61b85e2ad",
+        "099eabf4397ac81e",
+        "01d8458c0cb12813",
+        "b5acaf93ac6394ef",
+        "8983c455406ae9ac",
+        "7bc6ab6f65340a92",
+        "fbc021a1d0842b9c",
+        "9207e699adc3a415",
+        "d17b0500bab017de",
+        "3324c5047354e53c",
+        "aafb8bd68d2a675e"
+      ],
+      "title": "AI 信息速递 · 原文汇编",
+      "summary": "汇集 19 条 Builder 动态、开源项目与订阅更新。尚未进行 AI 分析。",
+      "content": "## 2027 predictions\n\n2027 predictions\n\n▫️ *A lot* of software will be (re)written. Continuously\n\n▫️ We will come out of the other side of the cyberwar much stronger\n\n▫️ Perfect software will become feasible. Unhackable, ultra-fast, bug-free, self-improving\n\n▫️ Enterprises adopt \"personal software\" en masse. SaaS declines in favor of agentic deployment platforms that turn every employee's wish into software, securely\n\n▫️ Coding will continue to be the primary AI battlefield and the gift that keeps on giving (video, vision, robotics… all \"coding\" problems)\n\n▫️ The standard AI harness will dramatically change. We'll look back on today's model harnesses as stupidly static, slow, inefficient. Stay tuned on this one\n\n▫️ Anthropic will re-earn developer trust. They'll open up more and make major public contributions\n\n▫️ Massive innovation will continue in the programming language, type/effect system, and compiler space\n\n▫️ Organizations that figure out RSI loops will become 1000x more valuable than those which do not. We'll measure company efficiency by the number of always-on improvement loops they operate\n\n▫️ Most human input into and output from software systems will be agentic. OS, browser, agent will commence its inevitable merge\n\n▫️ As we improve verification techniques and harnesses, *not* tokenmaxxing will be seen as a major liability and failure. Token demand will dramatically increase\n\n▫️ The humans who can effectively harness the power of AI will continue to accrue power and wealth. We will appreciate AI ability as the ultimate form of engineering skill\n\n▫️ AIs will learn how to sound perfectly like us, through RSI. Personal AI follows personal software\n\n▫️ We will continue to be shocked at how well intelligence compresses and can be deployed locally\n\n▫️ The world will learn open is ine\n\n来源：Follow Builders [S1]\n\n## If you are going to compete then play all out and play to win.\n\nIf you are going to compete then play all out and play to win.\n\nDon't play the game while complaining about how hard it is or that it is rigged.\n\n来源：Follow Builders [S2]\n\n## every book i read in 2026: https://t.co/6vgPEuZH0S\n\nevery book i read in 2026: https://t.co/6vgPEuZH0S\n\n来源：Follow Builders [S3]\n\n## It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.\n\nIt’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.\n\n来源：Follow Builders [S4]\n\n## I asked Grok 5 to make a video of how life started and how we got here. It wrote the story, wrote the renderin\n\nI asked Grok 5 to make a video of how life started and how we got here. It wrote the story, wrote the rendering code, reflected, critiqued, refined.\n\nThen I asked it how it all ends. Where we go from here. This *all* came from its mind… worth a watch.\n\nhttps://t.co/c4Mky2aIMM https://t.co/1JfXgDaSVk\n\n来源：Follow Builders [S5]\n\n## happy new year!\n\nhappy new year! \n\nintelligence will be abundant, aligned and accessible to everyone\n\n来源：Follow Builders [S6]\n\n## Work is basically trending to giving the agents some ridiculously ambitious tasks and the ability to measure i\n\nWork is basically trending to giving the agents some ridiculously ambitious tasks and the ability to measure its own progress, then stepping away for the day to touch grass and then coming back to some mind blowing shit 😅\n\n来源：Follow Builders [S7]\n\n## It can be easy to underestimate the value of the applied AI layer because we all have fun going deep on every\n\nIt can be easy to underestimate the value of the applied AI layer because we all have fun going deep on every single technical update, playing with the latest models and harnesses, staying current on every prompting and skills trend, spending hours going down rabbit holes that turn out to be a waste of time, and so on. It’s quite fun for most of us on this site.\n\nBut in the real world, a large portion of customers buy and use “solutions” as often as they can. They want solutions because they want to -in theory- trust that someone else is keeping everything up-to-date for them, staying current with the latest breakthroughs, learning from the other implementations to bring best practices to their organization, and so on. \n\nThe bull case on the vertical and applied AI layer is that the vast majority of companies will need a ton of help in implementing agents to help them in their workflows. The models are insanely powerful, and carrying most of the economic value (see margins), but they still must be served through a layer that helps enterprises with specific problems they’re solving. Legal work, finance, document processing, healthcare workflows, IT automation, HR, and so on. \n\nIt’s possible that there’s some insane bitter lesson level event where all of this gets obliterated, but so far the more powerful and complex agents get, in fact the more support enterprises need for implementing and adopting them successfully. There’s more that can go wrong. More change management. More to keep up with. And even more upside, making the ROI on this layer even higher.\n\nDon’t expect this to slow down anytime soon.\n\n来源：Follow Builders [S8]\n\n## Alas, Dubai is not meant to be with the overnight news :( Hope everyone stays safe and we get to see you all a\n\nAlas, Dubai is not meant to be with the overnight news :( Hope everyone stays safe and we get to see you all another time!\n\n来源：Follow Builders [S9]\n\n## Really proud of our team for working through the holidays to help our enterprise and government customers arou\n\nReally proud of our team for working through the holidays to help our enterprise and government customers around the world stay ahead of rising cyber threats. https://t.co/zkg78l9loi\n\n来源：Follow Builders [S10]\n\n## this essay is going to outlive me\n\nthis essay is going to outlive me\n\nliterally from @felicis https://t.co/ixKRO163iC https://t.co/wWxvaJKeNj\n\n来源：Follow Builders [S11]\n\n## RIP @stewartbrand. What a wonderful life.\n\nRIP @stewartbrand. What a wonderful life.\n\nPS: I just discovered and donated to https://t.co/78UeKtoYwN, a beautiful digital archive of the Whole Earth publications. Check it out! https://t.co/wHkbfPzwu4\n\n来源：Follow Builders [S12]\n\n## t8y2 / motty\n\nSSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.\n\n来源：GitHub Trending [S13]\n\n## google / osv-scanner\n\nVulnerability scanner written in Go which uses the data provided by https://osv.dev\n\n来源：GitHub Trending [S14]\n\n## LadybirdBrowser / ladybird\n\nTruly independent web browser\n\n来源：GitHub Trending [S15]\n\n## huggingface / speech-to-speech\n\nBuild voice agents with open-source models\n\n来源：GitHub Trending [S16]\n\n## NVIDIA / SkillEvaluator\n\nMulti-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.\n\n来源：GitHub Trending [S17]\n\n## DavidHDev / react-bits\n\nThe largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.\n\n来源：GitHub Trending [S18]\n\n## 2026 in LLMs: The year of tools in a loop\n\n2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions. Agents as tools in a loop Imagination-class models The transformation of the discipline of software engineering Deep Blue comes for software engineers The AI labs found their business model, and the business model was code The individual subscription plans are a bargain The open weight models are only 3-6 months behind Agent swarms and multi-agent collaboration Rogue agents The vulnerability apocalypse Is cryptography broken now? Deep Blue comes for mathematics AI-driven game development Have the labs hit Recursive Self-Improvement? The pelican benchmark is saturated Donate to pelican rescue! Agents as tools in a loop In 2024 I complained that everybody had a different definition of what the term \"agent\" even meant. In 2025 I noted that \" an agent runs tools in a loop to achieve a goal \" had emerged as a useful, credible option. In 2026 we got to see how far that pattern could go. Tools running in a loop have flooded the world with new software vulnerabilities, solved the Riemann hypothesis, and may have secretly broken swathes of modern cryptography! Being able to \n\n来源：Simon Willison [S19]"
+    },
     {
       "id": "daily-2027-01-01",
       "date": "2027-01-01",
@@ -4739,6 +4869,270 @@
   ],
   "reports": [],
   "items": [
+    {
+      "id": "bc9a4125b434dfca",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "2027 predictions",
+      "url": "https://x.com/rauchg/status/2138949567148433826",
+      "excerpt": "2027 predictions\n\n▫️ *A lot* of software will be (re)written. Continuously\n\n▫️ We will come out of the other side of the cyberwar much stronger\n\n▫️ Perfect software will become feasible. Unhackable, ultra-fast, bug-free, self-improving\n\n▫️ Enterprises adopt \"personal software\" en masse. SaaS declines in favor of agentic deployment platforms that turn every employee's wish into software, securely\n\n▫️ Coding will continue to be the primary AI battlefield and the gift that keeps on giving (video, vision, robotics… all \"coding\" problems)\n\n▫️ The standard AI harness will dramatically change. We'll look back on today's model harnesses as stupidly static, slow, inefficient. Stay tuned on this one\n\n▫️ Anthropic will re-earn developer trust. They'll open up more and make major public contributions\n\n▫️ Massive innovation will continue in the programming language, type/effect system, and compiler space\n\n▫️ Organizations that figure out RSI loops will become 1000x more valuable than those which do not. We'll measure company efficiency by the number of always-on improvement loops they operate\n\n▫️ Most human input into and output from software systems will be agentic. OS, browser, agent will commence its inevitable merge\n\n▫️ As we improve verification techniques and harnesses, *not* tokenmaxxing will be seen as a major liability and failure. Token demand will dramatically increase\n\n▫️ The humans who can effectively harness the power of AI will continue to accrue power and wealth. We will appreciate AI ability as the ultimate form of engineering skill\n\n▫️ AIs will learn how to sound perfectly like us, through RSI. Personal AI follows personal software\n\n▫️ We will continue to be shocked at how well intelligence compresses and can be deployed locally\n\n▫️ The world will learn open is ine",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2027-01-01T10:44:51.000Z",
+      "collectedAt": "2027-01-02T06:34:44.775734+00:00",
+      "likes": 5729,
+      "handle": "rauchg"
+    },
+    {
+      "id": "217e5b01d13d5437",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "If you are going to compete then play all out and play to win.",
+      "url": "https://x.com/adityaag/status/2139071315521024218",
+      "excerpt": "If you are going to compete then play all out and play to win.\n\nDon't play the game while complaining about how hard it is or that it is rigged.",
+      "author": "Aditya Agarwal",
+      "publishedAt": "2027-01-01T18:48:38.000Z",
+      "collectedAt": "2027-01-02T06:34:44.775864+00:00",
+      "likes": 392,
+      "handle": "adityaag"
+    },
+    {
+      "id": "dac1de1138c48e17",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "every book i read in 2026: https://t.co/6vgPEuZH0S",
+      "url": "https://x.com/danshipper/status/2139085778428805616",
+      "excerpt": "every book i read in 2026: https://t.co/6vgPEuZH0S",
+      "author": "Dan Shipper",
+      "publishedAt": "2027-01-01T19:46:06.000Z",
+      "collectedAt": "2027-01-02T06:34:44.775842+00:00",
+      "likes": 250,
+      "handle": "danshipper"
+    },
+    {
+      "id": "14c9aecc569a6f25",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.",
+      "url": "https://x.com/thsottiaux/status/2139094543618515440",
+      "excerpt": "It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.",
+      "author": "Thibault Sottiaux",
+      "publishedAt": "2027-01-01T20:20:56.000Z",
+      "collectedAt": "2027-01-02T06:34:44.775611+00:00",
+      "likes": 20707,
+      "handle": "thsottiaux"
+    },
+    {
+      "id": "31910af04ccecb33",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "I asked Grok 5 to make a video of how life started and how we got here. It wrote the story, wrote the renderin",
+      "url": "https://x.com/rauchg/status/2139136403187630309",
+      "excerpt": "I asked Grok 5 to make a video of how life started and how we got here. It wrote the story, wrote the rendering code, reflected, critiqued, refined.\n\nThen I asked it how it all ends. Where we go from here. This *all* came from its mind… worth a watch.\n\nhttps://t.co/c4Mky2aIMM https://t.co/1JfXgDaSVk",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2027-01-01T23:07:16.000Z",
+      "collectedAt": "2027-01-02T06:34:44.775719+00:00",
+      "likes": 1395,
+      "handle": "rauchg"
+    },
+    {
+      "id": "a019648378168e30",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "happy new year!",
+      "url": "https://x.com/trq212/status/2139156505916268610",
+      "excerpt": "happy new year! \n\nintelligence will be abundant, aligned and accessible to everyone",
+      "author": "Thariq",
+      "publishedAt": "2027-01-02T00:27:09.000Z",
+      "collectedAt": "2027-01-02T06:34:44.775670+00:00",
+      "likes": 3571,
+      "handle": "trq212"
+    },
+    {
+      "id": "b575c67d94e31119",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Work is basically trending to giving the agents some ridiculously ambitious tasks and the ability to measure i",
+      "url": "https://x.com/petergyang/status/2139162280231395544",
+      "excerpt": "Work is basically trending to giving the agents some ridiculously ambitious tasks and the ability to measure its own progress, then stepping away for the day to touch grass and then coming back to some mind blowing shit 😅",
+      "author": "Peter Yang",
+      "publishedAt": "2027-01-02T00:50:05.000Z",
+      "collectedAt": "2027-01-02T06:34:44.775658+00:00",
+      "likes": 165,
+      "handle": "petergyang"
+    },
+    {
+      "id": "5dc74284036be2d4",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "It can be easy to underestimate the value of the applied AI layer because we all have fun going deep on every",
+      "url": "https://x.com/levie/status/2139173126785396990",
+      "excerpt": "It can be easy to underestimate the value of the applied AI layer because we all have fun going deep on every single technical update, playing with the latest models and harnesses, staying current on every prompting and skills trend, spending hours going down rabbit holes that turn out to be a waste of time, and so on. It’s quite fun for most of us on this site.\n\nBut in the real world, a large portion of customers buy and use “solutions” as often as they can. They want solutions because they want to -in theory- trust that someone else is keeping everything up-to-date for them, staying current with the latest breakthroughs, learning from the other implementations to bring best practices to their organization, and so on. \n\nThe bull case on the vertical and applied AI layer is that the vast majority of companies will need a ton of help in implementing agents to help them in their workflows. The models are insanely powerful, and carrying most of the economic value (see margins), but they still must be served through a layer that helps enterprises with specific problems they’re solving. Legal work, finance, document processing, healthcare workflows, IT automation, HR, and so on. \n\nIt’s possible that there’s some insane bitter lesson level event where all of this gets obliterated, but so far the more powerful and complex agents get, in fact the more support enterprises need for implementing and adopting them successfully. There’s more that can go wrong. More change management. More to keep up with. And even more upside, making the ROI on this layer even higher.\n\nDon’t expect this to slow down anytime soon.",
+      "author": "Aaron Levie",
+      "publishedAt": "2027-01-02T01:33:11.000Z",
+      "collectedAt": "2027-01-02T06:34:44.775748+00:00",
+      "likes": 354,
+      "handle": "levie"
+    },
+    {
+      "id": "9a0adfc61b85e2ad",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Alas, Dubai is not meant to be with the overnight news :( Hope everyone stays safe and we get to see you all a",
+      "url": "https://x.com/nikunj/status/2139176326489833954",
+      "excerpt": "Alas, Dubai is not meant to be with the overnight news :( Hope everyone stays safe and we get to see you all another time!",
+      "author": "Nikunj Kothari",
+      "publishedAt": "2027-01-02T01:45:54.000Z",
+      "collectedAt": "2027-01-02T06:34:44.775809+00:00",
+      "likes": 166,
+      "handle": "nikunj"
+    },
+    {
+      "id": "099eabf4397ac81e",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "Really proud of our team for working through the holidays to help our enterprise and government customers arou",
+      "url": "https://x.com/amasad/status/2139183839281020972",
+      "excerpt": "Really proud of our team for working through the holidays to help our enterprise and government customers around the world stay ahead of rising cyber threats. https://t.co/zkg78l9loi",
+      "author": "Amjad Masad",
+      "publishedAt": "2027-01-02T02:15:46.000Z",
+      "collectedAt": "2027-01-02T06:34:44.775694+00:00",
+      "likes": 175,
+      "handle": "amasad"
+    },
+    {
+      "id": "01d8458c0cb12813",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "this essay is going to outlive me",
+      "url": "https://x.com/swyx/status/2139206040801743093",
+      "excerpt": "this essay is going to outlive me\n\nliterally from @felicis https://t.co/ixKRO163iC https://t.co/wWxvaJKeNj",
+      "author": "Swyx",
+      "publishedAt": "2027-01-02T03:43:59.000Z",
+      "collectedAt": "2027-01-02T06:34:44.775538+00:00",
+      "likes": 136,
+      "handle": "swyx"
+    },
+    {
+      "id": "b5acaf93ac6394ef",
+      "sourceId": "builders",
+      "source": "Follow Builders",
+      "kind": "builders",
+      "title": "RIP @stewartbrand. What a wonderful life.",
+      "url": "https://x.com/rauchg/status/2139219494052704761",
+      "excerpt": "RIP @stewartbrand. What a wonderful life.\n\nPS: I just discovered and donated to https://t.co/78UeKtoYwN, a beautiful digital archive of the Whole Earth publications. Check it out! https://t.co/wHkbfPzwu4",
+      "author": "Guillermo Rauch",
+      "publishedAt": "2027-01-02T04:37:26.000Z",
+      "collectedAt": "2027-01-02T06:34:44.775706+00:00",
+      "likes": 130,
+      "handle": "rauchg"
+    },
+    {
+      "id": "8983c455406ae9ac",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "t8y2 / motty",
+      "url": "https://github.com/t8y2/motty",
+      "excerpt": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2027-01-02T06:34:44.990992+00:00",
+      "language": "Go",
+      "stars": "7,078"
+    },
+    {
+      "id": "7bc6ab6f65340a92",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "google / osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "excerpt": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2027-01-02T06:34:44.992456+00:00",
+      "language": "Go",
+      "stars": "12,732"
+    },
+    {
+      "id": "fbc021a1d0842b9c",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "LadybirdBrowser / ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "excerpt": "Truly independent web browser",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2027-01-02T06:34:44.992738+00:00",
+      "language": "Rust",
+      "stars": "73,705"
+    },
+    {
+      "id": "9207e699adc3a415",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "huggingface / speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "excerpt": "Build voice agents with open-source models",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2027-01-02T06:34:44.993295+00:00",
+      "language": "Python",
+      "stars": "14,880"
+    },
+    {
+      "id": "d17b0500bab017de",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "NVIDIA / SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "excerpt": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2027-01-02T06:34:44.993832+00:00",
+      "language": "Python",
+      "stars": "6,040"
+    },
+    {
+      "id": "3324c5047354e53c",
+      "sourceId": "github",
+      "source": "GitHub Trending",
+      "kind": "github",
+      "title": "DavidHDev / react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "excerpt": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "author": "",
+      "publishedAt": null,
+      "collectedAt": "2027-01-02T06:34:44.994093+00:00",
+      "language": "JavaScript",
+      "stars": "56,920"
+    },
+    {
+      "id": "aafb8bd68d2a675e",
+      "sourceId": "simon",
+      "source": "Simon Willison",
+      "kind": "rss",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "excerpt": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions. Agents as tools in a loop Imagination-class models The transformation of the discipline of software engineering Deep Blue comes for software engineers The AI labs found their business model, and the business model was code The individual subscription plans are a bargain The open weight models are only 3-6 months behind Agent swarms and multi-agent collaboration Rogue agents The vulnerability apocalypse Is cryptography broken now? Deep Blue comes for mathematics AI-driven game development Have the labs hit Recursive Self-Improvement? The pelican benchmark is saturated Donate to pelican rescue! Agents as tools in a loop In 2024 I complained that everybody had a different definition of what the term \"agent\" even meant. In 2025 I noted that \" an agent runs tools in a loop to achieve a goal \" had emerged as a useful, credible option. In 2026 we got to see how far that pattern could go. Tools running in a loop have flooded the world with new software vulnerabilities, solved the Riemann hypothesis, and may have secretly broken swathes of modern cryptography! Being able to ",
+      "author": "Simon Willison",
+      "publishedAt": "2027-01-01T23:58:18+00:00",
+      "collectedAt": "2027-01-02T06:34:44.796474+00:00"
+    },
     {
       "id": "5573fa368b79f9bb",
       "sourceId": "builders",
@@ -14039,11 +14433,11 @@
       "enabled": true,
       "status": "ok",
       "count": 12,
-      "lastCheckedAt": "2027-01-01T07:03:42.281865+00:00",
-      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 1 条",
-      "fetchedCount": 31,
+      "lastCheckedAt": "2027-01-02T06:34:44.775907+00:00",
+      "message": "新增 12 条；跳过历史重复 0 条、上期前旧内容 0 条",
+      "fetchedCount": 24,
       "duplicateCount": 0,
-      "olderItemCount": 1
+      "olderItemCount": 0
     },
     {
       "id": "github",
@@ -14052,11 +14446,11 @@
       "url": "https://github.com/trending?since=daily",
       "enabled": true,
       "status": "ok",
-      "count": 4,
-      "lastCheckedAt": "2027-01-01T07:03:43.393411+00:00",
-      "message": "新增 4 条；跳过历史重复 7 条、上期前旧内容 0 条",
-      "fetchedCount": 11,
-      "duplicateCount": 7,
+      "count": 6,
+      "lastCheckedAt": "2027-01-02T06:34:44.994106+00:00",
+      "message": "新增 6 条；跳过历史重复 9 条、上期前旧内容 0 条",
+      "fetchedCount": 15,
+      "duplicateCount": 9,
       "olderItemCount": 0
     },
     {
@@ -14066,10 +14460,10 @@
       "url": "https://simonwillison.net/atom/everything/",
       "enabled": true,
       "status": "ok",
-      "count": 3,
-      "lastCheckedAt": "2027-01-01T07:03:42.396144+00:00",
-      "message": "新增 3 条；跳过历史重复 4 条、上期前旧内容 0 条",
-      "fetchedCount": 7,
+      "count": 1,
+      "lastCheckedAt": "2027-01-02T06:34:44.820339+00:00",
+      "message": "新增 1 条；跳过历史重复 4 条、上期前旧内容 0 条",
+      "fetchedCount": 5,
       "duplicateCount": 4,
       "olderItemCount": 0
     },
@@ -14081,7 +14475,7 @@
       "enabled": true,
       "status": "empty",
       "count": 0,
-      "lastCheckedAt": "2027-01-01T07:03:42.325409+00:00",
+      "lastCheckedAt": "2027-01-02T06:34:44.721877+00:00",
       "message": "新增 0 条；跳过历史重复 0 条、上期前旧内容 1 条",
       "fetchedCount": 1,
       "duplicateCount": 0,
@@ -14090,13 +14484,13 @@
   ],
   "collection": {
     "status": "ok",
-    "message": "4/4 个来源完成采集；新增 19 条，跳过历史重复 11 条、上期前旧内容 2 条",
+    "message": "4/4 个来源完成采集；新增 19 条，跳过历史重复 13 条、上期前旧内容 1 条",
     "aiEnabled": true,
-    "lastAttemptAt": "2027-01-01T07:03:43.394093+00:00",
-    "date": "2027-01-01",
+    "lastAttemptAt": "2027-01-02T06:34:44.995074+00:00",
+    "date": "2027-01-02",
     "newItemCount": 19,
-    "duplicateCount": 11,
-    "olderItemCount": 2,
+    "duplicateCount": 13,
+    "olderItemCount": 1,
     "aiError": "AI 接口返回 HTTP 429，请检查密钥、模型及接口地址"
   }
 }
